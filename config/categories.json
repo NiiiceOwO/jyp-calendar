@@ -1,0 +1,240 @@
+{
+ "_note": "由上往下比對影片標題，先中先贏。關鍵字不分大小寫。",
+ "categories": [
+  {
+   "id": "award",
+   "zh": "頒獎/年末",
+   "ko": "시상식·연말",
+   "color": "#B45309",
+   "keywords": [
+    "MAMA",
+    "AWARDS",
+    "Award",
+    "시상식",
+    "Golden Disc",
+    "골든디스크",
+    "가요대전",
+    "가요대제전",
+    "가요대축제",
+    "MMA",
+    "Melon Music",
+    "Circle Chart",
+    "AAA"
+   ]
+  },
+  {
+   "id": "fancam",
+   "zh": "直拍",
+   "ko": "직캠",
+   "color": "#64748B",
+   "keywords": [
+    "직캠",
+    "Fancam",
+    "FanCam",
+    "Focus Cam",
+    "페이스캠",
+    "FaceCam",
+    "Close-up"
+   ]
+  },
+  {
+   "id": "music_show",
+   "zh": "音放",
+   "ko": "음악방송",
+   "color": "#DB2777",
+   "keywords": [
+    "M COUNTDOWN",
+    "엠카운트다운",
+    "엠카",
+    "Music Bank",
+    "뮤직뱅크",
+    "Music Core",
+    "음악중심",
+    "Inkigayo",
+    "인기가요",
+    "Show Champion",
+    "쇼챔피언",
+    "THE SHOW",
+    "더쇼",
+    "Comeback Stage",
+    "컴백무대"
+   ]
+  },
+  {
+   "id": "radio",
+   "zh": "廣播",
+   "ko": "라디오",
+   "color": "#0891B2",
+   "keywords": [
+    "라디오",
+    "Radio",
+    "컬투쇼",
+    "두시탈출",
+    "정희",
+    "가요광장",
+    "볼륨을 높여요",
+    "파워FM",
+    "굿모닝FM",
+    "아이돌 라디오",
+    "IDOL RADIO"
+   ]
+  },
+  {
+   "id": "festival",
+   "zh": "慶典",
+   "ko": "축제",
+   "color": "#16A34A",
+   "keywords": [
+    "축제",
+    "대동제",
+    "Festival",
+    "페스티벌",
+    "WATERBOMB",
+    "워터밤",
+    "KCON",
+    "Lollapalooza",
+    "Summer Sonic"
+   ]
+  },
+  {
+   "id": "concert",
+   "zh": "演唱會",
+   "ko": "콘서트",
+   "color": "#7C3AED",
+   "keywords": [
+    "Concert",
+    "콘서트",
+    "World Tour",
+    "월드투어",
+    "TOUR",
+    "DOME",
+    "돔",
+    "Encore",
+    "앙코르"
+   ]
+  },
+  {
+   "id": "fanmeeting",
+   "zh": "見面會",
+   "ko": "팬미팅",
+   "color": "#EA580C",
+   "keywords": [
+    "Fanmeeting",
+    "Fan Meeting",
+    "팬미팅",
+    "FANMEETING",
+    "팬콘",
+    "Fan-Con",
+    "Fancon"
+   ]
+  },
+  {
+   "id": "dance",
+   "zh": "練習室/舞蹈",
+   "ko": "안무",
+   "color": "#0D9488",
+   "keywords": [
+    "Dance Practice",
+    "안무 영상",
+    "안무영상",
+    "Choreography",
+    "Dance Video",
+    "Performance Video",
+    "Relay Dance",
+    "릴레이 댄스",
+    "Challenge",
+    "챌린지"
+   ]
+  },
+  {
+   "id": "teaser",
+   "zh": "預告",
+   "ko": "티저",
+   "color": "#9333EA",
+   "keywords": [
+    "Teaser",
+    "티저",
+    "Trailer",
+    "트레일러",
+    "Concept Film",
+    "Highlight Medley",
+    "Preview",
+    "Spoiler"
+   ]
+  },
+  {
+   "id": "mv",
+   "zh": "MV",
+   "ko": "뮤직비디오",
+   "color": "#DC2626",
+   "keywords": [
+    "M/V",
+    "MV",
+    "Music Video",
+    "뮤직비디오",
+    "Official MV",
+    "Lyric Video"
+   ]
+  },
+  {
+   "id": "behind",
+   "zh": "官方花絮",
+   "ko": "비하인드",
+   "color": "#CA8A04",
+   "keywords": [
+    "Behind",
+    "비하인드",
+    "Making",
+    "메이킹",
+    "Sketch",
+    "스케치",
+    "Log",
+    "VLOG",
+    "Vlog",
+    "브이로그",
+    "TWICE TV",
+    "SKZ-TALKER"
+   ]
+  },
+  {
+   "id": "variety",
+   "zh": "節目",
+   "ko": "예능",
+   "color": "#2563EB",
+   "keywords": [
+    "아는 형님",
+    "아는형님",
+    "놀라운 토요일",
+    "놀토",
+    "런닝맨",
+    "주간아이돌",
+    "Weekly Idol",
+    "유 퀴즈",
+    "전지적",
+    "나 혼자",
+    "라디오스타",
+    "문명특급",
+    "SKZ CODE",
+    "TIME TO TWICE",
+    "Variety",
+    "예능",
+    "Knowing Bros"
+   ]
+  },
+  {
+   "id": "other",
+   "zh": "其他",
+   "ko": "기타",
+   "color": "#94A3B8",
+   "keywords": []
+  }
+ ],
+ "schedule_category_map": {
+  "_note": "官網行程的分類 → 本系統分類",
+  "Show": "variety",
+  "Release": "mv",
+  "Event": "concert",
+  "Anniversary": "other",
+  "ETC": "other"
+ }
+}

@@ -1,0 +1,74 @@
+{
+  "_note": "新增團體：在 groups 加一筆即可。youtube 欄位填頻道 handle（@開頭）；第一次執行會自動查出 channel ID 並記錄在 data/channels_resolved.json。標記 verify:true 的 handle 尚未確認，請到 YouTube 核對。",
+  "groups": [
+    {
+      "id": "twice", "name_zh": "TWICE", "name_ko": "트와이스", "color": "#FF5FA2",
+      "schedule_url": "https://twice.jype.com/schedule",
+      "youtube": [
+        {"handle": "@TWICE", "verify": true},
+        {"handle": "@TWICEJAPAN", "verify": true, "region": "jp"}
+      ],
+      "keywords": ["TWICE", "트와이스", "トゥワイス"],
+      "solo_keywords": ["NAYEON", "나연", "JIHYO", "지효", "TZUYU", "쯔위", "MISAMO", "미사모", "JEONGYEON", "정연", "MOMO", "모모", "SANA", "사나", "MINA", "미나", "DAHYUN", "다현", "CHAEYOUNG", "채영"]
+    },
+    {
+      "id": "straykids", "name_zh": "Stray Kids", "name_ko": "스트레이 키즈", "color": "#E2231A",
+      "schedule_url": "https://straykids.jype.com/Default/Schedule",
+      "youtube": [
+        {"handle": "@StrayKids", "verify": true},
+        {"handle": "@StrayKidsJAPAN", "verify": true, "region": "jp"}
+      ],
+      "keywords": ["Stray Kids", "STRAY KIDS", "스트레이 키즈", "스트레이키즈", "SKZ", "ストレイキッズ"],
+      "solo_keywords": ["3RACHA", "Bang Chan", "방찬", "Lee Know", "리노", "Changbin", "창빈", "Hyunjin", "현진", "HAN(", "한(", "Felix", "필릭스", "Seungmin", "승민", "I.N", "아이엔"]
+    },
+    {
+      "id": "itzy", "name_zh": "ITZY", "name_ko": "있지", "color": "#8A5CF6",
+      "schedule_url": "https://itzy.jype.com/schedule",
+      "youtube": [{"handle": "@ITZY", "verify": true}],
+      "keywords": ["ITZY", "있지(ITZY)", "ITZY(있지)"],
+      "solo_keywords": ["YEJI", "예지", "LIA", "리아", "RYUJIN", "류진", "CHAERYEONG", "채령", "YUNA", "유나"]
+    },
+    {
+      "id": "nmixx", "name_zh": "NMIXX", "name_ko": "엔믹스", "color": "#2FB7C9",
+      "schedule_url": "https://nmixx.jype.com/schedule",
+      "youtube": [{"handle": "@NMIXXOfficial", "verify": true}],
+      "keywords": ["NMIXX", "엔믹스"],
+      "solo_keywords": ["HAEWON", "해원", "SULLYOON", "설윤", "KYUJIN", "규진", "JIWOO", "지우"]
+    },
+    {
+      "id": "day6", "name_zh": "DAY6", "name_ko": "데이식스", "color": "#1F6FEB",
+      "schedule_url": "https://day6.jype.com/schedule",
+      "youtube": [{"handle": "@DAY6", "verify": true}],
+      "keywords": ["DAY6", "데이식스", "Even of Day"],
+      "solo_keywords": ["Young K", "영케이", "WONPIL", "원필", "SUNGJIN", "성진", "DOWOON", "도운"]
+    },
+    {
+      "id": "xdh", "name_zh": "Xdinary Heroes", "name_ko": "엑스디너리 히어로즈", "color": "#111827",
+      "schedule_url": "https://xdinaryheroes.jype.com/schedule",
+      "youtube": [{"handle": "@XdinaryHeroes", "verify": true}],
+      "keywords": ["Xdinary Heroes", "XDINARY HEROES", "엑스디너리 히어로즈", "엑디즈"],
+      "solo_keywords": ["Gunil", "건일", "Jungsu", "정수", "Gaon", "가온", "O.de", "오드", "Jun Han", "준한", "Jooyeon", "주연"]
+    },
+    {
+      "id": "nexz", "name_zh": "NEXZ", "name_ko": "넥스지", "color": "#F59E0B",
+      "schedule_url": "https://nexz.jype.com/schedule",
+      "youtube": [{"handle": "@NEXZ_official", "verify": true}],
+      "keywords": ["NEXZ", "넥스지", "ネクスジ"],
+      "solo_keywords": ["TOMOYA", "토모야", "SO GEON", "소건", "SEITA", "세이타", "HYUI", "휴이"]
+    }
+  ],
+  "shared_channels": [
+    {"handle": "@JYPEntertainment", "label": "JYP Entertainment", "verify": false},
+    {"handle": "@MnetKpop", "label": "Mnet K-POP（M COUNTDOWN）", "verify": true},
+    {"handle": "@MnetM2", "label": "M2", "verify": true},
+    {"handle": "@KBSKpop", "label": "KBS Kpop（뮤직뱅크）", "verify": true},
+    {"handle": "@MBCkpop", "label": "MBCkpop（음악중심）", "verify": true},
+    {"handle": "@sbskpop", "label": "SBS KPOP（인기가요）", "verify": true},
+    {"handle": "@1theK", "label": "1theK", "verify": true},
+    {"handle": "@STUDIOCHOOM", "label": "STUDIO CHOOM", "verify": true},
+    {"handle": "@dingo_music", "label": "딩고 뮤직", "verify": true},
+    {"handle": "@KBSWorldTV", "label": "KBS WORLD TV", "verify": true},
+    {"handle": "@SBSRADIO", "label": "SBS 라디오", "verify": true},
+    {"handle": "@MBCRADIO", "label": "MBC 라디오", "verify": true}
+  ]
+}

@@ -1,0 +1,71 @@
+"""共用工具：讀設定、分類影片、判斷團體。時間一律用台北時間 (Asia/Taipei)。"""
+import json
+import re
+from datetime import datetime, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+ROOT = Path(__file__).resolve().parent.parent
+CONFIG = ROOT / "config"
+DATA = ROOT / "docs" / "data"
+RAW = ROOT / "raw"
+TPE = ZoneInfo("Asia/Taipei")
+
+
+def load_json(path, default=None):
+    path = Path(path)
+    if not path.exists():
+        return default
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def save_json(path, obj):
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(obj, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+ARTISTS = load_json(CONFIG / "artists.json")
+CATS = load_json(CONFIG / "categories.json")
+
+
+def _pattern(keyword):
+    """英數字關鍵字用字邊界比對（避免 Log 對到 Blog）；韓/日文直接包含比對。"""
+    esc = re.escape(keyword)
+    if re.fullmatch(r"[\x20-\x7e]+", keyword):
+        return re.compile(rf"(?<![A-Za-z0-9]){esc}(?![A-Za-z0-9])", re.IGNORECASE)
+    return re.compile(esc)
+
+
+_CAT_RULES = [(c["id"], [_pattern(k) for k in c["keywords"]]) for c in CATS["categories"]]
+_GROUP_RULES = [
+    (g["id"], [_pattern(k) for k in g["keywords"]], [_pattern(k) for k in g.get("solo_keywords", [])])
+    for g in ARTISTS["groups"]
+]
+
+
+def classify(title, description=""):
+    text = f"{title}\n{description[:300]}"
+    for cid, pats in _CAT_RULES:
+        if any(p.search(text) for p in pats):
+            return cid
+    return "other"
+
+
+def match_groups(title, description="", allow_solo=False):
+    """回傳影片標題提到的團體 id 清單。allow_solo=True 時也比對成員名（只用在 JYP 自家頻道，避免誤判）。"""
+    text = f"{title}\n{description[:300]}"
+    hits = []
+    for gid, pats, solo in _GROUP_RULES:
+        if any(p.search(text) for p in pats) or (allow_solo and any(p.search(title) for p in solo)):
+            hits.append(gid)
+    return hits
+
+
+def to_tpe(iso_utc):
+    dt = datetime.fromisoformat(iso_utc.replace("Z", "+00:00"))
+    return dt.astimezone(TPE)
+
+
+def now_tpe():
+    return datetime.now(timezone.utc).astimezone(TPE)

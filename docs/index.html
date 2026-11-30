@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JYP 物料行事曆</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 追星手帳——活潑但整齊，資訊優先
+   IDEA: 一本貼滿各團色票貼紙的月曆手帳
+   PICTURE: 行事曆本身就是主角，各團顏色像貼紙點在格子上
+   COLOUR and TYPE: 白紙＋深墨字，團體色當貼紙；Noto Sans TC / KR
+   LAYOUT: 頂部標題列→控制列→日曆；手機版月曆改成色點 */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111318);--paper:light-dark(#f6f5f2,#1a1d24);--ink:light-dark(#16161a,#eceae6);--mute:light-dark(#6b6b73,#9b9ba6);--line:light-dark(#e4e2dd,#2b2f38);--accent:#ff3d7f;--today:light-dark(#16161a,#eceae6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans TC","Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+.ko{font-family:"Noto Sans KR",sans-serif;color:var(--mute);font-weight:400}
+header{padding:20px max(4vw,14px) 8px;display:flex;flex-wrap:wrap;align-items:end;gap:6px 16px;justify-content:space-between}
+h1{margin:0;font-size:clamp(24px,4vw,34px);line-height:1.1;font-weight:900;letter-spacing:-.01em}
+h1 .ko{font-size:.55em;display:block;margin-top:4px}
+.upd{font-size:13px;color:var(--mute)}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(4vw,14px);display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.seg{display:flex;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.seg button{border:0;border-right:1px solid var(--line)}.seg button:last-child{border-right:0}
+button,select,input{font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;min-height:44px;padding:0 12px}
+button{cursor:pointer;font-weight:500;white-space:nowrap}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible,.cell:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+select{padding-right:8px;max-width:190px}
+input[type=search]{flex:1 1 160px;font-size:16px}
+.nav{display:flex;gap:6px;align-items:center}
+.nav .lbl{font-weight:700;font-size:18px;padding:0 6px;white-space:nowrap}
+.nav .lbl .ko{font-size:13px;margin-left:6px}
+.spacer{flex:1}
+main{padding:14px max(4vw,14px) 48px;max-width:1240px;margin:0 auto}
+.note{font-size:13px;color:var(--mute);margin:0 0 10px}
+/* 月曆 */
+.wk,.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
+.wk div{font-size:13px;text-align:center;padding:6px 0;color:var(--mute);font-weight:700}
+.wk .ko{font-size:11px;margin-left:3px}
+.grid{border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.cell{border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-height:112px;padding:6px;cursor:pointer;background:var(--bg);display:flex;flex-direction:column;gap:3px}
+.cell:hover{background:var(--paper)}
+.cell.out{background:var(--paper);opacity:.55}
+.num{font-size:13px;font-weight:700;width:26px;height:26px;display:grid;place-items:center;border-radius:50%}
+.cell.today .num{background:var(--today);color:var(--bg)}
+.chip{font-size:12px;line-height:1.25;padding:3px 6px;border-radius:6px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chip.wait{background:transparent!important;color:var(--ink);border:1.5px dashed currentColor}
+.more{font-size:12px;color:var(--mute)}
+.dots{display:none;flex-wrap:wrap;gap:3px}
+.dot{width:8px;height:8px;border-radius:50%}
+.dot.wait{background:transparent!important;border:1.5px solid}
+/* 年曆 */
+.year{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.mini{border:1px solid var(--line);border-radius:14px;padding:10px}
+.mini h3{margin:0 0 6px;font-size:16px}
+.mini h3 button{border:0;min-height:36px;padding:0 6px;font-weight:700}
+.mini .wk div{font-size:11px;padding:2px 0}
+.mini .g{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px}
+.md{aspect-ratio:1;border:0;padding:0;min-height:0;border-radius:6px;font-size:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;background:transparent}
+.md.has{background:var(--paper);font-weight:700}
+.md.today{outline:2px solid var(--today)}
+.md .ds{display:flex;gap:1px}.md .ds i{width:5px;height:5px;border-radius:50%}
+/* 日曆 */
+.day h2{font-size:clamp(22px,3vw,30px);margin:0 0 4px;line-height:1.1}
+.day h2 .ko{font-size:15px;margin-left:8px}
+.grp{margin-top:18px;border-left:6px solid;padding-left:14px}
+.grp h3{margin:0 0 8px;font-size:18px}
+.ev{display:grid;grid-template-columns:62px minmax(0,1fr);gap:4px 12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.ev .t{font-weight:700;font-size:15px;white-space:nowrap}
+.ev .t small{display:block;font-weight:400;font-size:12px;color:var(--mute)}
+.badge{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;color:#fff;margin-right:6px;white-space:nowrap}
+.ev .ti{font-weight:500;margin:4px 0}
+.links{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.links a{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border-radius:10px;background:var(--ink);color:var(--bg);text-decoration:none;font-size:14px;font-weight:500;max-width:100%}
+.links a span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wait-tag{font-size:13px;color:var(--mute);border:1.5px dashed var(--line);border-radius:10px;padding:6px 10px;display:inline-block}
+.empty{padding:48px 0;text-align:center;color:var(--mute)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;margin-top:16px;color:var(--mute)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+@media(max-width:600px){
+ .cell{min-height:64px;padding:4px}.chip,.more{display:none}.dots{display:flex}
+ .nav .lbl{font-size:16px}.nav .lbl .ko{display:block;margin:0}
+ select{flex:1 1 40%;max-width:none}
+ .wk .ko{display:none}
+}
+@media(prefers-reduced-motion:no-preference){main>*{animation:in .18s ease-out}@keyframes in{from{opacity:0;transform:translateY(4px)}}}
+</style>
+</head>
+<body>
+<header>
+  <h1>JYP 物料行事曆<span class="ko">JYP 스케줄 · 콘텐츠 캘린더</span></h1>
+  <div class="upd" id="upd">載入中… 로딩 중</div>
+</header>
+<div class="bar">
+  <div class="seg" role="group" aria-label="檢視">
+    <button data-v="year">年 <span class="ko">연</span></button>
+    <button data-v="month">月 <span class="ko">월</span></button>
+    <button data-v="day">日 <span class="ko">일</span></button>
+  </div>
+  <div class="nav">
+    <button id="prev" aria-label="上一個">‹</button>
+    <button id="today">今天 <span class="ko">오늘</span></button>
+    <button id="next" aria-label="下一個">›</button>
+    <span class="lbl" id="lbl"></span>
+  </div>
+  <span class="spacer"></span>
+  <select id="fg" aria-label="團體 그룹"></select>
+  <select id="fc" aria-label="種類 종류"></select>
+  <input type="search" id="q" placeholder="搜尋標題 검색">
+</div>
+<main id="main"></main>
+<script>
+{
+const S={view:'month',cur:null,group:'all',cat:'all',q:''};
+let D={groups:[],categories:[],events:[]},G={},C={},byDate={};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const WK=[['日','일'],['一','월'],['二','화'],['三','수'],['四','목'],['五','금'],['六','토']];
+const tpeToday=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Taipei'}).format(new Date());
+const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const parse=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const TODAY=tpeToday();
+try{Object.assign(S,JSON.parse(localStorage.getItem('jypcal')||'{}'))}catch(e){}
+S.cur=S.cur&&/^\d{4}-\d{2}-\d{2}$/.test(S.cur)?S.cur:TODAY;
+const save=()=>{try{localStorage.setItem('jypcal',JSON.stringify({view:S.view,group:S.group,cat:S.cat}))}catch(e){}};
+
+function pass(e){
+  if(S.group!=='all'&&!e.groups.includes(S.group))return false;
+  if(S.cat!=='all'&&e.category!==S.cat)return false;
+  if(S.q){const q=S.q.toLowerCase();const hay=(e.title+' '+(e.videos||[]).map(v=>v.title).join(' ')).toLowerCase();if(!hay.includes(q))return false}
+  return true;
+}
+function index(){byDate={};for(const e of D.events){if(!pass(e))continue;(byDate[e.date]??=[]).push(e)}}
+const gcol=e=>G[e.groups[0]]?.color||'#888';
+const wait=e=>e.status!=='available';
+
+function chips(list){
+  const show=list.slice(0,3).map(e=>{const g=G[e.groups[0]],c=C[e.category];
+    return `<div class="chip${wait(e)?' wait':''}" style="background:${esc(gcol(e))};${wait(e)?'color:'+esc(gcol(e)):''}" title="${esc(e.title)}">${esc(g?.name_zh)} ${esc(c?.zh)}</div>`}).join('');
+  const more=list.length>3?`<div class="more">+${list.length-3} 더보기</div>`:'';
+  const dots=`<div class="dots">${list.slice(0,8).map(e=>`<i class="dot${wait(e)?' wait':''}" style="background:${esc(gcol(e))};border-color:${esc(gcol(e))}"></i>`).join('')}</div>`;
+  return show+more+dots;
+}
+function wkHead(){return `<div class="wk">${WK.map(w=>`<div>${w[0]}<span class="ko">${w[1]}</span></div>`).join('')}</div>`}
+
+function month(){
+  const c=parse(S.cur),y=c.getFullYear(),m=c.getMonth();
+  const start=new Date(y,m,1);start.setDate(1-start.getDay());
+  let cells='';
+  for(let i=0;i<42;i++){
+    const d=new Date(start);d.setDate(start.getDate()+i);
+    if(i===35&&d.getMonth()!==m)break;
+    const k=iso(d),list=byDate[k]||[];
+    cells+=`<div class="cell${d.getMonth()!==m?' out':''}${k===TODAY?' today':''}" tabindex="0" data-d="${k}" aria-label="${k} ${list.length} 筆"><span class="num">${d.getDate()}</span>${chips(list)}</div>`;
+  }
+  return wkHead()+`<div class="grid">${cells}</div>`+legend();
+}
+function year(){
+  const y=parse(S.cur).getFullYear();let out='';
+  for(let m=0;m<12;m++){
+    const first=new Date(y,m,1),days=new Date(y,m+1,0).getDate();
+    let g='<span></span>'.repeat(first.getDay());
+    for(let d=1;d<=days;d++){
+      const k=iso(new Date(y,m,d)),list=byDate[k]||[];
+      const gs=[...new Set(list.flatMap(e=>e.groups))].slice(0,4);
+      g+=`<button class="md${list.length?' has':''}${k===TODAY?' today':''}" data-d="${k}" aria-label="${k}">${d}${gs.length?`<span class="ds">${gs.map(x=>`<i style="background:${esc(G[x]?.color)}"></i>`).join('')}</span>`:''}</button>`;
+    }
+    out+=`<div class="mini"><h3><button data-m="${iso(first)}">${m+1}月 <span class="ko">${m+1}월</span></button></h3>${wkHead()}<div class="g">${g}</div></div>`;
+  }
+  return `<div class="year">${out}</div>`+legend();
+}
+function day(){
+  const k=S.cur,list=(byDate[k]||[]).slice().sort((a,b)=>(a.time||'99').localeCompare(b.time||'99'));
+  const d=parse(k),w=WK[d.getDay()];
+  let body='';
+  const order=D.groups.map(g=>g.id);
+  for(const gid of order){
+    const evs=list.filter(e=>e.groups[0]===gid);if(!evs.length)continue;const g=G[gid];
+    body+=`<section class="grp" style="border-color:${esc(g.color)}"><h3>${esc(g.name_zh)} <span class="ko">${esc(g.name_ko)}</span></h3>${evs.map(ev).join('')}</section>`;
+  }
+  return `<div class="day"><h2>${d.getMonth()+1}月${d.getDate()}日（${w[0]}）<span class="ko">${d.getMonth()+1}월 ${d.getDate()}일 (${w[1]})</span></h2>`+
+    (body||`<div class="empty">這天沒有行程或物料<br><span class="ko">이 날은 일정이 없어요</span></div>`)+`</div>`;
+}
+function ev(e){
+  const c=C[e.category]||{zh:'其他',ko:'기타',color:'#94a3b8'};
+  const vids=e.url?[{title:e.title,url:e.url,channel:e.channel}]:(e.videos||[]);
+  const links=vids.length?`<div class="links">${vids.map(v=>`<a href="${esc(v.url)}" target="_blank" rel="noopener">▶ <span>觀看 보기${v.channel?' · '+esc(v.channel):''}</span></a>`).join('')}</div>`
+    :`<span class="wait-tag">⏳ 待上片 <span class="ko">영상 대기 중</span></span>`;
+  const tz=e.time_zone==='KST'?'韓國時間':'台北時間';
+  return `<div class="ev"><div class="t">${esc(e.time||'—')}${e.time?`<small>${tz}</small>`:''}</div><div><span class="badge" style="background:${esc(c.color)}">${esc(c.zh)} · ${esc(c.ko)}</span>${e.source==='official_schedule'?'<span class="badge" style="background:#16161a">官網 공식</span>':''}<div class="ti">${esc(e.title)}</div>${links}</div></div>`;
+}
+function legend(){return `<div class="legend">${D.groups.map(g=>`<span><i style="background:${esc(g.color)}"></i>${esc(g.name_zh)}</span>`).join('')}<span><i style="border:1.5px dashed var(--mute)"></i>虛線＝待上片 영상 대기</span></div>`}
+
+function label(){
+  const d=parse(S.cur),y=d.getFullYear(),m=d.getMonth()+1;
+  if(S.view==='year')return `${y}年<span class="ko">${y}년</span>`;
+  if(S.view==='month')return `${y}年${m}月<span class="ko">${y}년 ${m}월</span>`;
+  return `${m}/${d.getDate()}<span class="ko">${m}월 ${d.getDate()}일</span>`;
+}
+function render(){
+  index();
+  document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===S.view));
+  $('lbl').innerHTML=label();
+  const note=D.sample?`<p class="note">目前顯示範例資料（非真實行程）· 샘플 데이터</p>`:'';
+  $('main').innerHTML=note+(S.view==='year'?year():S.view==='month'?month():day());
+  save();
+}
+function shift(n){
+  const d=parse(S.cur);
+  if(S.view==='year')d.setFullYear(d.getFullYear()+n);
+  else if(S.view==='month'){d.setDate(1);d.setMonth(d.getMonth()+n)}
+  else d.setDate(d.getDate()+n);
+  S.cur=iso(d);render();
+}
+function openDay(k){S.cur=k;S.view='day';render();scrollTo({top:0})}
+
+document.querySelector('.seg').addEventListener('click',e=>{const b=e.target.closest('button');if(b){S.view=b.dataset.v;render()}});
+$('prev').onclick=()=>shift(-1);$('next').onclick=()=>shift(1);
+$('today').onclick=()=>{S.cur=TODAY;render()};
+$('fg').onchange=e=>{S.group=e.target.value;render()};
+$('fc').onchange=e=>{S.cat=e.target.value;render()};
+$('q').oninput=e=>{S.q=e.target.value.trim();render()};
+$('main').addEventListener('click',e=>{
+  const m=e.target.closest('[data-m]');if(m){S.cur=m.dataset.m;S.view='month';render();return}
+  const d=e.target.closest('[data-d]');if(d&&!e.target.closest('a'))openDay(d.dataset.d);
+});
+$('main').addEventListener('keydown',e=>{const d=e.target.closest('.cell');if(d&&(e.key==='Enter'||e.key===' ')){e.preventDefault();openDay(d.dataset.d)}});
+document.addEventListener('keydown',e=>{if(e.target.matches('input,select'))return;if(e.key==='ArrowLeft')shift(-1);if(e.key==='ArrowRight')shift(1)});
+
+function init(data){
+  D=data;G=Object.fromEntries(D.groups.map(g=>[g.id,g]));C=Object.fromEntries(D.categories.map(c=>[c.id,c]));
+  $('fg').innerHTML=`<option value="all">全部團體 · 전체 그룹</option>`+D.groups.map(g=>`<option value="${esc(g.id)}">${esc(g.name_zh)} · ${esc(g.name_ko)}</option>`).join('');
+  $('fc').innerHTML=`<option value="all">全部種類 · 전체 종류</option>`+D.categories.map(c=>`<option value="${esc(c.id)}">${esc(c.zh)} · ${esc(c.ko)}</option>`).join('');
+  if(!G[S.group])S.group='all';if(!C[S.cat])S.cat='all';
+  $('fg').value=S.group;$('fc').value=S.cat;
+  $('upd').textContent=`最後更新 업데이트：${(D.updated_at||'').replace('T',' ').slice(0,16)}（台北時間）`;
+  render();
+}
+if(window.EMBED)init(window.EMBED);
+else fetch('data/events.json',{cache:'no-store'}).then(r=>r.json()).then(init).catch(()=>{$('upd').textContent='資料載入失敗 데이터 로딩 실패';$('main').innerHTML='<div class="empty">還沒有資料，請先執行 GitHub Actions</div>'});
+}
+</script>
+</body>
+</html>
