@@ -5,11 +5,14 @@
 """
 from datetime import date, timedelta
 
-from common import ARTISTS, CATS, DATA, load_json, now_tpe, save_json
+from common import ARTISTS, CATS, CONFIG, DATA, load_json, now_tpe, save_json
 
 
 def main():
     schedule = load_json(DATA / "schedule.json", [])
+    for i, m in enumerate(load_json(CONFIG / "manual_events.json", {}).get("events", [])):
+        schedule.append({"id": f"man_{i}", "source": "manual", "time": None, "members": [],
+                         "location": None, "url": None, **m})
     videos = load_json(DATA / "videos.json", [])
 
     by_key = {}
