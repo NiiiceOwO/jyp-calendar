@@ -48,6 +48,30 @@
    ]
   },
   {
+   "id": "fansign",
+   "zh": "簽售",
+   "ko": "팬사인회",
+   "color": "#E11D48",
+   "keywords": [
+    "VIDEO CALL EVENT",
+    "VIDEOCALL EVENT",
+    "영상통화 이벤트",
+    "영상통화 팬사인회",
+    "영통팬싸",
+    "영통 팬사인회",
+    "팬사인회",
+    "팬싸",
+    "사인회",
+    "Fansign",
+    "Fan Sign",
+    "FANSIGN",
+    "Fan-sign",
+    "サイン会",
+    "ヨントン",
+    "Signing Event"
+   ]
+  },
+  {
    "id": "music_show",
    "zh": "音放",
    "ko": "음악방송",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T13:43+08:00",
+ "updated_at": "2026-12-01T14:24+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -57,6 +57,12 @@
    "zh": "直拍",
    "ko": "직캠",
    "color": "#64748B"
+  },
+  {
+   "id": "fansign",
+   "zh": "簽售",
+   "ko": "팬사인회",
+   "color": "#E11D48"
   },
   {
    "id": "music_show",
