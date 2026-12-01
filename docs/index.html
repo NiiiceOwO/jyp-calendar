@@ -180,7 +180,7 @@ function day(){
   let body='';
   const order=D.groups.map(g=>g.id);
   for(const gid of order){
-    const evs=list.filter(e=>e.groups[0]===gid);if(!evs.length)continue;const g=G[gid];
+    const evs=list.filter(e=>(S.group!=='all'&&e.groups.includes(S.group)?S.group:e.groups[0])===gid);if(!evs.length)continue;const g=G[gid];
     body+=`<section class="grp" style="border-color:${esc(g.color)}"><h3>${esc(g.name_zh)} <span class="ko">${esc(g.name_ko)}</span></h3>${evs.map(ev).join('')}</section>`;
   }
   return `<div class="day"><h2>${d.getMonth()+1}月${d.getDate()}日（${w[0]}）<span class="ko">${d.getMonth()+1}월 ${d.getDate()}일 (${w[1]})</span></h2>`+
