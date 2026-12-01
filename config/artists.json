@@ -281,6 +281,10 @@
   {
    "handle": "@KBS_CoolFM",
    "label": "KBS Cool FM"
+  },
+  {
+   "handle": "@radiombc",
+   "label": "MBC Radio"
   }
  ]
 }
