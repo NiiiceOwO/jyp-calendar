@@ -9,11 +9,6 @@
   "title": "Stray Kids",
   "uploads": "UU9rMiEjNaCSsebs31MRDCRA"
  },
- "@StrayKidsJAPAN": {
-  "id": "UCS7Ezvv_EVpEzoiozbhT0AQ",
-  "title": "Stray kids Japan Music Fanschannel",
-  "uploads": "UUS7Ezvv_EVpEzoiozbhT0AQ"
- },
  "@ITZY": {
   "id": "UCDhM2k2Cua-JdobAh5moMFg",
   "title": "ITZY",
@@ -24,11 +19,6 @@
   "title": "NMIXX",
   "uploads": "UUnUAyD4t2LkvW68YrDh7fDg"
  },
- "@XdinaryHeroes": {
-  "id": "UCDhnnyC4WIZuuaEXHdXtlXA",
-  "title": "Xdinary heroes",
-  "uploads": "UUDhnnyC4WIZuuaEXHdXtlXA"
- },
  "@NEXZ_official": {
   "id": "UC-o9yrZxu5Ru-DVGhnmeTug",
   "title": "NEXZ",
@@ -38,11 +28,6 @@
   "id": "UCaO6TYtlC8U5ttz62hTrZgg",
   "title": "JYP Entertainment",
   "uploads": "UUaO6TYtlC8U5ttz62hTrZgg"
- },
- "@MnetKpop": {
-  "id": "UCqJ3rYYs-n5blu6JxpciQjA",
-  "title": "Mnet K-POP",
-  "uploads": "UUqJ3rYYs-n5blu6JxpciQjA"
  },
  "@MnetM2": {
   "id": "UCTQVIXvcHrR9jYoJ6qaBAow",
@@ -74,24 +59,9 @@
   "title": "STUDIO CHOOM [스튜디오 춤]",
   "uploads": "UUEIi7zFR_wE23jFncVtd6-A"
  },
- "@dingo_music": {
-  "id": "UCsEHEHE0vQhvIxq95_eTNdA",
-  "title": "Healing with Music Soul",
-  "uploads": "UUsEHEHE0vQhvIxq95_eTNdA"
- },
  "@KBSWorldTV": {
   "id": "UC5BMQOsAB8hKUyHu9KI6yig",
   "title": "KBS WORLD TV",
   "uploads": "UU5BMQOsAB8hKUyHu9KI6yig"
- },
- "@SBSRADIO": {
-  "id": "UCcHpt8DMdqihZ7mR0ItHluA",
-  "title": "SBS Radio",
-  "uploads": "UUcHpt8DMdqihZ7mR0ItHluA"
- },
- "@MBCRADIO": {
-  "id": "UCQXjAaJxfDgIBafdKivQLBw",
-  "title": "테스트.",
-  "uploads": "UUQXjAaJxfDgIBafdKivQLBw"
  }
 }

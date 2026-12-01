@@ -8,12 +8,10 @@
    "color": "#FF5FA2",
    "youtube": [
     {
-     "handle": "@TWICE",
-     "verify": true
+     "handle": "@TWICE"
     },
     {
      "handle": "@twicejapan_official",
-     "verify": true,
      "region": "jp"
     }
    ],
@@ -53,12 +51,10 @@
    "color": "#E2231A",
    "youtube": [
     {
-     "handle": "@StrayKids",
-     "verify": true
+     "handle": "@StrayKids"
     },
     {
-     "handle": "@StrayKidsJAPAN",
-     "verify": true,
+     "handle": "@StrayKidsJapanOfficial",
      "region": "jp"
     }
    ],
@@ -98,8 +94,7 @@
    "color": "#8A5CF6",
    "youtube": [
     {
-     "handle": "@ITZY",
-     "verify": true
+     "handle": "@ITZY"
     }
    ],
    "keywords": [
@@ -128,8 +123,7 @@
    "color": "#2FB7C9",
    "youtube": [
     {
-     "handle": "@NMIXXOfficial",
-     "verify": true
+     "handle": "@NMIXXOfficial"
     }
    ],
    "keywords": [
@@ -155,8 +149,7 @@
    "color": "#1F6FEB",
    "youtube": [
     {
-     "handle": "@DAY6Official",
-     "verify": true
+     "handle": "@DAY6Official"
     }
    ],
    "keywords": [
@@ -183,8 +176,7 @@
    "color": "#111827",
    "youtube": [
     {
-     "handle": "@XdinaryHeroes",
-     "verify": true
+     "handle": "@xdinaryheroesofficial"
     }
    ],
    "keywords": [
@@ -216,8 +208,7 @@
    "color": "#F59E0B",
    "youtube": [
     {
-     "handle": "@NEXZ_official",
-     "verify": true
+     "handle": "@NEXZ_official"
     }
    ],
    "keywords": [
@@ -241,63 +232,47 @@
  "shared_channels": [
   {
    "handle": "@JYPEntertainment",
-   "label": "JYP Entertainment",
-   "verify": false
+   "label": "JYP Entertainment"
   },
   {
-   "handle": "@MnetKpop",
-   "label": "Mnet K-POP（M COUNTDOWN）",
-   "verify": true
+   "handle": "@Mnet",
+   "label": "Mnet K-POP（M COUNTDOWN）"
   },
   {
    "handle": "@MnetM2",
-   "label": "M2",
-   "verify": true
+   "label": "M2"
   },
   {
    "handle": "@KBSKpop",
-   "label": "KBS Kpop（뮤직뱅크）",
-   "verify": true
+   "label": "KBS Kpop（뮤직뱅크）"
   },
   {
    "handle": "@MBCkpop",
-   "label": "MBCkpop（음악중심）",
-   "verify": true
+   "label": "MBCkpop（음악중심）"
   },
   {
    "handle": "@sbskpop",
-   "label": "SBS KPOP（인기가요）",
-   "verify": true
+   "label": "SBS KPOP（인기가요）"
   },
   {
    "handle": "@1theK",
-   "label": "1theK",
-   "verify": true
+   "label": "1theK"
   },
   {
    "handle": "@STUDIOCHOOM",
-   "label": "STUDIO CHOOM",
-   "verify": true
+   "label": "STUDIO CHOOM"
   },
   {
-   "handle": "@dingo_music",
-   "label": "딩고 뮤직",
-   "verify": true
+   "handle": "@dingomusic",
+   "label": "딩고 뮤직"
   },
   {
    "handle": "@KBSWorldTV",
-   "label": "KBS WORLD TV",
-   "verify": true
+   "label": "KBS WORLD TV"
   },
   {
-   "handle": "@SBSRADIO",
-   "label": "SBS 라디오",
-   "verify": true
-  },
-  {
-   "handle": "@MBCRADIO",
-   "label": "MBC 라디오",
-   "verify": true
+   "handle": "@idolradio",
+   "label": "MBC 라디오"
   }
  ]
 }
