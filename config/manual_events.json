@@ -1,4 +1,17 @@
 {
  "_note": "官網沒有、但妮絲知道的行程手動加在這裡。category 用 categories.json 的 id；time 可留 null。",
- "events": []
+ "events": [
+  {
+   "date": "2026-11-29",
+   "groups": [
+    "twice"
+   ],
+   "members": [
+    "MISAMO"
+   ],
+   "category": "festival",
+   "title": "2026 K-WONDER < TRIANGLE > IN KAOHSIUNG",
+   "location": "高雄巨蛋 Kaohsiung Arena"
+  }
+ ]
 }

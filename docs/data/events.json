@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T17:54+08:00",
+ "updated_at": "2026-12-01T17:57+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -76577,6 +76577,24 @@
    "title": "Young K Solo Tour <YOUNGEST> in TAIPEI DAY2",
    "location": null,
    "url": null,
+   "videos": [],
+   "status": "scheduled"
+  },
+  {
+   "id": "man_0",
+   "source": "manual",
+   "time": null,
+   "members": [
+    "MISAMO"
+   ],
+   "location": "高雄巨蛋 Kaohsiung Arena",
+   "url": null,
+   "date": "2026-11-29",
+   "groups": [
+    "twice"
+   ],
+   "category": "festival",
+   "title": "2026 K-WONDER < TRIANGLE > IN KAOHSIUNG",
    "videos": [],
    "status": "scheduled"
   },
