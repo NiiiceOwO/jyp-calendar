@@ -76583,7 +76583,7 @@
   {
    "id": "man_0",
    "source": "manual",
-   "time": null,
+   "time": "13:00",
    "members": [
     "MISAMO"
    ],
@@ -76594,7 +76594,7 @@
     "twice"
    ],
    "category": "festival",
-   "title": "2026 K-WONDER < TRIANGLE > IN KAOHSIUNG",
+   "title": "2026 K-WONDER < TRIANGLE > IN KAOHSIUNG (午場)",
    "videos": [],
    "status": "scheduled"
   },
@@ -76682,6 +76682,24 @@
    "thumbnail": "https://i.ytimg.com/vi/QZIWhh2lGRw/mqdefault.jpg",
    "channel": "NEXZ",
    "status": "available"
+  },
+  {
+   "id": "man_1",
+   "source": "manual",
+   "time": "18:00",
+   "members": [
+    "MISAMO"
+   ],
+   "location": "高雄巨蛋 Kaohsiung Arena",
+   "url": null,
+   "date": "2026-11-29",
+   "groups": [
+    "twice"
+   ],
+   "category": "festival",
+   "title": "2026 K-WONDER < TRIANGLE > IN KAOHSIUNG (晚場)",
+   "videos": [],
+   "status": "scheduled"
   },
   {
    "id": "yt_s2BLu29uMdo",

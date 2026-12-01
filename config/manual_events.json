@@ -10,8 +10,22 @@
     "MISAMO"
    ],
    "category": "festival",
-   "title": "2026 K-WONDER < TRIANGLE > IN KAOHSIUNG",
-   "location": "高雄巨蛋 Kaohsiung Arena"
+   "title": "2026 K-WONDER < TRIANGLE > IN KAOHSIUNG (午場)",
+   "location": "高雄巨蛋 Kaohsiung Arena",
+   "time": "13:00"
+  },
+  {
+   "date": "2026-11-29",
+   "groups": [
+    "twice"
+   ],
+   "members": [
+    "MISAMO"
+   ],
+   "category": "festival",
+   "title": "2026 K-WONDER < TRIANGLE > IN KAOHSIUNG (晚場)",
+   "location": "高雄巨蛋 Kaohsiung Arena",
+   "time": "18:00"
   }
  ]
 }
