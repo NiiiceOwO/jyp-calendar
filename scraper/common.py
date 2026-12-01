@@ -76,9 +76,13 @@ def event_date(title, upload_date):
     return upload_date
 
 
+_NOT = re.compile(r"[\w.]+\s*(?:이|가)?\s*아니(?:고|에요|야|라|죠|지만|ㅋ)?|[\w.]+\s*じゃない")
+
+
 def match_groups(title, description="", allow_solo=False):
     """回傳影片標題提到的團體 id 清單。allow_solo=True 時也比對成員名（只用在 JYP 自家頻道，避免誤判）。"""
-    text = f"{title}\n{description[:300]}"
+    title = _NOT.sub(" ", title)  # 「(ITZY 아니고)」＝不是 ITZY，不能算
+    text = f"{title}\n{_NOT.sub(' ', description[:300])}"
     hits = []
     for gid, pats, solo in _GROUP_RULES:
         if any(p.search(text) for p in pats) or (allow_solo and any(p.search(title) for p in solo)):

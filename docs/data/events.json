@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T02:37+08:00",
+ "updated_at": "2026-12-02T02:48+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -81278,22 +81278,6 @@
      "time": "20:28"
     }
    ],
-   "status": "available"
-  },
-  {
-   "id": "yt_MVeCCopMRto",
-   "source": "youtube",
-   "date": "2026-11-28",
-   "time": "10:05",
-   "groups": [
-    "itzy"
-   ],
-   "category": "shorts",
-   "title": "(ITZY 아니고) 자우림의 있지 라이브 #MBCRADIO #Mhz #므흐즈 #자우림 #JAURIM #라이브",
-   "url": "https://www.youtube.com/watch?v=MVeCCopMRto",
-   "thumbnail": "https://i.ytimg.com/vi/MVeCCopMRto/mqdefault.jpg",
-   "channel": "Mhz 므흐즈: MBC RADIO",
-   "upload_date": "2026-11-28",
    "status": "available"
   },
   {
