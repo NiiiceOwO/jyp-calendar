@@ -4,7 +4,9 @@
 - 只收：標題有提到團名、頻道訂閱數 >= MIN_SUBS（擋掉粉絲剪輯帳號）
 - 順便統計外部頻道出現次數 → docs/data/external_channels.json，給妮絲挑要不要正式加進清單
 """
+import html
 import os
+import re
 import sys
 from datetime import datetime, timedelta, timezone
 
@@ -17,6 +19,15 @@ META = DATA / "search_meta.json"
 EXTERNAL = DATA / "external_channels.json"
 MIN_SUBS = int(os.environ.get("YT_SEARCH_MIN_SUBS", "100000"))
 LOOKBACK_DAYS = 2
+_ASIAN = re.compile(r"[가-힣぀-ヿ]")  # 韓文、日文假名
+_NOISE = re.compile(r"react|reaction|리액션|#fyp|#viral|#kpopedit|fancall|POV", re.I)
+
+
+def keep(title, channel):
+    """外部頻道過濾：韓/日媒體或節目才收；歐美 reaction、八卦剪輯、二創 Shorts 不收。"""
+    if _NOISE.search(title):
+        return False
+    return bool(_ASIAN.search(title) or _ASIAN.search(channel))
 
 
 def main():
@@ -42,9 +53,11 @@ def main():
             continue
         for it in data.get("items", []):
             sn = it["snippet"]
-            if sn["channelId"] in known:
+            sn["title"] = html.unescape(sn["title"])
+            sn["channelTitle"] = html.unescape(sn["channelTitle"])
+            if sn["channelId"] in known or not keep(sn["title"], sn["channelTitle"]):
                 continue
-            groups = match_groups(sn["title"], sn.get("description", ""))
+            groups = match_groups(sn["title"])  # 只看標題，描述太容易誤中
             if g["id"] in groups:
                 hits.append((it, groups))
 
@@ -57,7 +70,8 @@ def main():
             st = c.get("statistics", {})
             subs[c["id"]] = 0 if st.get("hiddenSubscriberCount") else int(st.get("subscriberCount", 0))
 
-    store = {v["id"]: v for v in load_json(VIDEOS, [])}
+    store = {v["id"]: v for v in load_json(VIDEOS, [])
+             if v.get("source") != "youtube_search" or keep(v["title"], v["channel"])}
     ext = load_json(EXTERNAL, {})
     added = 0
     for it, groups in hits:
