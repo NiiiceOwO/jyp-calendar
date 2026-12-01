@@ -1,0 +1,592 @@
+[
+ {
+  "id": "9551",
+  "slug": "ipccwc2uiz",
+  "title": "tvN 놀라운 토요일 (Young K)",
+  "body": "",
+  "category": "SHOW",
+  "isAllDay": true,
+  "scheduledAt": "2026-10-03T00:00:00+09:00",
+  "scheduledDate": "2026-10-03",
+  "location": null,
+  "artists": [
+   {
+    "name": "Young K",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9428",
+  "slug": "fca14hls32",
+  "title": "XNTERSTELLAR MUSIC FESTIVAL 2026",
+  "body": "",
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2026-10-04T00:00:00+09:00",
+  "scheduledDate": "2026-10-04",
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9593",
+  "slug": "bu7uvu0lys",
+  "title": "KBS 쿨FM 한해의 키스 더 라디오 (Young K)",
+  "body": "",
+  "category": "SHOW",
+  "isAllDay": true,
+  "scheduledAt": "2026-10-07T00:00:00+09:00",
+  "scheduledDate": "2026-10-07",
+  "location": null,
+  "artists": [
+   {
+    "name": "Young K",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9594",
+  "slug": "8clhutryq1",
+  "title": "KBS 쿨FM 한해의 키스 더 라디오 (Young K)",
+  "body": "",
+  "category": "SHOW",
+  "isAllDay": true,
+  "scheduledAt": "2026-10-08T00:00:00+09:00",
+  "scheduledDate": "2026-10-08",
+  "location": null,
+  "artists": [
+   {
+    "name": "Young K",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9552",
+  "slug": "otfrvwbrwz",
+  "title": "tvN 놀라운 토요일 (Young K)",
+  "body": "",
+  "category": "SHOW",
+  "isAllDay": true,
+  "scheduledAt": "2026-10-10T00:00:00+09:00",
+  "scheduledDate": "2026-10-10",
+  "location": null,
+  "artists": [
+   {
+    "name": "Young K",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9345",
+  "slug": "eodgl89uh6",
+  "title": "Young K Solo Tour <YOUNGEST> in BANGKOK",
+  "body": "",
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2026-10-10T00:00:00+09:00",
+  "scheduledDate": "2026-10-10",
+  "location": null,
+  "artists": [
+   {
+    "name": "Young K",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9598",
+  "slug": "yuwqz32x0y",
+  "title": "tvN 놀라운 토요일 (Young K)",
+  "body": "",
+  "category": "SHOW",
+  "isAllDay": true,
+  "scheduledAt": "2026-10-17T00:00:00+09:00",
+  "scheduledDate": "2026-10-17",
+  "location": null,
+  "artists": [
+   {
+    "name": "Young K",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9595",
+  "slug": "gcg89s6and",
+  "title": "DAY6 5TH FANMEETING <EVERY DAY6, EVERY My Day> DAY1",
+  "body": null,
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2026-10-23T00:00:00+09:00",
+  "scheduledDate": "2026-10-23",
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9599",
+  "slug": "f9601dt82f",
+  "title": "tvN 놀라운 토요일 (Young K)",
+  "body": null,
+  "category": "SHOW",
+  "isAllDay": true,
+  "scheduledAt": "2026-10-24T00:00:00+09:00",
+  "scheduledDate": "2026-10-24",
+  "location": null,
+  "artists": [
+   {
+    "name": "Young K",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9596",
+  "slug": "hrn1hoav8a",
+  "title": "DAY6 5TH FANMEETING <EVERY DAY6, EVERY My Day> DAY2",
+  "body": "",
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2026-10-24T00:00:00+09:00",
+  "scheduledDate": "2026-10-24",
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9597",
+  "slug": "1qx7aeubmw",
+  "title": "DAY6 5TH FANMEETING <EVERY DAY6, EVERY My Day> DAY3",
+  "body": "",
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2026-10-25T00:00:00+09:00",
+  "scheduledDate": "2026-10-25",
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9667",
+  "slug": "zc8s0auk7b",
+  "title": "KBS2 슈퍼맨이 돌아왔다 (Young K)",
+  "body": "",
+  "category": "SHOW",
+  "isAllDay": true,
+  "scheduledAt": "2026-10-28T00:00:00+09:00",
+  "scheduledDate": "2026-10-28",
+  "location": null,
+  "artists": [
+   {
+    "name": "Young K",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9749",
+  "slug": "7kf2nf3vg5",
+  "title": "tvN 놀라운 토요일 (Young K)",
+  "body": "",
+  "category": "SHOW",
+  "isAllDay": true,
+  "scheduledAt": "2026-10-31T00:00:00+09:00",
+  "scheduledDate": "2026-10-31",
+  "location": null,
+  "artists": [
+   {
+    "name": "Young K",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9784",
+  "slug": "pbkojak2q2",
+  "title": "2026 KOREA GRAND MUSIC AWARD (Young K)",
+  "body": "",
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2026-11-07T00:00:00+09:00",
+  "scheduledDate": "2026-11-07",
+  "location": null,
+  "artists": [
+   {
+    "name": "Young K",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9750",
+  "slug": "f5lkbojaqe",
+  "title": "tvN 놀라운 토요일 (Young K)",
+  "body": "",
+  "category": "SHOW",
+  "isAllDay": true,
+  "scheduledAt": "2026-11-07T00:00:00+09:00",
+  "scheduledDate": "2026-11-07",
+  "location": null,
+  "artists": [
+   {
+    "name": "Young K",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9810",
+  "slug": "6m1crtbbro",
+  "title": "tvN 놀라운 토요일 (Young K)",
+  "body": null,
+  "category": "SHOW",
+  "isAllDay": true,
+  "scheduledAt": "2026-11-14T00:00:00+09:00",
+  "scheduledDate": "2026-11-14",
+  "location": null,
+  "artists": [
+   {
+    "name": "Young K",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9816",
+  "slug": "05ukvu0smc",
+  "title": "MBC 라디오스타 (Young K)",
+  "body": null,
+  "category": "SHOW",
+  "isAllDay": true,
+  "scheduledAt": "2026-11-18T00:00:00+09:00",
+  "scheduledDate": "2026-11-18",
+  "location": null,
+  "artists": [
+   {
+    "name": "Young K",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9877",
+  "slug": "qnc9m8i68w",
+  "title": "tvN 놀라운 토요일 (Young K)",
+  "body": null,
+  "category": "SHOW",
+  "isAllDay": true,
+  "scheduledAt": "2026-11-21T00:00:00+09:00",
+  "scheduledDate": "2026-11-21",
+  "location": null,
+  "artists": [
+   {
+    "name": "Young K",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9900",
+  "slug": "fc83lu51yq",
+  "title": "Young K Solo Tour <YOUNGEST> in TAIPEI DAY1",
+  "body": null,
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2026-11-28T00:00:00+09:00",
+  "scheduledDate": "2026-11-28",
+  "location": null,
+  "artists": [
+   {
+    "name": "Young K",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9886",
+  "slug": "l0928quaw4",
+  "title": "tvN 놀라운 토요일 (Young K)",
+  "body": null,
+  "category": "SHOW",
+  "isAllDay": true,
+  "scheduledAt": "2026-11-28T00:00:00+09:00",
+  "scheduledDate": "2026-11-28",
+  "location": null,
+  "artists": [
+   {
+    "name": "Young K",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9346",
+  "slug": "5m24l73evg",
+  "title": "Young K Solo Tour <YOUNGEST> in TAIPEI DAY2",
+  "body": "",
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2026-11-29T00:00:00+09:00",
+  "scheduledDate": "2026-11-29",
+  "location": null,
+  "artists": [
+   {
+    "name": "Young K",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9899",
+  "slug": "a7e4s4fq51",
+  "title": "MBC 전지적 참견 시점 (Young K)",
+  "body": null,
+  "category": "SHOW",
+  "isAllDay": true,
+  "scheduledAt": "2026-12-05T00:00:00+09:00",
+  "scheduledDate": "2026-12-05",
+  "location": null,
+  "artists": [
+   {
+    "name": "Young K",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9898",
+  "slug": "0cdbiwslfc",
+  "title": "tvN 놀라운 토요일 (Young K)",
+  "body": null,
+  "category": "SHOW",
+  "isAllDay": true,
+  "scheduledAt": "2026-12-05T00:00:00+09:00",
+  "scheduledDate": "2026-12-05",
+  "location": null,
+  "artists": [
+   {
+    "name": "Young K",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9778",
+  "slug": "th57m3h2wm",
+  "title": "AAA 2026 (원필)",
+  "body": "",
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2026-12-05T00:00:00+09:00",
+  "scheduledDate": "2026-12-05",
+  "location": null,
+  "artists": [
+   {
+    "name": "WONPIL",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9811",
+  "slug": "3as384b3w2",
+  "title": "2026 DAY6 Special Concert ‘The Present’ DAY1",
+  "body": null,
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2026-12-18T00:00:00+09:00",
+  "scheduledDate": "2026-12-18",
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9812",
+  "slug": "693xtglw9t",
+  "title": "2026 DAY6 Special Concert ‘The Present’ DAY2",
+  "body": null,
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2026-12-19T00:00:00+09:00",
+  "scheduledDate": "2026-12-19",
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9813",
+  "slug": "cinuz1em6o",
+  "title": "2026 DAY6 Special Concert ‘The Present’ DAY3",
+  "body": null,
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2026-12-20T00:00:00+09:00",
+  "scheduledDate": "2026-12-20",
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9780",
+  "slug": "0cj7r7d8xz",
+  "title": "2026 K-WONDER CONCERT <Band Stage> IN TAIPEI",
+  "body": "",
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2026-12-27T00:00:00+09:00",
+  "scheduledDate": "2026-12-27",
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "8982",
+  "slug": "vpj0wgbyba",
+  "title": "Happy Birthday Young K ♡",
+  "body": null,
+  "category": "ANNIVERSARY",
+  "isAllDay": false,
+  "scheduledAt": "2026-12-19T00:00:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [
+   {
+    "name": "Young K",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9347",
+  "slug": "v4dme0gz9n",
+  "title": "Young K Solo Tour <YOUNGEST> in HONG KONG",
+  "body": "",
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2027-01-15T00:00:00+09:00",
+  "scheduledDate": "2027-01-15",
+  "location": null,
+  "artists": [
+   {
+    "name": "Young K",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9348",
+  "slug": "r67ocx7u4z",
+  "title": "Young K Solo Tour <YOUNGEST> in SINGAPORE",
+  "body": "",
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2027-01-23T00:00:00+09:00",
+  "scheduledDate": "2027-01-23",
+  "location": null,
+  "artists": [
+   {
+    "name": "Young K",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9901",
+  "slug": "xbc62144gz",
+  "title": "Young K Solo Tour <YOUNGEST> in JAPAN DAY1",
+  "body": null,
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2027-02-13T00:00:00+09:00",
+  "scheduledDate": "2027-02-13",
+  "location": null,
+  "artists": [
+   {
+    "name": "Young K",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9902",
+  "slug": "na4ntxdu0w",
+  "title": "Young K Solo Tour <YOUNGEST> in JAPAN DAY2",
+  "body": null,
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2027-02-14T00:00:00+09:00",
+  "scheduledDate": "2027-02-14",
+  "location": null,
+  "artists": [
+   {
+    "name": "Young K",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9349",
+  "slug": "hw6wde9s0l",
+  "title": "Young K Solo Tour <YOUNGEST> in MANILA",
+  "body": "",
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2027-02-20T00:00:00+09:00",
+  "scheduledDate": "2027-02-20",
+  "location": null,
+  "artists": [
+   {
+    "name": "Young K",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9350",
+  "slug": "m7op4a41ek",
+  "title": "Young K Solo Tour <YOUNGEST> in KUALA LUMPUR",
+  "body": "",
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2027-03-20T00:00:00+09:00",
+  "scheduledDate": "2027-03-20",
+  "location": null,
+  "artists": [
+   {
+    "name": "Young K",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ }
+]

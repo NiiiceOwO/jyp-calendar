@@ -1,0 +1,400 @@
+[
+ {
+  "id": "9537",
+  "slug": "taza32hc72",
+  "title": "KBS2 불후의 명곡 - 2026 궁중문화축전 특집 특별공연",
+  "body": "KBS2 불후의 명곡 - 2026 궁중문화축전 특집 특별공연",
+  "category": "EVENT",
+  "isAllDay": false,
+  "scheduledAt": "2026-10-06T17:00:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9584",
+  "slug": "azwl9pvfea",
+  "title": "KBS2 뮤직뱅크 인 바르셀로나",
+  "body": "KBS2 뮤직뱅크 인 바르셀로나",
+  "category": "SHOW",
+  "isAllDay": false,
+  "scheduledAt": "2026-10-07T21:50:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "8860",
+  "slug": "3qrptwv11s",
+  "title": "HAPPY LILY DAY",
+  "body": "HAPPY LILY DAY",
+  "category": "ANNIVERSARY",
+  "isAllDay": false,
+  "scheduledAt": "2026-10-17T00:00:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [
+   {
+    "name": "릴리",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9422",
+  "slug": "52dsi5kdxo",
+  "title": "2026 NOL FESTIVAL",
+  "body": "2026 NOL FESTIVAL",
+  "category": "EVENT",
+  "isAllDay": false,
+  "scheduledAt": "2026-10-18T00:00:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9651",
+  "slug": "dnziq75grw",
+  "title": "NMIXX 6th EP “Strange Muse” Release",
+  "body": "NMIXX 6th EP “Strange Muse” Release",
+  "category": "RELEASE",
+  "isAllDay": false,
+  "scheduledAt": "2026-10-19T18:00:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9652",
+  "slug": "dwh9f9ov85",
+  "title": "Mnet M COUNTDOWN",
+  "body": "Mnet M COUNTDOWN",
+  "category": "SHOW",
+  "isAllDay": false,
+  "scheduledAt": "2026-10-22T18:00:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9666",
+  "slug": "fzh84a4jz4",
+  "title": "KBS2 뮤직뱅크",
+  "body": "KBS2 뮤직뱅크",
+  "category": "SHOW",
+  "isAllDay": false,
+  "scheduledAt": "2026-10-23T17:15:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9668",
+  "slug": "l1r3nh2cv1",
+  "title": "MBC 쇼! 음악중심",
+  "body": "MBC 쇼! 음악중심",
+  "category": "SHOW",
+  "isAllDay": false,
+  "scheduledAt": "2026-10-24T15:20:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9674",
+  "slug": "wfeozq5pr1",
+  "title": "KBS2 살림하는 남자들 시즌 2",
+  "body": "KBS2 살림하는 남자들 시즌 2",
+  "category": "SHOW",
+  "isAllDay": false,
+  "scheduledAt": "2026-10-24T22:35:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [
+   {
+    "name": "설윤",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9672",
+  "slug": "apaksmloeg",
+  "title": "SBS 인기가요",
+  "body": "SBS 인기가요",
+  "category": "SHOW",
+  "isAllDay": false,
+  "scheduledAt": "2026-10-25T15:20:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9677",
+  "slug": "mu6flsstca",
+  "title": "KBS2 개그콘서트",
+  "body": "KBS2 개그콘서트",
+  "category": "SHOW",
+  "isAllDay": false,
+  "scheduledAt": "2026-10-25T22:35:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [
+   {
+    "name": "해원",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9745",
+  "slug": "x81bbndam3",
+  "title": "Mnet M COUNTDOWN PLAYFESTA",
+  "body": "Mnet M COUNTDOWN PLAYFESTA",
+  "category": "SHOW",
+  "isAllDay": false,
+  "scheduledAt": "2026-10-29T18:00:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9739",
+  "slug": "pnzp0qz7e5",
+  "title": "KBS2 뮤직뱅크",
+  "body": "KBS2 뮤직뱅크",
+  "category": "SHOW",
+  "isAllDay": false,
+  "scheduledAt": "2026-10-30T17:15:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9747",
+  "slug": "pec1c2t5l5",
+  "title": "MBC 쇼! 음악중심",
+  "body": "MBC 쇼! 음악중심",
+  "category": "SHOW",
+  "isAllDay": false,
+  "scheduledAt": "2026-10-31T15:20:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9756",
+  "slug": "ybb1mjr68w",
+  "title": "KBS2 불후의 명곡",
+  "body": "KBS2 불후의 명곡",
+  "category": "SHOW",
+  "isAllDay": false,
+  "scheduledAt": "2026-10-31T18:05:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9757",
+  "slug": "qci7b8c154",
+  "title": "tvN 놀라운 토요일",
+  "body": "tvN 놀라운 토요일",
+  "category": "SHOW",
+  "isAllDay": false,
+  "scheduledAt": "2026-10-31T19:30:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [
+   {
+    "name": "릴리",
+    "__typename": "Artist"
+   },
+   {
+    "name": "설윤",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9755",
+  "slug": "mmam8xeq3h",
+  "title": "SBS 인기가요",
+  "body": "SBS 인기가요",
+  "category": "SHOW",
+  "isAllDay": false,
+  "scheduledAt": "2026-11-01T15:20:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9746",
+  "slug": "m5ftoybytp",
+  "title": "MBC 라디오스타",
+  "body": "MBC 라디오스타",
+  "category": "SHOW",
+  "isAllDay": false,
+  "scheduledAt": "2026-11-04T22:30:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [
+   {
+    "name": "릴리",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9771",
+  "slug": "kihaxlo5rd",
+  "title": "NMIXX JAPAN DEBUT SHOWCASE <N=MIXX> IN TOKYO",
+  "body": "NMIXX JAPAN DEBUT SHOWCASE <N=MIXX> IN TOKYO",
+  "category": "EVENT",
+  "isAllDay": false,
+  "scheduledAt": "2026-11-07T18:00:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9772",
+  "slug": "0x674cbug5",
+  "title": "NMIXX JAPAN DEBUT SHOWCASE <N=MIXX> IN TOKYO",
+  "body": "NMIXX JAPAN DEBUT SHOWCASE <N=MIXX> IN TOKYO",
+  "category": "EVENT",
+  "isAllDay": false,
+  "scheduledAt": "2026-11-08T17:30:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9608",
+  "slug": "nn0b3fv79s",
+  "title": "NMIXX 1ST WORLD TOUR <EPISODE 1: ZERO FRONTIER> FINALE",
+  "body": "NMIXX 1ST WORLD TOUR <EPISODE 1: ZERO FRONTIER> FINALE",
+  "category": "EVENT",
+  "isAllDay": false,
+  "scheduledAt": "2026-11-27T19:00:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9609",
+  "slug": "g2mezg4efw",
+  "title": "NMIXX 1ST WORLD TOUR <EPISODE 1: ZERO FRONTIER> FINALE",
+  "body": "NMIXX 1ST WORLD TOUR <EPISODE 1: ZERO FRONTIER> FINALE",
+  "category": "EVENT",
+  "isAllDay": false,
+  "scheduledAt": "2026-11-28T17:00:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9610",
+  "slug": "4ndzoas1g6",
+  "title": "NMIXX 1ST WORLD TOUR <EPISODE 1: ZERO FRONTIER> FINALE",
+  "body": "NMIXX 1ST WORLD TOUR <EPISODE 1: ZERO FRONTIER> FINALE",
+  "category": "EVENT",
+  "isAllDay": false,
+  "scheduledAt": "2026-11-29T16:00:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9533",
+  "slug": "yk3tldmcsa",
+  "title": "2026 Asia Artist Awards in Kaohsiung",
+  "body": "2026 Asia Artist Awards in Kaohsiung",
+  "category": "EVENT",
+  "isAllDay": false,
+  "scheduledAt": "2026-12-06T00:00:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9773",
+  "slug": "qy2jbylygb",
+  "title": "NMIXX JAPAN DEBUT SHOWCASE <N=MIXX> IN AICHI",
+  "body": "NMIXX JAPAN DEBUT SHOWCASE <N=MIXX> IN AICHI",
+  "category": "EVENT",
+  "isAllDay": false,
+  "scheduledAt": "2026-12-12T18:00:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9774",
+  "slug": "clxkzvqxa2",
+  "title": "NMIXX JAPAN DEBUT SHOWCASE <N=MIXX> IN AICHI",
+  "body": "NMIXX JAPAN DEBUT SHOWCASE <N=MIXX> IN AICHI",
+  "category": "EVENT",
+  "isAllDay": false,
+  "scheduledAt": "2026-12-13T00:00:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9885",
+  "slug": "6i9qbmxxpf",
+  "title": "SBS 2026 가요대전",
+  "body": "SBS 2026 가요대전",
+  "category": "SHOW",
+  "isAllDay": false,
+  "scheduledAt": "2026-12-24T00:00:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "8861",
+  "slug": "37yh8b5v94",
+  "title": "HAPPY BAE DAY",
+  "body": "HAPPY BAE DAY",
+  "category": "ANNIVERSARY",
+  "isAllDay": false,
+  "scheduledAt": "2026-12-28T00:00:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [
+   {
+    "name": "배이",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ }
+]
