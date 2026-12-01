@@ -277,6 +277,10 @@
   {
    "handle": "@SBS_Radio",
    "label": "SBS Radio"
+  },
+  {
+   "handle": "@KBS_CoolFM",
+   "label": "KBS Cool FM"
   }
  ]
 }
