@@ -78,6 +78,32 @@
   "__typename": "Schedule"
  },
  {
+  "id": "9904",
+  "slug": "99j8uzqwwd",
+  "title": "2026 Asia Artist Awards",
+  "body": "2026 Asia Artist Awards",
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2026-12-01T00:00:00+09:00",
+  "scheduledDate": "2026-12-01",
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9903",
+  "slug": "c25dlcoh05",
+  "title": "2026 Asia Artist Awards",
+  "body": "2026 Asia Artist Awards",
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2026-12-05T00:00:00+09:00",
+  "scheduledDate": "2026-12-05",
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
   "id": "9830",
   "slug": "9s138wmwgk",
   "title": "NEXZ 2ND FAN MEETING ˙˚*.❅ 𝐌𝐄𝐑𝐑𝐘 𝐌𝐄𝐑𝐑𝐘 𝐍𝐄𝐗𝟐𝐘! ❆.*˚˙",

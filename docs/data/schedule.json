@@ -2066,9 +2066,24 @@
   "members": [
    "채령"
   ],
-  "category": "concert",
+  "category": "fansign",
   "official_category": "EVENT",
   "title": "CHAERYEONG <Lovesick> VIDEO CALL EVENT",
+  "location": null,
+  "url": null
+ },
+ {
+  "id": "sch_9904",
+  "source": "official_schedule",
+  "date": "2026-12-01",
+  "time": null,
+  "groups": [
+   "nexz"
+  ],
+  "members": [],
+  "category": "award",
+  "official_category": "EVENT",
+  "title": "2026 Asia Artist Awards",
   "location": null,
   "url": null
  },
@@ -2169,6 +2184,21 @@
   "url": null
  },
  {
+  "id": "sch_9903",
+  "source": "official_schedule",
+  "date": "2026-12-05",
+  "time": null,
+  "groups": [
+   "nexz"
+  ],
+  "members": [],
+  "category": "award",
+  "official_category": "EVENT",
+  "title": "2026 Asia Artist Awards",
+  "location": null,
+  "url": null
+ },
+ {
   "id": "sch_9533",
   "source": "official_schedule",
   "date": "2026-12-05",
@@ -2263,7 +2293,7 @@
   "members": [
    "채령"
   ],
-  "category": "concert",
+  "category": "fansign",
   "official_category": "EVENT",
   "title": "CHAERYEONG <Lovesick> VIDEO CALL EVENT",
   "location": null,
@@ -2652,7 +2682,7 @@
   "members": [
    "채령"
   ],
-  "category": "concert",
+  "category": "fansign",
   "official_category": "EVENT",
   "title": "CHAERYEONG <Lovesick> FANSIGN & SPECIAL & VIDEO CALL EVENT in BEIJING",
   "location": null,
