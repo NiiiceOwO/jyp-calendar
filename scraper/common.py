@@ -60,6 +60,22 @@ def classify(title, description=""):
     return "other"
 
 
+_YYMMDD = re.compile(r"(?<!\d)(\d{2})(\d{2})(\d{2})(?!\d)")
+
+
+def event_date(title, upload_date):
+    """標題裡有 261127 這種日期碼（實際播出日）就用它，否則用上片日。只接受上片前 60 天內。"""
+    up = datetime.strptime(upload_date, "%Y-%m-%d")
+    for m in _YYMMDD.finditer(title):
+        try:
+            d = datetime(2000 + int(m[1]), int(m[2]), int(m[3]))
+        except ValueError:
+            continue
+        if 0 <= (up - d).days <= 60:
+            return d.strftime("%Y-%m-%d")
+    return upload_date
+
+
 def match_groups(title, description="", allow_solo=False):
     """回傳影片標題提到的團體 id 清單。allow_solo=True 時也比對成員名（只用在 JYP 自家頻道，避免誤判）。"""
     text = f"{title}\n{description[:300]}"

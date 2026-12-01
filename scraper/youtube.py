@@ -8,7 +8,7 @@ import sys
 
 import requests
 
-from common import ARTISTS, DATA, classify, load_json, match_groups, save_json, to_tpe
+from common import ARTISTS, DATA, classify, event_date, load_json, match_groups, save_json, to_tpe
 
 API = "https://www.googleapis.com/youtube/v3"
 KEY = os.environ.get("YT_API_KEY")
@@ -117,6 +117,8 @@ def main():
 
     for v in store.values():  # 分類規則改了也會套用到舊影片
         v["category"] = classify(v["title"])
+        v.setdefault("upload_date", v["date"])  # 保留真正上片日
+        v["date"] = event_date(v["title"], v["upload_date"])  # 標題有 261127 → 放實際播出日
     save_json(RESOLVED, cache)
     vids = sorted(store.values(), key=lambda v: (v["date"], v["time"]), reverse=True)
     save_json(VIDEOS, vids)
