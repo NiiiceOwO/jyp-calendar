@@ -33,6 +33,12 @@ jobs:
           YT_PAGES: ${{ github.event.inputs.yt_pages || '1' }}
         continue-on-error: true
 
+      - name: 每日搜尋補漏（一天一次）
+        run: python scraper/yt_search.py
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+        continue-on-error: true
+
       - name: 合併資料
         run: python scraper/build.py
 
