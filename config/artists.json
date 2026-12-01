@@ -273,6 +273,10 @@
   {
    "handle": "@idolradio",
    "label": "MBC 라디오"
+  },
+  {
+   "handle": "@SBS_Radio",
+   "label": "SBS Radio"
   }
  ]
 }
