@@ -60,7 +60,7 @@ def classify(title, description=""):
     return "other"
 
 
-_YYMMDD = re.compile(r"(?<!\d)(\d{2})(\d{2})(\d{2})(?!\d)")
+_YYMMDD = re.compile(r"(?<!\d)(\d{2})(\d{2})(\d{2})(?![\d번])")  # 「261109번」是歌曲編號不是日期
 
 
 def event_date(title, upload_date):

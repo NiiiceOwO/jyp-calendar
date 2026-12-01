@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T02:36+08:00",
+ "updated_at": "2026-12-02T02:37+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -74693,22 +74693,6 @@
    "status": "available"
   },
   {
-   "id": "yt_Cb03E-aAyyY",
-   "source": "youtube",
-   "date": "2026-11-09",
-   "time": "15:00",
-   "groups": [
-    "itzy"
-   ],
-   "category": "shorts",
-   "title": "다음곡 [261109번] Lovesick 🎤💕 #ITZY #CHAERYEONG #채령 #Chaeryeong_Lovesick #shorts",
-   "url": "https://www.youtube.com/watch?v=Cb03E-aAyyY",
-   "thumbnail": "https://i.ytimg.com/vi/Cb03E-aAyyY/mqdefault.jpg",
-   "channel": "ITZY",
-   "upload_date": "2026-11-11",
-   "status": "available"
-  },
-  {
    "id": "yt_pe-rk1ekb4w",
    "source": "youtube",
    "date": "2026-11-09",
@@ -75282,6 +75266,22 @@
    "url": "https://www.youtube.com/watch?v=oJrKKBG_H2U",
    "thumbnail": "https://i.ytimg.com/vi/oJrKKBG_H2U/mqdefault.jpg",
    "channel": "TWICE",
+   "upload_date": "2026-11-11",
+   "status": "available"
+  },
+  {
+   "id": "yt_Cb03E-aAyyY",
+   "source": "youtube",
+   "date": "2026-11-11",
+   "time": "15:00",
+   "groups": [
+    "itzy"
+   ],
+   "category": "shorts",
+   "title": "다음곡 [261109번] Lovesick 🎤💕 #ITZY #CHAERYEONG #채령 #Chaeryeong_Lovesick #shorts",
+   "url": "https://www.youtube.com/watch?v=Cb03E-aAyyY",
+   "thumbnail": "https://i.ytimg.com/vi/Cb03E-aAyyY/mqdefault.jpg",
+   "channel": "ITZY",
    "upload_date": "2026-11-11",
    "status": "available"
   },

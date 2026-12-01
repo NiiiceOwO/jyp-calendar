@@ -5627,6 +5627,21 @@
   "upload_date": "2026-11-11"
  },
  {
+  "id": "yt_Cb03E-aAyyY",
+  "source": "youtube",
+  "date": "2026-11-11",
+  "time": "15:00",
+  "groups": [
+   "itzy"
+  ],
+  "category": "shorts",
+  "title": "다음곡 [261109번] Lovesick 🎤💕 #ITZY #CHAERYEONG #채령 #Chaeryeong_Lovesick #shorts",
+  "url": "https://www.youtube.com/watch?v=Cb03E-aAyyY",
+  "thumbnail": "https://i.ytimg.com/vi/Cb03E-aAyyY/mqdefault.jpg",
+  "channel": "ITZY",
+  "upload_date": "2026-11-11"
+ },
+ {
   "id": "yt_oJrKKBG_H2U",
   "source": "youtube",
   "date": "2026-11-11",
@@ -6165,21 +6180,6 @@
   "thumbnail": "https://i.ytimg.com/vi/pe-rk1ekb4w/mqdefault.jpg",
   "channel": "JYP Entertainment",
   "upload_date": "2026-11-09"
- },
- {
-  "id": "yt_Cb03E-aAyyY",
-  "source": "youtube",
-  "date": "2026-11-09",
-  "time": "15:00",
-  "groups": [
-   "itzy"
-  ],
-  "category": "shorts",
-  "title": "다음곡 [261109번] Lovesick 🎤💕 #ITZY #CHAERYEONG #채령 #Chaeryeong_Lovesick #shorts",
-  "url": "https://www.youtube.com/watch?v=Cb03E-aAyyY",
-  "thumbnail": "https://i.ytimg.com/vi/Cb03E-aAyyY/mqdefault.jpg",
-  "channel": "ITZY",
-  "upload_date": "2026-11-11"
  },
  {
   "id": "yt_ykkIXBdQbW0",
