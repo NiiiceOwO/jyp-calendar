@@ -19,7 +19,15 @@
     "MMA",
     "Melon Music",
     "Circle Chart",
-    "AAA"
+    "AAA",
+    "紅白",
+    "歌謡祭",
+    "レコード大賞",
+    "FNS",
+    "ミュージックステーション",
+    "Mステ",
+    "CDTV",
+    "Music Station"
    ]
   },
   {
@@ -61,7 +69,10 @@
     "Comeback Stage",
     "컴백무대",
     "방송",
-    "MusicCore"
+    "MusicCore",
+    "8D Bank",
+    "릴레이노래",
+    "Relay Song"
    ]
   },
   {
@@ -107,7 +118,28 @@
     "Ride the Car",
     "2TZY",
     "kNOw맘대로",
-    "Ep."
+    "Ep.",
+    "特番",
+    "しゃべくり",
+    "バラエティ",
+    "ゲーム",
+    "対決",
+    "企画",
+    "インタビュー",
+    "Interview",
+    "くじ",
+    "ガチャ",
+    "SKZ-RECORD",
+    "Cover",
+    "Covered by",
+    "dingo Live",
+    "XHBD_Project",
+    "TW-DAY",
+    "Xdinary Days",
+    "수배라",
+    "댕냥스쿨",
+    "SKZmas",
+    "Mmchk"
    ]
   },
   {
@@ -160,7 +192,20 @@
     "DOME",
     "돔",
     "Encore",
-    "앙코르"
+    "앙코르",
+    "ドーム",
+    "ツアー",
+    "ライブ",
+    "LIVE TOUR",
+    "スタジアム",
+    "アリーナ",
+    "Full Performance",
+    "STRAYCITY",
+    "Palco Mundo",
+    "Rock in Rio",
+    "공연",
+    "LIVE】",
+    "【LIVE"
    ]
   },
   {
@@ -175,7 +220,9 @@
     "FANMEETING",
     "팬콘",
     "Fan-Con",
-    "Fancon"
+    "Fancon",
+    "ファンミーティング",
+    "ファンミ"
    ]
   },
   {
@@ -193,7 +240,13 @@
     "Relay Dance",
     "릴레이 댄스",
     "Challenge",
-    "챌린지"
+    "챌린지",
+    "ダンス",
+    "チャレンジ",
+    "振付",
+    " Dance",
+    "Band Practice",
+    "Practice Video"
    ]
   },
   {
@@ -221,7 +274,12 @@
     "Visual Film",
     "Countdown Live",
     "INST. CLIP",
-    "Big Screen"
+    "Big Screen",
+    "予告",
+    "ティザー",
+    "先行公開",
+    "発売まで",
+    "カウントダウン"
    ]
   },
   {
@@ -235,7 +293,8 @@
     "Music Video",
     "뮤직비디오",
     "Official MV",
-    "Lyric Video"
+    "Lyric Video",
+    "ミュージックビデオ"
    ]
   },
   {
@@ -273,7 +332,21 @@
     "Session",
     "Message",
     "인사",
-    "Welcome Video"
+    "Welcome Video",
+    "ビハインド",
+    "メイキング",
+    "オフショット",
+    "衣装紹介",
+    "舞台裏",
+    "挨拶",
+    "ご挨拶",
+    "プレゼント",
+    "Outfit",
+    "Greeting Card",
+    "GIFT FOR ONCE",
+    "Changing",
+    "In the Dollhouse",
+    "The Present"
    ]
   },
   {
@@ -293,7 +366,14 @@
     "Album Sampler",
     "Live Album",
     "SPECIAL ALBUM",
-    "Track "
+    "Track ",
+    "リリース",
+    "発売",
+    "アルバム紹介",
+    "Japanese ver",
+    "Official Audio",
+    "SINGLE",
+    "Album"
    ]
   },
   {
@@ -308,7 +388,13 @@
     "기념일",
     "주년",
     "Dol Party",
-    "STAYweeK"
+    "STAYweeK",
+    "周年",
+    "誕生日",
+    "ハピバ",
+    "記念",
+    "DAY]",
+    "HAPPY "
    ]
   },
   {
