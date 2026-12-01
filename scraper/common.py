@@ -46,8 +46,12 @@ _GROUP_RULES = [
 ]
 
 
+_HASHTAG = re.compile(r"(?<!\[)#[^\s#\]]+")  # 「[#2026MAMA]」這種括號裡的當正文，保留
+
+
 def classify(title, description=""):
-    text = f"{title}\n{description[:300]}"
+    # hashtag 不算數：「#런닝맨」只是標籤，不代表這支是節目本身
+    text = _HASHTAG.sub(" ", f"{title}\n{description[:300]}")
     for cid, pats in _CAT_RULES:
         if any(p.search(text) for p in pats):
             return cid
