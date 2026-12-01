@@ -53,9 +53,17 @@ docs/index.html（GitHub Pages）讀 events.json，畫年曆、月曆、日曆
 - [x] 建立 `.github/workflows/update.yml`。網頁上傳會略過點開頭的資料夾，要用 git push 或在網頁上「Create new file」建立
 - [x] 申請 YouTube Data API v3 key，設成 repo secret `YT_API_KEY`
 - [x] Settings → Pages：選 main 分支、/docs 資料夾
-- [ ] 手動跑一次 workflow（12/01 第一次：官網 202 筆 OK；YouTube 因單一頻道 404 整支中斷，已改成跳過出錯頻道），`yt_pages=10` 先補舊影片
-- [ ] 核對 YouTube handle：artists.json 裡標 `verify:true` 的都是推測的，第一次執行的 log 會列出找不到的
+- [x] 手動跑一次 workflow（12/01 第一次：官網 202 筆 OK；YouTube 因單一頻道 404 整支中斷，已改成跳過出錯頻道），`yt_pages=10` 先補舊影片
+- [x] 核對 YouTube handle：artists.json 裡標 `verify:true` 的都是推測的，第一次執行的 log 會列出找不到的
 - [ ] 看實際資料調整分類關鍵字
+
+## 12/01 下午更新
+- 頻道全部核對過（XH=@xdinaryheroesofficial、SKZ JAPAN=@StrayKidsJapanOfficial、Mnet=@Mnet、dingo=@dingomusic）；廣播：@idolradio、@radiombc、@SBS_Radio、@KBS_CoolFM
+- 分類新增「短影音 shorts」（標題 2 個以上 # 或「| #」）；youtube.py 每次會用新規則重新分類舊影片
+- scraper/yt_search.py：每日一次搜尋團名補外部頻道影片（訂閱>=10萬、標題/頻道要有韓日文、排除 reaction/#fyp），source=youtube_search，網頁標「其他頻道」
+- docs/data/external_channels.json：外部頻道出現次數，妮絲說「飯糰 外部頻道」就列給她挑要不要加進正式清單
+- 妮絲看到已知頻道會直接丟 @handle，確認官方後加入 artists.json shared_channels
+- 待辦：日文標題（JAPAN 頻道）多落在「其他」，要補日文分類關鍵字
 
 ## 待解決／想法
 - TWICE 的未來行程來源（官網是空的）：可以考慮官方 X、Weverse、fans.jype.com（API 回傳的 fansKey 有提示）
