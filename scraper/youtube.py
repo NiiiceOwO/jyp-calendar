@@ -97,7 +97,12 @@ def main():
             continue
         if not ch:
             continue
-        for it in fetch_uploads(ch["uploads"]):
+        try:
+            items = list(fetch_uploads(ch["uploads"]))
+        except requests.HTTPError as e:
+            print(f"[錯誤] {handle} 影片清單讀取失敗，跳過：{e}", file=sys.stderr)
+            continue
+        for it in items:
             sn = it["snippet"]
             if sn.get("title") in ("Private video", "Deleted video"):
                 continue

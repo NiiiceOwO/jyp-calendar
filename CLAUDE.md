@@ -1,6 +1,6 @@
 # JYP 物料行事曆 — 專案交接（給 Claude Code）
 
-擁有者：妮絲（Eunice）｜最後更新：2026-12-01 11:23（台北時間）
+擁有者：妮絲（Eunice）｜最後更新：2026-12-01 12:00（台北時間）
 
 ## 和妮絲合作的方式
 - 用繁體中文回答，條列清楚；專業英文術語和縮寫保持原文
@@ -49,11 +49,11 @@ docs/index.html（GitHub Pages）讀 events.json，畫年曆、月曆、日曆
 - [x] 範例預覽頁：https://claude.ai/artifact/87sa919Y1ff5FbcfaSQEnd
 - [x] GitHub 帳號 NiiiceOwO、repo `jyp-calendar`（Public）已建立
 - [x] 已上傳第一版：config、docs、scraper、README.md、requirements.txt
-- [ ] 重新上傳更新版（jyp_schedule.py 改成直接打 API；artists.json 加 jype_group_id；categories.json 加發行、生日／紀念日，並調整順序；requirements.txt 拿掉 playwright；index.html 顯示成員和地點）
-- [ ] 建立 `.github/workflows/update.yml`。網頁上傳會略過點開頭的資料夾，要用 git push 或在網頁上「Create new file」建立
-- [ ] 申請 YouTube Data API v3 key，設成 repo secret `YT_API_KEY`
-- [ ] Settings → Pages：選 main 分支、/docs 資料夾
-- [ ] 手動跑一次 workflow，`yt_pages=10` 先補舊影片
+- [x] 重新上傳更新版（jyp_schedule.py 改成直接打 API；artists.json 加 jype_group_id；categories.json 加發行、生日／紀念日，並調整順序；requirements.txt 拿掉 playwright；index.html 顯示成員和地點）
+- [x] 建立 `.github/workflows/update.yml`。網頁上傳會略過點開頭的資料夾，要用 git push 或在網頁上「Create new file」建立
+- [x] 申請 YouTube Data API v3 key，設成 repo secret `YT_API_KEY`
+- [x] Settings → Pages：選 main 分支、/docs 資料夾
+- [ ] 手動跑一次 workflow（12/01 第一次：官網 202 筆 OK；YouTube 因單一頻道 404 整支中斷，已改成跳過出錯頻道），`yt_pages=10` 先補舊影片
 - [ ] 核對 YouTube handle：artists.json 裡標 `verify:true` 的都是推測的，第一次執行的 log 會列出找不到的
 - [ ] 看實際資料調整分類關鍵字
 
