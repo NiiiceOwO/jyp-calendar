@@ -1,0 +1,45 @@
+name: 自動更新行程與物料
+
+on:
+  schedule:
+    - cron: "17 */2 * * *"   # 每 2 小時（UTC 時間的第 17 分）
+  workflow_dispatch:          # 也可以在 Actions 頁面手動按「Run workflow」
+    inputs:
+      yt_pages:
+        description: "每個頻道抓幾頁（1 頁 = 50 支）。第一次補舊片可填 10"
+        default: "1"
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+
+      - name: 官網行程
+        run: python scraper/jyp_schedule.py
+        continue-on-error: true
+
+      - name: YouTube 影片
+        run: python scraper/youtube.py
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          YT_PAGES: ${{ github.event.inputs.yt_pages || '1' }}
+        continue-on-error: true
+
+      - name: 合併資料
+        run: python scraper/build.py
+
+      - name: 存檔
+        run: |
+          git config user.name "jyp-calendar-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "自動更新 $(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M')"
+          git push

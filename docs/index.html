@@ -190,7 +190,7 @@ function ev(e){
   const links=vids.length?`<div class="links">${vids.map(v=>`<a href="${esc(v.url)}" target="_blank" rel="noopener">▶ <span>觀看 보기${v.channel?' · '+esc(v.channel):''}</span></a>`).join('')}</div>`
     :`<span class="wait-tag">⏳ 待上片 <span class="ko">영상 대기 중</span></span>`;
   const tz=e.time_zone==='KST'?'韓國時間':'台北時間';
-  return `<div class="ev"><div class="t">${esc(e.time||'—')}${e.time?`<small>${tz}</small>`:''}</div><div><span class="badge" style="background:${esc(c.color)}">${esc(c.zh)} · ${esc(c.ko)}</span>${e.source==='official_schedule'?'<span class="badge" style="background:#16161a">官網 공식</span>':''}<div class="ti">${esc(e.title)}</div>${links}</div></div>`;
+  return `<div class="ev"><div class="t">${esc(e.time||'—')}${e.time?`<small>${tz}</small>`:''}</div><div><span class="badge" style="background:${esc(c.color)}">${esc(c.zh)} · ${esc(c.ko)}</span>${e.source==='official_schedule'?'<span class="badge" style="background:#16161a">官網 공식</span>':''}<div class="ti">${esc(e.title)}</div>${(e.members&&e.members.length)||e.location?`<div class="ko" style="font-size:13px">${e.members&&e.members.length?'👤 '+esc(e.members.join(', ')):''}${e.location?' 📍 '+esc(e.location):''}</div>`:''}${links}</div></div>`;
 }
 function legend(){return `<div class="legend">${D.groups.map(g=>`<span><i style="background:${esc(g.color)}"></i>${esc(g.name_zh)}</span>`).join('')}<span><i style="border:1.5px dashed var(--mute)"></i>虛線＝待上片 영상 대기</span></div>`}
 

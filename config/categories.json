@@ -61,6 +61,31 @@
    ]
   },
   {
+   "id": "variety",
+   "zh": "節目",
+   "ko": "예능",
+   "color": "#2563EB",
+   "keywords": [
+    "아는 형님",
+    "아는형님",
+    "놀라운 토요일",
+    "놀토",
+    "런닝맨",
+    "주간아이돌",
+    "Weekly Idol",
+    "유 퀴즈",
+    "전지적",
+    "나 혼자",
+    "라디오스타",
+    "문명특급",
+    "SKZ CODE",
+    "TIME TO TWICE",
+    "Variety",
+    "예능",
+    "Knowing Bros"
+   ]
+  },
+  {
    "id": "radio",
    "zh": "廣播",
    "ko": "라디오",
@@ -197,29 +222,18 @@
    ]
   },
   {
-   "id": "variety",
-   "zh": "節目",
-   "ko": "예능",
-   "color": "#2563EB",
-   "keywords": [
-    "아는 형님",
-    "아는형님",
-    "놀라운 토요일",
-    "놀토",
-    "런닝맨",
-    "주간아이돌",
-    "Weekly Idol",
-    "유 퀴즈",
-    "전지적",
-    "나 혼자",
-    "라디오스타",
-    "문명특급",
-    "SKZ CODE",
-    "TIME TO TWICE",
-    "Variety",
-    "예능",
-    "Knowing Bros"
-   ]
+   "id": "release",
+   "zh": "發行",
+   "ko": "발매",
+   "color": "#BE123C",
+   "keywords": []
+  },
+  {
+   "id": "anniversary",
+   "zh": "生日/紀念日",
+   "ko": "생일·기념일",
+   "color": "#F472B6",
+   "keywords": []
   },
   {
    "id": "other",
@@ -228,13 +242,5 @@
    "color": "#94A3B8",
    "keywords": []
   }
- ],
- "schedule_category_map": {
-  "_note": "官網行程的分類 → 本系統分類",
-  "Show": "variety",
-  "Release": "mv",
-  "Event": "concert",
-  "Anniversary": "other",
-  "ETC": "other"
- }
+ ]
 }
