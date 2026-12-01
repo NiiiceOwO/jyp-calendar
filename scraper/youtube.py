@@ -115,6 +115,8 @@ def main():
             v = to_video(it, ch, groups)
             store[v["id"]] = v
 
+    for v in store.values():  # 分類規則改了也會套用到舊影片
+        v["category"] = classify(v["title"])
     save_json(RESOLVED, cache)
     vids = sorted(store.values(), key=lambda v: (v["date"], v["time"]), reverse=True)
     save_json(VIDEOS, vids)

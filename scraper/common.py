@@ -33,7 +33,9 @@ def _pattern(keyword):
     """英數字關鍵字用字邊界比對（避免 Log 對到 Blog）；韓/日文直接包含比對。"""
     esc = re.escape(keyword)
     if re.fullmatch(r"[\x20-\x7e]+", keyword):
-        return re.compile(rf"(?<![A-Za-z0-9]){esc}(?![A-Za-z0-9])", re.IGNORECASE)
+        pre = r"(?<![A-Za-z0-9])" if keyword[0].isalnum() else ""
+        post = r"(?![A-Za-z0-9])" if keyword[-1].isalnum() else ""
+        return re.compile(pre + esc + post, re.IGNORECASE)
     return re.compile(esc)
 
 
@@ -49,6 +51,8 @@ def classify(title, description=""):
     for cid, pats in _CAT_RULES:
         if any(p.search(text) for p in pats):
             return cid
+    if title.count("#") >= 2 or "| #" in title:  # 標題一堆 hashtag 的通常是 Shorts
+        return "shorts"
     return "other"
 
 

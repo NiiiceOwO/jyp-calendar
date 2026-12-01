@@ -1,5 +1,5 @@
 {
- "_note": "由上往下比對影片標題，先中先贏。關鍵字不分大小寫。",
+ "_note": "由上往下比對影片標題，先中先贏。關鍵字不分大小寫。標題有 2 個以上 #hashtag 且沒中其他分類 → 短影音。",
  "categories": [
   {
    "id": "award",
@@ -34,7 +34,9 @@
     "Focus Cam",
     "페이스캠",
     "FaceCam",
-    "Close-up"
+    "Close-up",
+    "FIX CAM",
+    "FULL CAM"
    ]
   },
   {
@@ -57,7 +59,9 @@
     "THE SHOW",
     "더쇼",
     "Comeback Stage",
-    "컴백무대"
+    "컴백무대",
+    "방송",
+    "MusicCore"
    ]
   },
   {
@@ -82,7 +86,28 @@
     "TIME TO TWICE",
     "Variety",
     "예능",
-    "Knowing Bros"
+    "Knowing Bros",
+    "ITZY?ITZY!",
+    "DaDa-ITZY",
+    "REAL NEXZ",
+    "NEXZ 우당탕탕",
+    "Lost The Plot",
+    "Leisure With Lily",
+    "Harvestrip",
+    "소스 가이즈",
+    "TWICE REALITY",
+    "SKZ FAMILY",
+    "2 Kids Room",
+    "Chan's Room",
+    "Xdinary Heroes 고정",
+    "EP.",
+    "EP ",
+    "K-bongbakdu",
+    "케봉박두",
+    "Ride the Car",
+    "2TZY",
+    "kNOw맘대로",
+    "Ep."
    ]
   },
   {
@@ -184,7 +209,19 @@
     "Concept Film",
     "Highlight Medley",
     "Preview",
-    "Spoiler"
+    "Spoiler",
+    "Mood Film",
+    "Sneak Peek",
+    "Highlight Sampler",
+    "TIMETABLE",
+    "Scheduler",
+    "Track Manual",
+    "Album Preview",
+    "Concept Photo",
+    "Visual Film",
+    "Countdown Live",
+    "INST. CLIP",
+    "Big Screen"
    ]
   },
   {
@@ -218,7 +255,25 @@
     "Vlog",
     "브이로그",
     "TWICE TV",
-    "SKZ-TALKER"
+    "SKZ-TALKER",
+    "Secret Cut",
+    "Recording Scene",
+    "Recording Behind",
+    "Jacket Shoot",
+    "Photo Shoot",
+    "Commercial",
+    "Cheering Guide",
+    "Making Film",
+    "Rehearsal",
+    "리허설",
+    "[LIVE]",
+    "🔴LIVE",
+    "Documentary",
+    "다큐",
+    "Session",
+    "Message",
+    "인사",
+    "Welcome Video"
    ]
   },
   {
@@ -226,14 +281,46 @@
    "zh": "發行",
    "ko": "발매",
    "color": "#BE123C",
-   "keywords": []
+   "keywords": [
+    "Track Video",
+    "Audio Clip",
+    "Instrumental Film",
+    "Lyric",
+    "Live Clip",
+    "Special Video",
+    "Track 0",
+    "INTRO",
+    "Album Sampler",
+    "Live Album",
+    "SPECIAL ALBUM",
+    "Track "
+   ]
   },
   {
    "id": "anniversary",
    "zh": "生日/紀念日",
    "ko": "생일·기념일",
    "color": "#F472B6",
-   "keywords": []
+   "keywords": [
+    "Anniversary",
+    "Birthday",
+    "생일",
+    "기념일",
+    "주년",
+    "Dol Party",
+    "STAYweeK"
+   ]
+  },
+  {
+   "id": "shorts",
+   "zh": "短影音",
+   "ko": "쇼츠",
+   "color": "#F43F5E",
+   "keywords": [
+    "#shorts",
+    "#short",
+    "Shorts"
+   ]
   },
   {
    "id": "other",
