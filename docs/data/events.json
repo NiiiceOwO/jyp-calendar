@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T06:39+08:00",
+ "updated_at": "2026-12-03T05:35+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -62077,6 +62077,22 @@
    "status": "available"
   },
   {
+   "id": "yt_UnbJsQd8EC4",
+   "source": "youtube",
+   "date": "2026-09-22",
+   "time": "11:12",
+   "groups": [
+    "twice"
+   ],
+   "category": "other",
+   "title": "'IM NAYEON' OPEN🩵",
+   "url": "https://www.youtube.com/watch?v=UnbJsQd8EC4",
+   "thumbnail": "https://i.ytimg.com/vi/UnbJsQd8EC4/mqdefault.jpg",
+   "channel": "IM NAYEON",
+   "upload_date": "2026-09-22",
+   "status": "available"
+  },
+  {
    "id": "yt_pwDjrvGy5hk",
    "source": "youtube",
    "date": "2026-09-22",
@@ -62121,6 +62137,22 @@
    "url": "https://www.youtube.com/watch?v=x6Z-zeOlBvE",
    "thumbnail": "https://i.ytimg.com/vi/x6Z-zeOlBvE/mqdefault.jpg",
    "channel": "ITZY",
+   "upload_date": "2026-09-22",
+   "status": "available"
+  },
+  {
+   "id": "yt_f1_mHz-IPrU",
+   "source": "youtube",
+   "date": "2026-09-22",
+   "time": "17:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "dance",
+   "title": "\"MEEEEEE (NAYEON)\" Choreography Video | IM NAYEON",
+   "url": "https://www.youtube.com/watch?v=f1_mHz-IPrU",
+   "thumbnail": "https://i.ytimg.com/vi/f1_mHz-IPrU/mqdefault.jpg",
+   "channel": "IM NAYEON",
    "upload_date": "2026-09-22",
    "status": "available"
   },
@@ -62429,6 +62461,70 @@
    "status": "available"
   },
   {
+   "id": "yt_ZVxZYm3TEJM",
+   "source": "youtube",
+   "date": "2026-09-24",
+   "time": "11:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "other",
+   "title": "올 추석에는 💸부~자되세요!ㅣ떡 들고 JYP에 홍보 다녀옴🐰🫨 | IM NAYEON",
+   "url": "https://www.youtube.com/watch?v=ZVxZYm3TEJM",
+   "thumbnail": "https://i.ytimg.com/vi/ZVxZYm3TEJM/mqdefault.jpg",
+   "channel": "IM NAYEON",
+   "upload_date": "2026-09-24",
+   "status": "available"
+  },
+  {
+   "id": "yt_dwdjIDMs1N4",
+   "source": "youtube",
+   "date": "2026-09-24",
+   "time": "11:30",
+   "groups": [
+    "twice"
+   ],
+   "category": "other",
+   "title": "JYP 포카에 질 수 없는 나연 셀카🐰",
+   "url": "https://www.youtube.com/watch?v=dwdjIDMs1N4",
+   "thumbnail": "https://i.ytimg.com/vi/dwdjIDMs1N4/mqdefault.jpg",
+   "channel": "IM NAYEON",
+   "upload_date": "2026-09-24",
+   "status": "available"
+  },
+  {
+   "id": "yt_5I39WQ99r6Q",
+   "source": "youtube",
+   "date": "2026-09-24",
+   "time": "11:31",
+   "groups": [
+    "twice"
+   ],
+   "category": "other",
+   "title": "팀 트와이스에 숨은 스파이👀",
+   "url": "https://www.youtube.com/watch?v=5I39WQ99r6Q",
+   "thumbnail": "https://i.ytimg.com/vi/5I39WQ99r6Q/mqdefault.jpg",
+   "channel": "IM NAYEON",
+   "upload_date": "2026-09-24",
+   "status": "available"
+  },
+  {
+   "id": "yt_FL3FwEC1Zic",
+   "source": "youtube",
+   "date": "2026-09-24",
+   "time": "12:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "other",
+   "title": "나여니의 설기 먹방🐰🍂",
+   "url": "https://www.youtube.com/watch?v=FL3FwEC1Zic",
+   "thumbnail": "https://i.ytimg.com/vi/FL3FwEC1Zic/mqdefault.jpg",
+   "channel": "IM NAYEON",
+   "upload_date": "2026-09-24",
+   "status": "available"
+  },
+  {
    "id": "yt_cujTJHsSqZg",
    "source": "youtube",
    "date": "2026-09-24",
@@ -62585,6 +62681,38 @@
    "url": "https://www.youtube.com/watch?v=zTztcOhRYOs",
    "thumbnail": "https://i.ytimg.com/vi/zTztcOhRYOs/mqdefault.jpg",
    "channel": "NMIXX",
+   "upload_date": "2026-09-25",
+   "status": "available"
+  },
+  {
+   "id": "yt_u_yb2mWiK8A",
+   "source": "youtube",
+   "date": "2026-09-25",
+   "time": "11:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "other",
+   "title": "I have something to say..🤫",
+   "url": "https://www.youtube.com/watch?v=u_yb2mWiK8A",
+   "thumbnail": "https://i.ytimg.com/vi/u_yb2mWiK8A/mqdefault.jpg",
+   "channel": "IM NAYEON",
+   "upload_date": "2026-09-25",
+   "status": "available"
+  },
+  {
+   "id": "yt_u5On2yHGoLA",
+   "source": "youtube",
+   "date": "2026-09-25",
+   "time": "12:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "other",
+   "title": "추석 잘 보내세요!🌕🪩",
+   "url": "https://www.youtube.com/watch?v=u5On2yHGoLA",
+   "thumbnail": "https://i.ytimg.com/vi/u5On2yHGoLA/mqdefault.jpg",
+   "channel": "IM NAYEON",
    "upload_date": "2026-09-25",
    "status": "available"
   },
@@ -63895,6 +64023,22 @@
    "status": "available"
   },
   {
+   "id": "yt_U6p_IBuNgG4",
+   "source": "youtube",
+   "date": "2026-10-02",
+   "time": "16:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "other",
+   "title": "NAYEON x Alok “Bye Bye Inhibitions” Recording | IM NAYEON",
+   "url": "https://www.youtube.com/watch?v=U6p_IBuNgG4",
+   "thumbnail": "https://i.ytimg.com/vi/U6p_IBuNgG4/mqdefault.jpg",
+   "channel": "IM NAYEON",
+   "upload_date": "2026-10-02",
+   "status": "available"
+  },
+  {
    "id": "yt_ECP09iHOc2U",
    "source": "youtube",
    "date": "2026-10-02",
@@ -64661,6 +64805,22 @@
    "status": "available"
   },
   {
+   "id": "yt_7Uz3z6qYNE4",
+   "source": "youtube",
+   "date": "2026-10-07",
+   "time": "16:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "other",
+   "title": "나여니의 한정선 무화과&요거트 리뷰🤍",
+   "url": "https://www.youtube.com/watch?v=7Uz3z6qYNE4",
+   "thumbnail": "https://i.ytimg.com/vi/7Uz3z6qYNE4/mqdefault.jpg",
+   "channel": "IM NAYEON",
+   "upload_date": "2026-10-07",
+   "status": "available"
+  },
+  {
    "id": "yt_ZvcSgZwXQJI",
    "source": "youtube",
    "date": "2026-10-07",
@@ -64673,6 +64833,22 @@
    "url": "https://www.youtube.com/watch?v=ZvcSgZwXQJI",
    "thumbnail": "https://i.ytimg.com/vi/ZvcSgZwXQJI/mqdefault.jpg",
    "channel": "ITZY",
+   "upload_date": "2026-10-07",
+   "status": "available"
+  },
+  {
+   "id": "yt_wVFbUT_oKHk",
+   "source": "youtube",
+   "date": "2026-10-07",
+   "time": "16:10",
+   "groups": [
+    "twice"
+   ],
+   "category": "other",
+   "title": "나여니의 고디바 모찌 리뷰🍫",
+   "url": "https://www.youtube.com/watch?v=wVFbUT_oKHk",
+   "thumbnail": "https://i.ytimg.com/vi/wVFbUT_oKHk/mqdefault.jpg",
+   "channel": "IM NAYEON",
    "upload_date": "2026-10-07",
    "status": "available"
   },
@@ -65034,6 +65210,54 @@
    "status": "available"
   },
   {
+   "id": "yt_Al74DqtZz68",
+   "source": "youtube",
+   "date": "2026-10-08",
+   "time": "16:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "variety",
+   "title": "떡볶이 먹으러 부산까지? 이거맞나연? EP.1💭 | IM NAYEON",
+   "url": "https://www.youtube.com/watch?v=Al74DqtZz68",
+   "thumbnail": "https://i.ytimg.com/vi/Al74DqtZz68/mqdefault.jpg",
+   "channel": "IM NAYEON",
+   "upload_date": "2026-10-08",
+   "status": "available"
+  },
+  {
+   "id": "yt_WYbt8M6_1qs",
+   "source": "youtube",
+   "date": "2026-10-08",
+   "time": "16:30",
+   "groups": [
+    "twice"
+   ],
+   "category": "other",
+   "title": "졸려 vs 잠 온다",
+   "url": "https://www.youtube.com/watch?v=WYbt8M6_1qs",
+   "thumbnail": "https://i.ytimg.com/vi/WYbt8M6_1qs/mqdefault.jpg",
+   "channel": "IM NAYEON",
+   "upload_date": "2026-10-08",
+   "status": "available"
+  },
+  {
+   "id": "yt_zQVIwoq0QT8",
+   "source": "youtube",
+   "date": "2026-10-08",
+   "time": "16:31",
+   "groups": [
+    "twice"
+   ],
+   "category": "other",
+   "title": "길바닥에서 이*모 피자 먹는 나연",
+   "url": "https://www.youtube.com/watch?v=zQVIwoq0QT8",
+   "thumbnail": "https://i.ytimg.com/vi/zQVIwoq0QT8/mqdefault.jpg",
+   "channel": "IM NAYEON",
+   "upload_date": "2026-10-08",
+   "status": "available"
+  },
+  {
    "id": "yt_yZZg4lnVptI",
    "source": "youtube",
    "date": "2026-10-08",
@@ -65046,6 +65270,22 @@
    "url": "https://www.youtube.com/watch?v=yZZg4lnVptI",
    "thumbnail": "https://i.ytimg.com/vi/yZZg4lnVptI/mqdefault.jpg",
    "channel": "TWICE",
+   "upload_date": "2026-10-08",
+   "status": "available"
+  },
+  {
+   "id": "yt_EwAgQ4p-wQc",
+   "source": "youtube",
+   "date": "2026-10-08",
+   "time": "18:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "other",
+   "title": "왁뿌볼+슬랑이 절망편🩵",
+   "url": "https://www.youtube.com/watch?v=EwAgQ4p-wQc",
+   "thumbnail": "https://i.ytimg.com/vi/EwAgQ4p-wQc/mqdefault.jpg",
+   "channel": "IM NAYEON",
    "upload_date": "2026-10-08",
    "status": "available"
   },
@@ -65215,6 +65455,22 @@
    "url": "https://www.youtube.com/watch?v=exa4_Yvrc7A",
    "thumbnail": "https://i.ytimg.com/vi/exa4_Yvrc7A/mqdefault.jpg",
    "channel": "TWICE",
+   "upload_date": "2026-10-09",
+   "status": "available"
+  },
+  {
+   "id": "yt_VwWz6jPLauw",
+   "source": "youtube",
+   "date": "2026-10-09",
+   "time": "16:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "other",
+   "title": "Rain On NAYEON☔️",
+   "url": "https://www.youtube.com/watch?v=VwWz6jPLauw",
+   "thumbnail": "https://i.ytimg.com/vi/VwWz6jPLauw/mqdefault.jpg",
+   "channel": "IM NAYEON",
    "upload_date": "2026-10-09",
    "status": "available"
   },
@@ -68216,6 +68472,22 @@
    "url": "https://www.youtube.com/watch?v=mPZ9bL_yiUE",
    "thumbnail": "https://i.ytimg.com/vi/mPZ9bL_yiUE/mqdefault.jpg",
    "channel": "Xdinary Heroes",
+   "upload_date": "2026-10-19",
+   "status": "available"
+  },
+  {
+   "id": "yt_pmtfcV62HAg",
+   "source": "youtube",
+   "date": "2026-10-19",
+   "time": "16:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "other",
+   "title": "GROVE POP-UP STORE in Shanghai | IM NAYEON",
+   "url": "https://www.youtube.com/watch?v=pmtfcV62HAg",
+   "thumbnail": "https://i.ytimg.com/vi/pmtfcV62HAg/mqdefault.jpg",
+   "channel": "IM NAYEON",
    "upload_date": "2026-10-19",
    "status": "available"
   },
@@ -72315,6 +72587,22 @@
    "status": "available"
   },
   {
+   "id": "yt_adTgEtM_60Y",
+   "source": "youtube",
+   "date": "2026-10-29",
+   "time": "16:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "other",
+   "title": "나연이의 당근농장 [Bunny's Farm] 2026 | IM NAYEON",
+   "url": "https://www.youtube.com/watch?v=adTgEtM_60Y",
+   "thumbnail": "https://i.ytimg.com/vi/adTgEtM_60Y/mqdefault.jpg",
+   "channel": "IM NAYEON",
+   "upload_date": "2026-10-29",
+   "status": "available"
+  },
+  {
    "id": "yt_rHbzc4--GqQ",
    "source": "youtube",
    "date": "2026-10-29",
@@ -74064,6 +74352,22 @@
    "status": "available"
   },
   {
+   "id": "yt_HkHFEwe0Xgw",
+   "source": "youtube",
+   "date": "2026-11-06",
+   "time": "16:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "other",
+   "title": "일하고 놀고 먹고 쉬던 8-9월이요~ | IM NAYEON",
+   "url": "https://www.youtube.com/watch?v=HkHFEwe0Xgw",
+   "thumbnail": "https://i.ytimg.com/vi/HkHFEwe0Xgw/mqdefault.jpg",
+   "channel": "IM NAYEON",
+   "upload_date": "2026-11-06",
+   "status": "available"
+  },
+  {
    "id": "yt_bpbnLI-wUXI",
    "source": "youtube",
    "date": "2026-11-06",
@@ -75631,6 +75935,22 @@
    "status": "available"
   },
   {
+   "id": "yt_OIxJ8Dl3NtY",
+   "source": "youtube",
+   "date": "2026-11-12",
+   "time": "16:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "other",
+   "title": "2026 EDC KOREA | IM NAYEON",
+   "url": "https://www.youtube.com/watch?v=OIxJ8Dl3NtY",
+   "thumbnail": "https://i.ytimg.com/vi/OIxJ8Dl3NtY/mqdefault.jpg",
+   "channel": "IM NAYEON",
+   "upload_date": "2026-11-12",
+   "status": "available"
+  },
+  {
    "id": "yt_fmK7ZgBqzAs",
    "source": "youtube",
    "date": "2026-11-12",
@@ -76148,6 +76468,22 @@
    "url": "https://www.youtube.com/watch?v=aTbtO0VSHGA",
    "thumbnail": "https://i.ytimg.com/vi/aTbtO0VSHGA/mqdefault.jpg",
    "channel": "ITZY",
+   "upload_date": "2026-11-13",
+   "status": "available"
+  },
+  {
+   "id": "yt_eJw0ZIHnumM",
+   "source": "youtube",
+   "date": "2026-11-13",
+   "time": "22:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "teaser",
+   "title": "[AT NAYEON’s] Teaser",
+   "url": "https://www.youtube.com/watch?v=eJw0ZIHnumM",
+   "thumbnail": "https://i.ytimg.com/vi/eJw0ZIHnumM/mqdefault.jpg",
+   "channel": "IM NAYEON",
    "upload_date": "2026-11-13",
    "status": "available"
   },
@@ -78026,6 +78362,22 @@
    "status": "available"
   },
   {
+   "id": "yt_nX2sLULgTwk",
+   "source": "youtube",
+   "date": "2026-11-19",
+   "time": "17:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "variety",
+   "title": "[AT NAYEON’s] EP.01 Getting NA-sty with NAYEON",
+   "url": "https://www.youtube.com/watch?v=nX2sLULgTwk",
+   "thumbnail": "https://i.ytimg.com/vi/nX2sLULgTwk/mqdefault.jpg",
+   "channel": "IM NAYEON",
+   "upload_date": "2026-11-19",
+   "status": "available"
+  },
+  {
    "id": "yt_rJX7gN6_oFg",
    "source": "youtube",
    "date": "2026-11-19",
@@ -78658,6 +79010,22 @@
    "status": "available"
   },
   {
+   "id": "yt_onZQAOm6W0E",
+   "source": "youtube",
+   "date": "2026-11-20",
+   "time": "18:50",
+   "groups": [
+    "twice"
+   ],
+   "category": "release",
+   "title": "NAYEON SINGLE \"NA-sty\": ON AIR",
+   "url": "https://www.youtube.com/watch?v=onZQAOm6W0E",
+   "thumbnail": "https://i.ytimg.com/vi/onZQAOm6W0E/mqdefault.jpg",
+   "channel": "IM NAYEON",
+   "upload_date": "2026-11-20",
+   "status": "available"
+  },
+  {
    "id": "yt_TfiT8p--XeI",
    "source": "youtube",
    "date": "2026-11-20",
@@ -78886,6 +79254,22 @@
    "url": "https://www.youtube.com/watch?v=rDKi36BKJoo",
    "thumbnail": "https://i.ytimg.com/vi/rDKi36BKJoo/mqdefault.jpg",
    "channel": "DAY6",
+   "upload_date": "2026-11-21",
+   "status": "available"
+  },
+  {
+   "id": "yt_pBXjEEBMV0A",
+   "source": "youtube",
+   "date": "2026-11-21",
+   "time": "11:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "behind",
+   "title": "NAYEON \"BABY ANGEL\" Cheering Guide | IM NAYEON",
+   "url": "https://www.youtube.com/watch?v=pBXjEEBMV0A",
+   "thumbnail": "https://i.ytimg.com/vi/pBXjEEBMV0A/mqdefault.jpg",
+   "channel": "IM NAYEON",
    "upload_date": "2026-11-21",
    "status": "available"
   },
@@ -79945,6 +80329,22 @@
    "status": "available"
   },
   {
+   "id": "yt_klwVh_UaaO4",
+   "source": "youtube",
+   "date": "2026-11-24",
+   "time": "17:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "other",
+   "title": "NAYEON \"BABY ANGEL\" Recording | IM NAYEON",
+   "url": "https://www.youtube.com/watch?v=klwVh_UaaO4",
+   "thumbnail": "https://i.ytimg.com/vi/klwVh_UaaO4/mqdefault.jpg",
+   "channel": "IM NAYEON",
+   "upload_date": "2026-11-24",
+   "status": "available"
+  },
+  {
    "id": "yt_YDr26d-mlJA",
    "source": "youtube",
    "date": "2026-11-24",
@@ -80467,6 +80867,22 @@
    "status": "available"
   },
   {
+   "id": "yt_LpSVOVm1FYQ",
+   "source": "youtube",
+   "date": "2026-11-26",
+   "time": "12:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "award",
+   "title": "NAYEON \"2026 MAMA AWARDS\" Choreography Video (POP! + BABY ANGEL + ABCD) | IM NAYEON",
+   "url": "https://www.youtube.com/watch?v=LpSVOVm1FYQ",
+   "thumbnail": "https://i.ytimg.com/vi/LpSVOVm1FYQ/mqdefault.jpg",
+   "channel": "IM NAYEON",
+   "upload_date": "2026-11-26",
+   "status": "available"
+  },
+  {
    "id": "yt__SKdGfLjVnw",
    "source": "youtube",
    "date": "2026-11-26",
@@ -80591,6 +81007,22 @@
    "url": "https://www.youtube.com/watch?v=6DokoXw3X9w",
    "thumbnail": "https://i.ytimg.com/vi/6DokoXw3X9w/mqdefault.jpg",
    "channel": "Xdinary Heroes",
+   "upload_date": "2026-11-26",
+   "status": "available"
+  },
+  {
+   "id": "yt_cVCSpcmyKR4",
+   "source": "youtube",
+   "date": "2026-11-26",
+   "time": "17:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "variety",
+   "title": "[AT NAYEON’s] Gen Z Slang 101 with Young K & LILY | EP.02",
+   "url": "https://www.youtube.com/watch?v=cVCSpcmyKR4",
+   "thumbnail": "https://i.ytimg.com/vi/cVCSpcmyKR4/mqdefault.jpg",
+   "channel": "IM NAYEON",
    "upload_date": "2026-11-26",
    "status": "available"
   },
@@ -81372,6 +81804,22 @@
    "status": "scheduled"
   },
   {
+   "id": "yt_ZeT194Sg5nE",
+   "source": "youtube",
+   "date": "2026-11-28",
+   "time": "17:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "other",
+   "title": "NAYEON \"NA-sty\" JACKET FILM | IM NAYEON",
+   "url": "https://www.youtube.com/watch?v=ZeT194Sg5nE",
+   "thumbnail": "https://i.ytimg.com/vi/ZeT194Sg5nE/mqdefault.jpg",
+   "channel": "IM NAYEON",
+   "upload_date": "2026-11-28",
+   "status": "available"
+  },
+  {
    "id": "yt_MkdI765Od-k",
    "source": "youtube",
    "date": "2026-11-28",
@@ -81477,6 +81925,13 @@
      "thumbnail": "https://i.ytimg.com/vi/lcM2Qye-b6A/mqdefault.jpg",
      "channel": "NMIXX",
      "time": "19:40"
+    },
+    {
+     "title": "모든 게 완벽했던 이날의 무대 🥹✨#설윤 #엔믹스 @261129 월드투어 피날레 ♬ Hot 'n Unbothered #Sullyoon #NMIXX",
+     "url": "https://www.youtube.com/watch?v=2JCB3rqpExM",
+     "thumbnail": "https://i.ytimg.com/vi/2JCB3rqpExM/mqdefault.jpg",
+     "channel": "K-POP 날것이 좋아",
+     "time": "00:27"
     }
    ],
    "status": "available"
@@ -82137,21 +82592,6 @@
    "status": "available"
   },
   {
-   "id": "yt_2JCB3rqpExM",
-   "source": "youtube_search",
-   "date": "2026-12-02",
-   "time": "00:27",
-   "groups": [
-    "nmixx"
-   ],
-   "category": "concert",
-   "title": "모든 게 완벽했던 이날의 무대 🥹✨#설윤 #엔믹스 @261129 월드투어 피날레 ♬ Hot 'n Unbothered #Sullyoon #NMIXX",
-   "url": "https://www.youtube.com/watch?v=2JCB3rqpExM",
-   "thumbnail": "https://i.ytimg.com/vi/2JCB3rqpExM/mqdefault.jpg",
-   "channel": "K-POP 날것이 좋아",
-   "status": "available"
-  },
-  {
    "id": "yt_Fa3cs8t1bNE",
    "source": "youtube_search",
    "date": "2026-12-02",
@@ -82159,11 +82599,407 @@
    "groups": [
     "straykids"
    ],
-   "category": "variety",
+   "category": "other",
    "title": "리노(스트레이 키즈), \"'포차랩소디' 세젤잘 종업원 노노🐰열일하고 귀국💪🏻\" l LEE KNOW(SKZ), \"Best employee🐰working hard💪🏻\" [공항]",
    "url": "https://www.youtube.com/watch?v=Fa3cs8t1bNE",
    "thumbnail": "https://i.ytimg.com/vi/Fa3cs8t1bNE/mqdefault.jpg",
    "channel": "디스패치 / Dispatch",
+   "upload_date": "2026-12-02",
+   "status": "available"
+  },
+  {
+   "id": "yt_xYQaBLHrMm8",
+   "source": "youtube",
+   "date": "2026-12-02",
+   "time": "11:00",
+   "groups": [
+    "nexz"
+   ],
+   "category": "shorts",
+   "title": "PAUSE⏸️ | #HARU #SOGEON #YUKI",
+   "url": "https://www.youtube.com/watch?v=xYQaBLHrMm8",
+   "thumbnail": "https://i.ytimg.com/vi/xYQaBLHrMm8/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-02",
+   "status": "available"
+  },
+  {
+   "id": "yt_vWngFjWPRns",
+   "source": "youtube",
+   "date": "2026-12-02",
+   "time": "13:05",
+   "groups": [
+    "twice"
+   ],
+   "category": "shorts",
+   "title": "NAYEON (TWICE) - BABY ANGEL #NAYEON #ナヨン #나연 #BABY_ANGEL #Shorts #MusicBank | KBS WORLD TV",
+   "url": "https://www.youtube.com/watch?v=vWngFjWPRns",
+   "thumbnail": "https://i.ytimg.com/vi/vWngFjWPRns/mqdefault.jpg",
+   "channel": "KBS WORLD TV",
+   "upload_date": "2026-12-02",
+   "status": "available"
+  },
+  {
+   "id": "yt_HrR_sxpEsdo",
+   "source": "youtube",
+   "date": "2026-12-02",
+   "time": "14:00",
+   "groups": [
+    "day6"
+   ],
+   "category": "concert",
+   "title": "Young K Solo Tour ＜YOUNGEST＞ in TAIPEI🚪 Recap Shorts📱",
+   "url": "https://www.youtube.com/watch?v=HrR_sxpEsdo",
+   "thumbnail": "https://i.ytimg.com/vi/HrR_sxpEsdo/mqdefault.jpg",
+   "channel": "DAY6",
+   "upload_date": "2026-12-02",
+   "status": "available"
+  },
+  {
+   "id": "yt_o1IMqaBh2Xw",
+   "source": "youtube",
+   "date": "2026-12-02",
+   "time": "16:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "mv",
+   "title": "NAYEON \"BABY ANGEL\"+\"BOY\" M/V Reaction | IM NAYEON",
+   "url": "https://www.youtube.com/watch?v=o1IMqaBh2Xw",
+   "thumbnail": "https://i.ytimg.com/vi/o1IMqaBh2Xw/mqdefault.jpg",
+   "channel": "IM NAYEON",
+   "upload_date": "2026-12-02",
+   "status": "available"
+  },
+  {
+   "id": "yt_3MAirR-UT-I",
+   "source": "youtube",
+   "date": "2026-12-02",
+   "time": "16:00",
+   "groups": [
+    "straykids"
+   ],
+   "category": "mv",
+   "title": "Stray Kids『SUIATSU』MV Shorts (#BangChan ver.) #StrayKids#スキズ#SKZ_SUIATSU",
+   "url": "https://www.youtube.com/watch?v=3MAirR-UT-I",
+   "thumbnail": "https://i.ytimg.com/vi/3MAirR-UT-I/mqdefault.jpg",
+   "channel": "Stray Kids Japan Official YouTube",
+   "upload_date": "2026-12-02",
+   "status": "available"
+  },
+  {
+   "id": "yt_E51oU4emsXg",
+   "source": "youtube",
+   "date": "2026-12-02",
+   "time": "16:01",
+   "groups": [
+    "straykids"
+   ],
+   "category": "mv",
+   "title": "Stray Kids『SUIATSU』MV Shorts (#LeeKnow ver.) #StrayKids#スキズ#SKZ_SUIATSU",
+   "url": "https://www.youtube.com/watch?v=E51oU4emsXg",
+   "thumbnail": "https://i.ytimg.com/vi/E51oU4emsXg/mqdefault.jpg",
+   "channel": "Stray Kids Japan Official YouTube",
+   "upload_date": "2026-12-02",
+   "status": "available"
+  },
+  {
+   "id": "yt_m41_3sdXQbk",
+   "source": "youtube",
+   "date": "2026-12-02",
+   "time": "16:04",
+   "groups": [
+    "straykids"
+   ],
+   "category": "mv",
+   "title": "Stray Kids『SUIATSU』MV Shorts (#Hyunjin ver.) #StrayKids#スキズ#SKZ_SUIATSU",
+   "url": "https://www.youtube.com/watch?v=m41_3sdXQbk",
+   "thumbnail": "https://i.ytimg.com/vi/m41_3sdXQbk/mqdefault.jpg",
+   "channel": "Stray Kids Japan Official YouTube",
+   "upload_date": "2026-12-02",
+   "status": "available"
+  },
+  {
+   "id": "yt_Rc5DKFMeP3U",
+   "source": "youtube",
+   "date": "2026-12-02",
+   "time": "16:04",
+   "groups": [
+    "straykids"
+   ],
+   "category": "mv",
+   "title": "Stray Kids『SUIATSU』MV Shorts (#Changbin ver.) #StrayKids#スキズ#SKZ_SUIATSU",
+   "url": "https://www.youtube.com/watch?v=Rc5DKFMeP3U",
+   "thumbnail": "https://i.ytimg.com/vi/Rc5DKFMeP3U/mqdefault.jpg",
+   "channel": "Stray Kids Japan Official YouTube",
+   "upload_date": "2026-12-02",
+   "status": "available"
+  },
+  {
+   "id": "yt_ricJ4x-bxNQ",
+   "source": "youtube",
+   "date": "2026-12-02",
+   "time": "17:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "other",
+   "title": "Yes, I am MOMO.",
+   "url": "https://www.youtube.com/watch?v=ricJ4x-bxNQ",
+   "thumbnail": "https://i.ytimg.com/vi/ricJ4x-bxNQ/mqdefault.jpg",
+   "channel": "TWICE",
+   "upload_date": "2026-12-02",
+   "status": "available"
+  },
+  {
+   "id": "yt_byMvPslDt6U",
+   "source": "youtube",
+   "date": "2026-12-02",
+   "time": "17:00",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "other",
+   "title": "젤리 없이 못 살아 ꒰𖦹ˊᯅˋ𖦹꒱ 🍬 | 배이 젤리 리뷰 영상",
+   "url": "https://www.youtube.com/watch?v=byMvPslDt6U",
+   "thumbnail": "https://i.ytimg.com/vi/byMvPslDt6U/mqdefault.jpg",
+   "channel": "NMIXX",
+   "upload_date": "2026-12-02",
+   "status": "available"
+  },
+  {
+   "id": "yt_s5CTJoSGuvQ",
+   "source": "youtube",
+   "date": "2026-12-02",
+   "time": "17:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "other",
+   "title": "[BACK2BACK ⭐ NAYEON(Twice)] I can't stop me 🔁 BABY ANGEL | KBS WORLD TV",
+   "url": "https://www.youtube.com/watch?v=s5CTJoSGuvQ",
+   "thumbnail": "https://i.ytimg.com/vi/s5CTJoSGuvQ/mqdefault.jpg",
+   "channel": "KBS WORLD TV",
+   "upload_date": "2026-12-02",
+   "status": "available"
+  },
+  {
+   "id": "yt_DbAC3jxQx-c",
+   "source": "youtube",
+   "date": "2026-12-02",
+   "time": "17:30",
+   "groups": [
+    "twice"
+   ],
+   "category": "shorts",
+   "title": "Just One 10 MINUTES #TWICE #트와이스 #MOMO #모모 #YesIamMOMO",
+   "url": "https://www.youtube.com/watch?v=DbAC3jxQx-c",
+   "thumbnail": "https://i.ytimg.com/vi/DbAC3jxQx-c/mqdefault.jpg",
+   "channel": "TWICE",
+   "upload_date": "2026-12-02",
+   "status": "available"
+  },
+  {
+   "id": "yt_6wkf0vNW6eY",
+   "source": "youtube",
+   "date": "2026-12-02",
+   "time": "17:30",
+   "groups": [
+    "nexz"
+   ],
+   "category": "dance",
+   "title": "Hands up, Yo! Challenge with #NAOYA さん (#MAZZEL) | #SEITA #HYUI",
+   "url": "https://www.youtube.com/watch?v=6wkf0vNW6eY",
+   "thumbnail": "https://i.ytimg.com/vi/6wkf0vNW6eY/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-02",
+   "status": "available"
+  },
+  {
+   "id": "yt_VO8AeFgvRbo",
+   "source": "youtube",
+   "date": "2026-12-02",
+   "time": "18:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "other",
+   "title": "TWICE「Dance The Night Away」@ MUFG STADIUM（国立競技場）",
+   "url": "https://www.youtube.com/watch?v=VO8AeFgvRbo",
+   "thumbnail": "https://i.ytimg.com/vi/VO8AeFgvRbo/mqdefault.jpg",
+   "channel": "TWICE JAPAN OFFICIAL YouTube Channel",
+   "upload_date": "2026-12-02",
+   "status": "available"
+  },
+  {
+   "id": "yt_w4rPM1Pc9qE",
+   "source": "youtube",
+   "date": "2026-12-02",
+   "time": "18:00",
+   "groups": [
+    "nexz"
+   ],
+   "category": "dance",
+   "title": "SAUCIN' Challenge 🩷 with #七五三掛龍也 さん (#TravisJapan) | #SOGEON",
+   "url": "https://www.youtube.com/watch?v=w4rPM1Pc9qE",
+   "thumbnail": "https://i.ytimg.com/vi/w4rPM1Pc9qE/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-02",
+   "status": "available"
+  },
+  {
+   "id": "yt_4hEPNQi95rk",
+   "source": "youtube",
+   "date": "2026-12-02",
+   "time": "18:59",
+   "groups": [
+    "straykids"
+   ],
+   "category": "shorts",
+   "title": "𝑳𝒐𝒗𝒆 𝑳𝑶𝒗𝒆 𝑳𝑶𝑽𝒆 𝑳𝑶𝑽𝑬 #StrayKids #스트레이키즈 #필릭스 #Felix #승민 #Seungmin #YouMakeStrayKidsStay",
+   "url": "https://www.youtube.com/watch?v=4hEPNQi95rk",
+   "thumbnail": "https://i.ytimg.com/vi/4hEPNQi95rk/mqdefault.jpg",
+   "channel": "Stray Kids",
+   "upload_date": "2026-12-02",
+   "status": "available"
+  },
+  {
+   "id": "yt_Gy0UyRLu_4A",
+   "source": "youtube",
+   "date": "2026-12-02",
+   "time": "20:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "shorts",
+   "title": "NAYEON (TWICE) - BABY ANGEL #NAYEON #ナヨン #나연 #BABY_ANGEL #Shorts #MusicBank | KBS WORLD TV",
+   "url": "https://www.youtube.com/watch?v=Gy0UyRLu_4A",
+   "thumbnail": "https://i.ytimg.com/vi/Gy0UyRLu_4A/mqdefault.jpg",
+   "channel": "KBS WORLD TV",
+   "upload_date": "2026-12-02",
+   "status": "available"
+  },
+  {
+   "id": "yt_UycO1je0f90",
+   "source": "youtube_search",
+   "date": "2026-12-02",
+   "time": "20:00",
+   "groups": [
+    "nexz"
+   ],
+   "category": "other",
+   "title": "NiziUのRIMAとNEXZのTOMOYA&YUが見つけたのは？",
+   "url": "https://www.youtube.com/watch?v=UycO1je0f90",
+   "thumbnail": "https://i.ytimg.com/vi/UycO1je0f90/mqdefault.jpg",
+   "channel": "CanCam",
+   "status": "available"
+  },
+  {
+   "id": "yt_8zAmjOuwhhk",
+   "source": "youtube",
+   "date": "2026-12-02",
+   "time": "21:00",
+   "groups": [
+    "nexz"
+   ],
+   "category": "dance",
+   "title": "NEXZ Archive 2026 | Sean Lew Choreography | CHINEKE - Tobe Nwigwe, Busta Rhymes",
+   "url": "https://www.youtube.com/watch?v=8zAmjOuwhhk",
+   "thumbnail": "https://i.ytimg.com/vi/8zAmjOuwhhk/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-02",
+   "status": "available"
+  },
+  {
+   "id": "yt_Gid6Q_pIf_Q",
+   "source": "youtube_search",
+   "date": "2026-12-02",
+   "time": "21:00",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "shorts",
+   "title": "nmixx 성대모사 #nmixx #shorts #엔믹스 #설윤 #해원 #짱구",
+   "url": "https://www.youtube.com/watch?v=Gid6Q_pIf_Q",
+   "thumbnail": "https://i.ytimg.com/vi/Gid6Q_pIf_Q/mqdefault.jpg",
+   "channel": "짱목(예목)",
+   "status": "available"
+  },
+  {
+   "id": "yt_Iz40boFcX4Q",
+   "source": "youtube",
+   "date": "2026-12-02",
+   "time": "21:30",
+   "groups": [
+    "nexz"
+   ],
+   "category": "shorts",
+   "title": "#NEXZArchive2026 | CHINEKE w/ Sean Lew | #NEXZ #TOMOYA #SeanLew",
+   "url": "https://www.youtube.com/watch?v=Iz40boFcX4Q",
+   "thumbnail": "https://i.ytimg.com/vi/Iz40boFcX4Q/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-02",
+   "status": "available"
+  },
+  {
+   "id": "yt_Xy74Z4H3d-Y",
+   "source": "youtube",
+   "date": "2026-12-02",
+   "time": "21:33",
+   "groups": [
+    "nexz"
+   ],
+   "category": "shorts",
+   "title": "#NEXZArchive2026 | CHINEKE w/ Sean Lew | #NEXZ #HARU #SeanLew",
+   "url": "https://www.youtube.com/watch?v=Xy74Z4H3d-Y",
+   "thumbnail": "https://i.ytimg.com/vi/Xy74Z4H3d-Y/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-02",
+   "status": "available"
+  },
+  {
+   "id": "yt_aHKEuvL8oPg",
+   "source": "youtube_search",
+   "date": "2026-12-03",
+   "time": "02:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "music_show",
+   "title": "261129 Baby Angel🪽#NAYEON #TWICE #트와이스  #나연 #NA_sty #BABY_ANGEL #Shorts 4K",
+   "url": "https://www.youtube.com/watch?v=aHKEuvL8oPg",
+   "thumbnail": "https://i.ytimg.com/vi/aHKEuvL8oPg/mqdefault.jpg",
+   "channel": "CegooK",
+   "status": "available"
+  },
+  {
+   "id": "yt_gHwR3gKbJc4",
+   "source": "youtube_search",
+   "date": "2026-12-03",
+   "time": "02:03",
+   "groups": [
+    "twice"
+   ],
+   "category": "music_show",
+   "title": "261129 Baby Angel🪽#NAYEON #TWICE #트와이스  #나연 #NA_sty #BABY_ANGEL #Shorts 4K",
+   "url": "https://www.youtube.com/watch?v=gHwR3gKbJc4",
+   "thumbnail": "https://i.ytimg.com/vi/gHwR3gKbJc4/mqdefault.jpg",
+   "channel": "CegooK",
+   "status": "available"
+  },
+  {
+   "id": "yt__Li2vLkFl2A",
+   "source": "youtube_search",
+   "date": "2026-12-03",
+   "time": "04:06",
+   "groups": [
+    "day6"
+   ],
+   "category": "concert",
+   "title": "【#ホロ7DTD】3回目のここすき Day6～9【2026.12.2/7Days to Die/ホロライブ切り抜き】",
+   "url": "https://www.youtube.com/watch?v=_Li2vLkFl2A",
+   "thumbnail": "https://i.ytimg.com/vi/_Li2vLkFl2A/mqdefault.jpg",
+   "channel": "ホロライブ切り抜き/なめたけ",
    "status": "available"
   },
   {
