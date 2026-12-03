@@ -58,7 +58,9 @@ def main():
             if sn["channelId"] in known or not keep(sn["title"], sn["channelTitle"]):
                 continue
             groups = match_groups(sn["title"])  # 只看標題，描述太容易誤中
-            if g["id"] in groups:
+            # 外部頻道要大小寫完全一致（「Day6～9」是遊戲天數，不是 DAY6）
+            exact = any(k in sn["title"] for k in g["keywords"] + [g["name_ko"]])
+            if g["id"] in groups and exact:
                 hits.append((it, groups))
 
     # 查訂閱數（1 次 1 點，50 個頻道一批），擋掉小帳號
