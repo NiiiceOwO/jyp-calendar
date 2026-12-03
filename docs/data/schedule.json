@@ -2088,6 +2088,21 @@
   "url": null
  },
  {
+  "id": "sch_9905",
+  "source": "official_schedule",
+  "date": "2026-12-03",
+  "time": null,
+  "groups": [
+   "itzy"
+  ],
+  "members": [],
+  "category": "variety",
+  "official_category": "SHOW",
+  "title": "수확여행 보고서 2 (Youtube)",
+  "location": null,
+  "url": null
+ },
+ {
   "id": "sch_9261",
   "source": "official_schedule",
   "date": "2026-12-05",
@@ -2279,6 +2294,21 @@
   "category": "anniversary",
   "official_category": "ANNIVERSARY",
   "title": "♥Xdinary Heroes 5th Anniversary♥",
+  "location": null,
+  "url": null
+ },
+ {
+  "id": "sch_9907",
+  "source": "official_schedule",
+  "date": "2026-12-07",
+  "time": "11:00",
+  "groups": [
+   "nmixx"
+  ],
+  "members": [],
+  "category": "release",
+  "official_category": "RELEASE",
+  "title": "NMIXX “Winter Special Album” Release",
   "location": null,
   "url": null
  },
@@ -2685,6 +2715,23 @@
   "category": "fansign",
   "official_category": "EVENT",
   "title": "CHAERYEONG <Lovesick> FANSIGN & SPECIAL & VIDEO CALL EVENT in BEIJING",
+  "location": null,
+  "url": null
+ },
+ {
+  "id": "sch_9906",
+  "source": "official_schedule",
+  "date": "2027-01-03",
+  "time": null,
+  "groups": [
+   "itzy"
+  ],
+  "members": [
+   "채령"
+  ],
+  "category": "fansign",
+  "official_category": "EVENT",
+  "title": "CHAERYEONG <Lovesick> FANSIGN & SPECIAL EVENT in BEIJING",
   "location": null,
   "url": null
  },

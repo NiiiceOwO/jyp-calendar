@@ -341,6 +341,19 @@
   "__typename": "Schedule"
  },
  {
+  "id": "9907",
+  "slug": "rd289u0o5u",
+  "title": "NMIXX “Winter Special Album” Release",
+  "body": "NMIXX “Winter Special Album” Release",
+  "category": "RELEASE",
+  "isAllDay": false,
+  "scheduledAt": "2026-12-07T12:00:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
   "id": "9773",
   "slug": "qy2jbylygb",
   "title": "NMIXX JAPAN DEBUT SHOWCASE <N=MIXX> IN AICHI",

@@ -968,6 +968,19 @@
   "__typename": "Schedule"
  },
  {
+  "id": "9905",
+  "slug": "rjrcwlceir",
+  "title": "수확여행 보고서 2 (Youtube)",
+  "body": "수확여행 보고서 2 (Youtube)",
+  "category": "SHOW",
+  "isAllDay": true,
+  "scheduledAt": "2026-12-03T00:00:00+09:00",
+  "scheduledDate": "2026-12-03",
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
   "id": "9528",
   "slug": "ceay1jag31",
   "title": "AAA 2026 in Kaohsiung",
@@ -1145,6 +1158,24 @@
   "isAllDay": true,
   "scheduledAt": "2027-01-02T00:00:00+09:00",
   "scheduledDate": "2027-01-02",
+  "location": null,
+  "artists": [
+   {
+    "name": "채령",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9906",
+  "slug": "ytn01jiw0u",
+  "title": "CHAERYEONG <Lovesick> FANSIGN & SPECIAL EVENT in BEIJING",
+  "body": "CHAERYEONG <Lovesick> FANSIGN & SPECIAL EVENT in BEIJING",
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2027-01-03T00:00:00+09:00",
+  "scheduledDate": "2027-01-03",
   "location": null,
   "artists": [
    {

@@ -1,31 +1,341 @@
 [
  {
-  "id": "yt_gHwR3gKbJc4",
+  "id": "yt_sfcu8R8DxeM",
   "source": "youtube_search",
-  "date": "2026-12-03",
-  "time": "02:03",
+  "date": "2026-12-04",
+  "time": "03:06",
   "groups": [
-   "twice"
+   "straykids"
   ],
-  "category": "music_show",
-  "title": "261129 Baby Angel🪽#NAYEON #TWICE #트와이스  #나연 #NA_sty #BABY_ANGEL #Shorts 4K",
-  "url": "https://www.youtube.com/watch?v=gHwR3gKbJc4",
-  "thumbnail": "https://i.ytimg.com/vi/gHwR3gKbJc4/mqdefault.jpg",
-  "channel": "CegooK"
+  "category": "behind",
+  "title": "[LIVE] 스트레이 키즈, \"인천국제공항 출국\"l Stray Kids, \"ICN INT Airport Departure\" [공항]",
+  "url": "https://www.youtube.com/watch?v=sfcu8R8DxeM",
+  "thumbnail": "https://i.ytimg.com/vi/sfcu8R8DxeM/mqdefault.jpg",
+  "channel": "디스패치 / Dispatch"
  },
  {
-  "id": "yt_aHKEuvL8oPg",
+  "id": "yt_rzu1MGn04ps",
   "source": "youtube_search",
   "date": "2026-12-03",
-  "time": "02:00",
+  "time": "21:55",
+  "groups": [
+   "nexz"
+  ],
+  "category": "other",
+  "title": "넥스지 'AAA2026에서 만나요!'  [STARPIC] NEXZ Arrival at Kaohsiung Airport 20261203",
+  "url": "https://www.youtube.com/watch?v=rzu1MGn04ps",
+  "thumbnail": "https://i.ytimg.com/vi/rzu1MGn04ps/mqdefault.jpg",
+  "channel": "스타뉴스 STARPLUS"
+ },
+ {
+  "id": "yt_n6pAZT0Z9l4",
+  "source": "youtube",
+  "date": "2026-12-03",
+  "time": "20:00",
   "groups": [
    "twice"
   ],
-  "category": "music_show",
-  "title": "261129 Baby Angel🪽#NAYEON #TWICE #트와이스  #나연 #NA_sty #BABY_ANGEL #Shorts 4K",
-  "url": "https://www.youtube.com/watch?v=aHKEuvL8oPg",
-  "thumbnail": "https://i.ytimg.com/vi/aHKEuvL8oPg/mqdefault.jpg",
-  "channel": "CegooK"
+  "category": "shorts",
+  "title": "NAYEON (TWICE) - BABY ANGEL #NAYEON #ナヨン #나연 #BABY_ANGEL #Shorts #MusicBank | KBS WORLD TV",
+  "url": "https://www.youtube.com/watch?v=n6pAZT0Z9l4",
+  "thumbnail": "https://i.ytimg.com/vi/n6pAZT0Z9l4/mqdefault.jpg",
+  "channel": "KBS WORLD TV",
+  "upload_date": "2026-12-03"
+ },
+ {
+  "id": "yt_cWvjLjC_F1A",
+  "source": "youtube",
+  "date": "2026-12-03",
+  "time": "19:30",
+  "groups": [
+   "straykids"
+  ],
+  "category": "shorts",
+  "title": "최적의 여행 메이트✈️ #StrayKids #스트레이키즈 #SKZCODE #랜덤여행 #YouMakeStrayKidsStay",
+  "url": "https://www.youtube.com/watch?v=cWvjLjC_F1A",
+  "thumbnail": "https://i.ytimg.com/vi/cWvjLjC_F1A/mqdefault.jpg",
+  "channel": "Stray Kids",
+  "upload_date": "2026-12-03"
+ },
+ {
+  "id": "yt_m92-Fly4vMU",
+  "source": "youtube",
+  "date": "2026-12-03",
+  "time": "19:00",
+  "groups": [
+   "straykids"
+  ],
+  "category": "variety",
+  "title": "랜덤 여행 (RANDOM Trip) #2｜[SKZ CODE] Ep.107",
+  "url": "https://www.youtube.com/watch?v=m92-Fly4vMU",
+  "thumbnail": "https://i.ytimg.com/vi/m92-Fly4vMU/mqdefault.jpg",
+  "channel": "Stray Kids",
+  "upload_date": "2026-12-03"
+ },
+ {
+  "id": "yt_qtDXKGz92uw",
+  "source": "youtube",
+  "date": "2026-12-03",
+  "time": "19:00",
+  "groups": [
+   "nmixx"
+  ],
+  "category": "shorts",
+  "title": "𝑰 𝒇𝒆𝒆𝒍 𝒍𝒊𝒌𝒆 𝑵𝒊𝒄𝒐𝒍𝒆 🔥 #NMIXX #엔믹스 #배이 #BAE",
+  "url": "https://www.youtube.com/watch?v=qtDXKGz92uw",
+  "thumbnail": "https://i.ytimg.com/vi/qtDXKGz92uw/mqdefault.jpg",
+  "channel": "NMIXX",
+  "upload_date": "2026-12-03"
+ },
+ {
+  "id": "yt_dp5ZMiKfsno",
+  "source": "youtube",
+  "date": "2026-12-03",
+  "time": "19:00",
+  "groups": [
+   "nexz"
+  ],
+  "category": "concert",
+  "title": "NEXZ(넥스지) 1ST ASIA TOUR “SAUCIN’ THE WORLD” Dance Practice Behind The Scenes",
+  "url": "https://www.youtube.com/watch?v=dp5ZMiKfsno",
+  "thumbnail": "https://i.ytimg.com/vi/dp5ZMiKfsno/mqdefault.jpg",
+  "channel": "NEXZ",
+  "upload_date": "2026-12-03"
+ },
+ {
+  "id": "yt_XAqrJVK5_Uo",
+  "source": "youtube_search",
+  "date": "2026-12-03",
+  "time": "18:28",
+  "groups": [
+   "twice"
+  ],
+  "category": "festival",
+  "title": "트와이스 나연, 인천국제공항 출국✈️'TWICE NAYEON' ICN Airport Departure 2026.12.3 Newsen",
+  "url": "https://www.youtube.com/watch?v=XAqrJVK5_Uo",
+  "thumbnail": "https://i.ytimg.com/vi/XAqrJVK5_Uo/mqdefault.jpg",
+  "channel": "뉴스엔·Newsen"
+ },
+ {
+  "id": "yt_aogxkz3ctLs",
+  "source": "youtube",
+  "date": "2026-12-03",
+  "time": "18:00",
+  "groups": [
+   "twice"
+  ],
+  "category": "concert",
+  "title": "🏟️『TWICE ＜THIS IS FOR＞ WORLD TOUR IN JAPAN MUFG STADIUM』🏟️ Message from ONCE🫶",
+  "url": "https://www.youtube.com/watch?v=aogxkz3ctLs",
+  "thumbnail": "https://i.ytimg.com/vi/aogxkz3ctLs/mqdefault.jpg",
+  "channel": "TWICE JAPAN OFFICIAL YouTube Channel",
+  "upload_date": "2026-12-03"
+ },
+ {
+  "id": "yt_TIWvWL6SGlM",
+  "source": "youtube",
+  "date": "2026-12-03",
+  "time": "17:00",
+  "groups": [
+   "twice"
+  ],
+  "category": "variety",
+  "title": "[AT NAYEON’s] Girls’ Talk with MINA | EP.03",
+  "url": "https://www.youtube.com/watch?v=TIWvWL6SGlM",
+  "thumbnail": "https://i.ytimg.com/vi/TIWvWL6SGlM/mqdefault.jpg",
+  "channel": "IM NAYEON",
+  "upload_date": "2026-12-03"
+ },
+ {
+  "id": "yt_i3MnAdudhxM",
+  "source": "youtube",
+  "date": "2026-12-03",
+  "time": "17:00",
+  "groups": [
+   "itzy"
+  ],
+  "category": "variety",
+  "title": "[Harvestrip] Report_2 | If you’re left wanting more, here you go!",
+  "url": "https://www.youtube.com/watch?v=i3MnAdudhxM",
+  "thumbnail": "https://i.ytimg.com/vi/i3MnAdudhxM/mqdefault.jpg",
+  "channel": "ITZY",
+  "upload_date": "2026-12-03"
+ },
+ {
+  "id": "yt_4r9KNsbWftM",
+  "source": "youtube",
+  "date": "2026-12-03",
+  "time": "17:00",
+  "groups": [
+   "nexz"
+  ],
+  "category": "shorts",
+  "title": "#NEXZArchive2026 | CHINEKE w/ Sean Lew | #NEXZ #SeanLew",
+  "url": "https://www.youtube.com/watch?v=4r9KNsbWftM",
+  "thumbnail": "https://i.ytimg.com/vi/4r9KNsbWftM/mqdefault.jpg",
+  "channel": "NEXZ",
+  "upload_date": "2026-12-03"
+ },
+ {
+  "id": "yt_YxxfUimUdoU",
+  "source": "youtube",
+  "date": "2026-12-03",
+  "time": "17:00",
+  "groups": [
+   "twice"
+  ],
+  "category": "award",
+  "title": "[#2026MAMA] REACTION CAM ♬ IVE - SNAKESKIN + BLACKHOLE + BANG BANG",
+  "url": "https://www.youtube.com/watch?v=YxxfUimUdoU",
+  "thumbnail": "https://i.ytimg.com/vi/YxxfUimUdoU/mqdefault.jpg",
+  "channel": "Mnet K-POP",
+  "upload_date": "2026-12-03"
+ },
+ {
+  "id": "yt_RBMuSmrccx8",
+  "source": "youtube",
+  "date": "2026-12-03",
+  "time": "16:02",
+  "groups": [
+   "straykids"
+  ],
+  "category": "mv",
+  "title": "Stray Kids『SUIATSU』MV Shorts (#I_N ver.) #StrayKids#スキズ#SKZ_SUIATSU",
+  "url": "https://www.youtube.com/watch?v=RBMuSmrccx8",
+  "thumbnail": "https://i.ytimg.com/vi/RBMuSmrccx8/mqdefault.jpg",
+  "channel": "Stray Kids Japan Official YouTube",
+  "upload_date": "2026-12-03"
+ },
+ {
+  "id": "yt_qhGagjnrAQ4",
+  "source": "youtube",
+  "date": "2026-12-03",
+  "time": "16:01",
+  "groups": [
+   "straykids"
+  ],
+  "category": "mv",
+  "title": "Stray Kids『SUIATSU』MV Shorts (#Seungmin ver.) #StrayKids#スキズ#SKZ_SUIATSU",
+  "url": "https://www.youtube.com/watch?v=qhGagjnrAQ4",
+  "thumbnail": "https://i.ytimg.com/vi/qhGagjnrAQ4/mqdefault.jpg",
+  "channel": "Stray Kids Japan Official YouTube",
+  "upload_date": "2026-12-03"
+ },
+ {
+  "id": "yt_QEcczWlXJy8",
+  "source": "youtube",
+  "date": "2026-12-03",
+  "time": "16:00",
+  "groups": [
+   "straykids"
+  ],
+  "category": "mv",
+  "title": "Stray Kids『SUIATSU』MV Shorts (#Felix ver.) #StrayKids#スキズ#SKZ_SUIATSU",
+  "url": "https://www.youtube.com/watch?v=QEcczWlXJy8",
+  "thumbnail": "https://i.ytimg.com/vi/QEcczWlXJy8/mqdefault.jpg",
+  "channel": "Stray Kids Japan Official YouTube",
+  "upload_date": "2026-12-03"
+ },
+ {
+  "id": "yt_DDOsALTXCvs",
+  "source": "youtube",
+  "date": "2026-12-03",
+  "time": "16:00",
+  "groups": [
+   "straykids"
+  ],
+  "category": "mv",
+  "title": "Stray Kids『SUIATSU』MV Shorts (#HAN ver.) #StrayKids#スキズ#SKZ_SUIATSU",
+  "url": "https://www.youtube.com/watch?v=DDOsALTXCvs",
+  "thumbnail": "https://i.ytimg.com/vi/DDOsALTXCvs/mqdefault.jpg",
+  "channel": "Stray Kids Japan Official YouTube",
+  "upload_date": "2026-12-03"
+ },
+ {
+  "id": "yt_qndw4GFHA6s",
+  "source": "youtube",
+  "date": "2026-12-03",
+  "time": "16:00",
+  "groups": [
+   "twice"
+  ],
+  "category": "award",
+  "title": "[#2026MAMA] 👑BACK ON STAGE👑 COMPILATION",
+  "url": "https://www.youtube.com/watch?v=qndw4GFHA6s",
+  "thumbnail": "https://i.ytimg.com/vi/qndw4GFHA6s/mqdefault.jpg",
+  "channel": "Mnet K-POP",
+  "upload_date": "2026-12-03"
+ },
+ {
+  "id": "yt_aEUX2cNktrY",
+  "source": "youtube_search",
+  "date": "2026-12-03",
+  "time": "16:00",
+  "groups": [
+   "day6"
+  ],
+  "category": "shorts",
+  "title": "영케이 (데이식스) , Young K (DAY6) - 다시 돌아온 계절 (멋진 신세계 O.S.T) + Shut The Doorㅣ#KGMAㅣENA261107방송 #영케이 #데이식스",
+  "url": "https://www.youtube.com/watch?v=aEUX2cNktrY",
+  "thumbnail": "https://i.ytimg.com/vi/aEUX2cNktrY/mqdefault.jpg",
+  "channel": "ENA K-POP"
+ },
+ {
+  "id": "yt_XWWEhtiEdco",
+  "source": "youtube",
+  "date": "2026-12-03",
+  "time": "13:00",
+  "groups": [
+   "twice"
+  ],
+  "category": "shorts",
+  "title": "👰‍♀️🖤  #TWICE #트와이스 #MOMO #모모 #YesIamMOMO",
+  "url": "https://www.youtube.com/watch?v=XWWEhtiEdco",
+  "thumbnail": "https://i.ytimg.com/vi/XWWEhtiEdco/mqdefault.jpg",
+  "channel": "TWICE",
+  "upload_date": "2026-12-03"
+ },
+ {
+  "id": "yt_Nh6JikC1QMk",
+  "source": "youtube_search",
+  "date": "2026-12-03",
+  "time": "07:57",
+  "groups": [
+   "xdh"
+  ],
+  "category": "other",
+  "title": "최예나·엑스디너리 히어로즈·에이티즈·키스오브라이프·있지, 서울김포 비즈니스항공센터 출국✈️AAA2026 SGBAC Airport Departure 2026.12.3 Newsen",
+  "url": "https://www.youtube.com/watch?v=Nh6JikC1QMk",
+  "thumbnail": "https://i.ytimg.com/vi/Nh6JikC1QMk/mqdefault.jpg",
+  "channel": "뉴스엔·Newsen"
+ },
+ {
+  "id": "yt_zQPd1pkzZBI",
+  "source": "youtube_search",
+  "date": "2026-12-03",
+  "time": "07:24",
+  "groups": [
+   "xdh"
+  ],
+  "category": "award",
+  "title": "엑스디너리 히어로즈, 무대 밖에서도 록스타 분위기 제대로네🤘 ㅣ Xdinary Heroes [MTN 직캠]",
+  "url": "https://www.youtube.com/watch?v=zQPd1pkzZBI",
+  "thumbnail": "https://i.ytimg.com/vi/zQPd1pkzZBI/mqdefault.jpg",
+  "channel": "MTN STAR"
+ },
+ {
+  "id": "yt_gQv2DDXvCq8",
+  "source": "youtube_search",
+  "date": "2026-12-03",
+  "time": "07:13",
+  "groups": [
+   "xdh"
+  ],
+  "category": "award",
+  "title": "[FULL🎥] 에이티즈·있지·최예나·엑디즈·키오프, \"2026 아시아 아티스트 어워즈 출국\" l ATEEZ➡️KIOF, \"Departing for 2026 AAA\" [공항]",
+  "url": "https://www.youtube.com/watch?v=gQv2DDXvCq8",
+  "thumbnail": "https://i.ytimg.com/vi/gQv2DDXvCq8/mqdefault.jpg",
+  "channel": "디스패치 / Dispatch"
  },
  {
   "id": "yt_Xy74Z4H3d-Y",
@@ -84,7 +394,8 @@
   "title": "nmixx 성대모사 #nmixx #shorts #엔믹스 #설윤 #해원 #짱구",
   "url": "https://www.youtube.com/watch?v=Gid6Q_pIf_Q",
   "thumbnail": "https://i.ytimg.com/vi/Gid6Q_pIf_Q/mqdefault.jpg",
-  "channel": "짱목(예목)"
+  "channel": "짱목(예목)",
+  "upload_date": "2026-12-02"
  },
  {
   "id": "yt_Gy0UyRLu_4A",
@@ -113,7 +424,8 @@
   "title": "NiziUのRIMAとNEXZのTOMOYA&YUが見つけたのは？",
   "url": "https://www.youtube.com/watch?v=UycO1je0f90",
   "thumbnail": "https://i.ytimg.com/vi/UycO1je0f90/mqdefault.jpg",
-  "channel": "CanCam"
+  "channel": "CanCam",
+  "upload_date": "2026-12-02"
  },
  {
   "id": "yt_4hEPNQi95rk",
@@ -969,6 +1281,36 @@
   "thumbnail": "https://i.ytimg.com/vi/X04C_4GGErk/mqdefault.jpg",
   "channel": "Stray Kids",
   "upload_date": "2026-11-29"
+ },
+ {
+  "id": "yt_gHwR3gKbJc4",
+  "source": "youtube_search",
+  "date": "2026-11-29",
+  "time": "02:03",
+  "groups": [
+   "twice"
+  ],
+  "category": "shorts",
+  "title": "261129 Baby Angel🪽#NAYEON #TWICE #트와이스  #나연 #NA_sty #BABY_ANGEL #Shorts 4K",
+  "url": "https://www.youtube.com/watch?v=gHwR3gKbJc4",
+  "thumbnail": "https://i.ytimg.com/vi/gHwR3gKbJc4/mqdefault.jpg",
+  "channel": "CegooK",
+  "upload_date": "2026-12-03"
+ },
+ {
+  "id": "yt_aHKEuvL8oPg",
+  "source": "youtube_search",
+  "date": "2026-11-29",
+  "time": "02:00",
+  "groups": [
+   "twice"
+  ],
+  "category": "shorts",
+  "title": "261129 Baby Angel🪽#NAYEON #TWICE #트와이스  #나연 #NA_sty #BABY_ANGEL #Shorts 4K",
+  "url": "https://www.youtube.com/watch?v=aHKEuvL8oPg",
+  "thumbnail": "https://i.ytimg.com/vi/aHKEuvL8oPg/mqdefault.jpg",
+  "channel": "CegooK",
+  "upload_date": "2026-12-03"
  },
  {
   "id": "yt_2JCB3rqpExM",
