@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T05:34+08:00",
+ "updated_at": "2026-12-04T19:04+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -74583,6 +74583,22 @@
    "status": "available"
   },
   {
+   "id": "yt_aEUX2cNktrY",
+   "source": "youtube_search",
+   "date": "2026-11-07",
+   "time": "16:00",
+   "groups": [
+    "day6"
+   ],
+   "category": "shorts",
+   "title": "영케이 (데이식스) , Young K (DAY6) - 다시 돌아온 계절 (멋진 신세계 O.S.T) + Shut The Doorㅣ#KGMAㅣENA261107방송 #영케이 #데이식스",
+   "url": "https://www.youtube.com/watch?v=aEUX2cNktrY",
+   "thumbnail": "https://i.ytimg.com/vi/aEUX2cNktrY/mqdefault.jpg",
+   "channel": "ENA K-POP",
+   "upload_date": "2026-12-03",
+   "status": "available"
+  },
+  {
    "id": "yt_zSj2y19wmQ4",
    "source": "youtube",
    "date": "2026-11-07",
@@ -83029,6 +83045,7 @@
    "url": "https://www.youtube.com/watch?v=gQv2DDXvCq8",
    "thumbnail": "https://i.ytimg.com/vi/gQv2DDXvCq8/mqdefault.jpg",
    "channel": "디스패치 / Dispatch",
+   "upload_date": "2026-12-03",
    "status": "available"
   },
   {
@@ -83039,11 +83056,12 @@
    "groups": [
     "xdh"
    ],
-   "category": "award",
+   "category": "fancam",
    "title": "엑스디너리 히어로즈, 무대 밖에서도 록스타 분위기 제대로네🤘 ㅣ Xdinary Heroes [MTN 직캠]",
    "url": "https://www.youtube.com/watch?v=zQPd1pkzZBI",
    "thumbnail": "https://i.ytimg.com/vi/zQPd1pkzZBI/mqdefault.jpg",
    "channel": "MTN STAR",
+   "upload_date": "2026-12-03",
    "status": "available"
   },
   {
@@ -83059,6 +83077,7 @@
    "url": "https://www.youtube.com/watch?v=Nh6JikC1QMk",
    "thumbnail": "https://i.ytimg.com/vi/Nh6JikC1QMk/mqdefault.jpg",
    "channel": "뉴스엔·Newsen",
+   "upload_date": "2026-12-03",
    "status": "available"
   },
   {
@@ -83123,21 +83142,6 @@
    "thumbnail": "https://i.ytimg.com/vi/qndw4GFHA6s/mqdefault.jpg",
    "channel": "Mnet K-POP",
    "upload_date": "2026-12-03",
-   "status": "available"
-  },
-  {
-   "id": "yt_aEUX2cNktrY",
-   "source": "youtube_search",
-   "date": "2026-12-03",
-   "time": "16:00",
-   "groups": [
-    "day6"
-   ],
-   "category": "shorts",
-   "title": "영케이 (데이식스) , Young K (DAY6) - 다시 돌아온 계절 (멋진 신세계 O.S.T) + Shut The Doorㅣ#KGMAㅣENA261107방송 #영케이 #데이식스",
-   "url": "https://www.youtube.com/watch?v=aEUX2cNktrY",
-   "thumbnail": "https://i.ytimg.com/vi/aEUX2cNktrY/mqdefault.jpg",
-   "channel": "ENA K-POP",
    "status": "available"
   },
   {
@@ -83244,11 +83248,12 @@
    "groups": [
     "twice"
    ],
-   "category": "festival",
+   "category": "other",
    "title": "트와이스 나연, 인천국제공항 출국✈️'TWICE NAYEON' ICN Airport Departure 2026.12.3 Newsen",
    "url": "https://www.youtube.com/watch?v=XAqrJVK5_Uo",
    "thumbnail": "https://i.ytimg.com/vi/XAqrJVK5_Uo/mqdefault.jpg",
    "channel": "뉴스엔·Newsen",
+   "upload_date": "2026-12-03",
    "status": "available"
   },
   {
@@ -83344,6 +83349,7 @@
    "url": "https://www.youtube.com/watch?v=rzu1MGn04ps",
    "thumbnail": "https://i.ytimg.com/vi/rzu1MGn04ps/mqdefault.jpg",
    "channel": "스타뉴스 STARPLUS",
+   "upload_date": "2026-12-03",
    "status": "available"
   },
   {
@@ -83359,6 +83365,199 @@
    "url": "https://www.youtube.com/watch?v=sfcu8R8DxeM",
    "thumbnail": "https://i.ytimg.com/vi/sfcu8R8DxeM/mqdefault.jpg",
    "channel": "디스패치 / Dispatch",
+   "upload_date": "2026-12-04",
+   "status": "available"
+  },
+  {
+   "id": "yt_sejLlGkhIXg",
+   "source": "youtube",
+   "date": "2026-12-04",
+   "time": "12:59",
+   "groups": [
+    "straykids"
+   ],
+   "category": "shorts",
+   "title": "보람찬 가을 바다 입수 🌊 #StrayKids #스트레이키즈 #스키즈코드 #SKZCODE #랜덤여행 #RANDOM_Trip #YouMakeStrayKidsStay",
+   "url": "https://www.youtube.com/watch?v=sejLlGkhIXg",
+   "thumbnail": "https://i.ytimg.com/vi/sejLlGkhIXg/mqdefault.jpg",
+   "channel": "Stray Kids",
+   "upload_date": "2026-12-04",
+   "status": "available"
+  },
+  {
+   "id": "yt_QyAh6Y1Av8k",
+   "source": "youtube",
+   "date": "2026-12-04",
+   "time": "16:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "dance",
+   "title": "NAYEON \"BABY ANGEL\" DANCE PRACTICE | IM NAYEON",
+   "url": "https://www.youtube.com/watch?v=QyAh6Y1Av8k",
+   "thumbnail": "https://i.ytimg.com/vi/QyAh6Y1Av8k/mqdefault.jpg",
+   "channel": "IM NAYEON",
+   "upload_date": "2026-12-04",
+   "status": "available"
+  },
+  {
+   "id": "yt_V9eG59Pl9Dw",
+   "source": "youtube",
+   "date": "2026-12-04",
+   "time": "16:30",
+   "groups": [
+    "nexz"
+   ],
+   "category": "dance",
+   "title": "Hellmate Challenge 🎀 with #YUKI さん (#KO1KEYZ) | #YUKI",
+   "url": "https://www.youtube.com/watch?v=V9eG59Pl9Dw",
+   "thumbnail": "https://i.ytimg.com/vi/V9eG59Pl9Dw/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-04",
+   "status": "available"
+  },
+  {
+   "id": "yt_qAfgq2eavrI",
+   "source": "youtube",
+   "date": "2026-12-04",
+   "time": "17:00",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "behind",
+   "title": "NMIXX(엔믹스) “Hot ’n Unbothered & 휙 (WHIP)” Recording Behind | Recording MIXX",
+   "url": "https://www.youtube.com/watch?v=qAfgq2eavrI",
+   "thumbnail": "https://i.ytimg.com/vi/qAfgq2eavrI/mqdefault.jpg",
+   "channel": "NMIXX",
+   "upload_date": "2026-12-04",
+   "status": "available"
+  },
+  {
+   "id": "yt_7dkjLOxqIfk",
+   "source": "youtube",
+   "date": "2026-12-04",
+   "time": "17:34",
+   "groups": [
+    "nexz"
+   ],
+   "category": "shorts",
+   "title": "한중일 대통합 사자성어 퀴즈 | #TOMOYA #YU",
+   "url": "https://www.youtube.com/watch?v=7dkjLOxqIfk",
+   "thumbnail": "https://i.ytimg.com/vi/7dkjLOxqIfk/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-04",
+   "status": "available"
+  },
+  {
+   "id": "yt_s-AkWtjrVD8",
+   "source": "youtube",
+   "date": "2026-12-04",
+   "time": "18:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "behind",
+   "title": "Favorite Outfit?🩷 #TWICE #트와이스 #MOMO #모모 #YesIamMOMO",
+   "url": "https://www.youtube.com/watch?v=s-AkWtjrVD8",
+   "thumbnail": "https://i.ytimg.com/vi/s-AkWtjrVD8/mqdefault.jpg",
+   "channel": "TWICE",
+   "upload_date": "2026-12-04",
+   "status": "available"
+  },
+  {
+   "id": "yt_cAmN5ExSBzA",
+   "source": "youtube",
+   "date": "2026-12-04",
+   "time": "18:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "concert",
+   "title": "🏟️TWICE LIVE DVD & Blu-ray『TWICE ＜THIS IS FOR＞ WORLD TOUR IN JAPAN MUFG STADIUM』🏟️ Like 1🎤",
+   "url": "https://www.youtube.com/watch?v=cAmN5ExSBzA",
+   "thumbnail": "https://i.ytimg.com/vi/cAmN5ExSBzA/mqdefault.jpg",
+   "channel": "TWICE JAPAN OFFICIAL YouTube Channel",
+   "upload_date": "2026-12-04",
+   "status": "available"
+  },
+  {
+   "id": "yt_9L-GWtbmt9g",
+   "source": "youtube",
+   "date": "2026-12-04",
+   "time": "18:00",
+   "groups": [
+    "itzy"
+   ],
+   "category": "behind",
+   "title": "럽식 3일 l CHAERYEONG \"Lovesick\" BEHIND #2",
+   "url": "https://www.youtube.com/watch?v=9L-GWtbmt9g",
+   "thumbnail": "https://i.ytimg.com/vi/9L-GWtbmt9g/mqdefault.jpg",
+   "channel": "ITZY",
+   "upload_date": "2026-12-04",
+   "status": "available"
+  },
+  {
+   "id": "yt_OC3UyQIdZc8",
+   "source": "youtube",
+   "date": "2026-12-04",
+   "time": "18:00",
+   "groups": [
+    "nexz"
+   ],
+   "category": "shorts",
+   "title": "スペシャルゲストあり🤫 | #YU #HARU",
+   "url": "https://www.youtube.com/watch?v=OC3UyQIdZc8",
+   "thumbnail": "https://i.ytimg.com/vi/OC3UyQIdZc8/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-04",
+   "status": "available"
+  },
+  {
+   "id": "yt_9fPTQwvRnW0",
+   "source": "youtube",
+   "date": "2026-12-04",
+   "time": "18:01",
+   "groups": [
+    "straykids"
+   ],
+   "category": "shorts",
+   "title": "𝗪𝗲 𝘄𝗲𝗿𝗲 𝗹𝗶𝗸𝗲 𝗕𝗮𝗯𝘆 👶 #StrayKids #스트레이키즈 #YouMakeStrayKidsStay",
+   "url": "https://www.youtube.com/watch?v=9fPTQwvRnW0",
+   "thumbnail": "https://i.ytimg.com/vi/9fPTQwvRnW0/mqdefault.jpg",
+   "channel": "Stray Kids",
+   "upload_date": "2026-12-04",
+   "status": "available"
+  },
+  {
+   "id": "yt_vUqqozgpFf8",
+   "source": "youtube",
+   "date": "2026-12-04",
+   "time": "19:00",
+   "groups": [
+    "straykids"
+   ],
+   "category": "behind",
+   "title": "Seungmin “FOR.EVER” MAKING FILM",
+   "url": "https://www.youtube.com/watch?v=vUqqozgpFf8",
+   "thumbnail": "https://i.ytimg.com/vi/vUqqozgpFf8/mqdefault.jpg",
+   "channel": "Stray Kids",
+   "upload_date": "2026-12-04",
+   "status": "available"
+  },
+  {
+   "id": "yt_GaI2_4Z8fWc",
+   "source": "youtube",
+   "date": "2026-12-04",
+   "time": "19:00",
+   "groups": [
+    "nexz"
+   ],
+   "category": "shorts",
+   "title": "🥊🐧🥊 | #TOMOYA",
+   "url": "https://www.youtube.com/watch?v=GaI2_4Z8fWc",
+   "thumbnail": "https://i.ytimg.com/vi/GaI2_4Z8fWc/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-04",
    "status": "available"
   },
   {
