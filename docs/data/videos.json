@@ -1,5 +1,34 @@
 [
  {
+  "id": "yt_vwJbi7nc2iY",
+  "source": "youtube_search",
+  "date": "2026-12-05",
+  "time": "01:30",
+  "groups": [
+   "twice"
+  ],
+  "category": "shorts",
+  "title": "Just One 10 MINUTES #TWICE #트와이스 #MOMO #모모 #YesIamMOMO 4K  #shorts",
+  "url": "https://www.youtube.com/watch?v=vwJbi7nc2iY",
+  "thumbnail": "https://i.ytimg.com/vi/vwJbi7nc2iY/mqdefault.jpg",
+  "channel": "CegooK"
+ },
+ {
+  "id": "yt__W2brnBqfKc",
+  "source": "youtube",
+  "date": "2026-12-04",
+  "time": "21:00",
+  "groups": [
+   "straykids"
+  ],
+  "category": "dance",
+  "title": "Stray Kids 『SUIATSU』 Dance Practice Video",
+  "url": "https://www.youtube.com/watch?v=_W2brnBqfKc",
+  "thumbnail": "https://i.ytimg.com/vi/_W2brnBqfKc/mqdefault.jpg",
+  "channel": "Stray Kids Japan Official YouTube",
+  "upload_date": "2026-12-04"
+ },
+ {
   "id": "yt_vUqqozgpFf8",
   "source": "youtube",
   "date": "2026-12-04",
@@ -28,6 +57,20 @@
   "thumbnail": "https://i.ytimg.com/vi/GaI2_4Z8fWc/mqdefault.jpg",
   "channel": "NEXZ",
   "upload_date": "2026-12-04"
+ },
+ {
+  "id": "yt_-gTDLC3va-A",
+  "source": "youtube_search",
+  "date": "2026-12-04",
+  "time": "18:07",
+  "groups": [
+   "twice"
+  ],
+  "category": "other",
+  "title": "트와이스 미사모(미나·사나·모모), 인천국제공항 출국✈️TWICE 'MISAMO'(MINA·SANA·MOMO) Airport Departure 2026.12.4 Newsen",
+  "url": "https://www.youtube.com/watch?v=-gTDLC3va-A",
+  "thumbnail": "https://i.ytimg.com/vi/-gTDLC3va-A/mqdefault.jpg",
+  "channel": "뉴스엔·Newsen"
  },
  {
   "id": "yt_9fPTQwvRnW0",
@@ -150,6 +193,20 @@
   "upload_date": "2026-12-04"
  },
  {
+  "id": "yt_92rnUnoyNXg",
+  "source": "youtube_search",
+  "date": "2026-12-04",
+  "time": "16:30",
+  "groups": [
+   "nexz"
+  ],
+  "category": "release",
+  "title": "'Celebrate' w/ #NEXZ #YUKI さん｜コラボありがとうございました！",
+  "url": "https://www.youtube.com/watch?v=92rnUnoyNXg",
+  "thumbnail": "https://i.ytimg.com/vi/92rnUnoyNXg/mqdefault.jpg",
+  "channel": "KO1KEYZ"
+ },
+ {
   "id": "yt_QyAh6Y1Av8k",
   "source": "youtube",
   "date": "2026-12-04",
@@ -180,6 +237,20 @@
   "upload_date": "2026-12-04"
  },
  {
+  "id": "yt_4qEO20OSLbc",
+  "source": "youtube_search",
+  "date": "2026-12-04",
+  "time": "10:12",
+  "groups": [
+   "itzy"
+  ],
+  "category": "award",
+  "title": "있지 '예지·류진·리아', ‘AAA 2026’ 인천국제공항 출국✈️’ITZY YEJI·RYUJIN·LIA’ ICN Airport Departure 2026.12.4 Newsen",
+  "url": "https://www.youtube.com/watch?v=4qEO20OSLbc",
+  "thumbnail": "https://i.ytimg.com/vi/4qEO20OSLbc/mqdefault.jpg",
+  "channel": "뉴스엔·Newsen"
+ },
+ {
   "id": "yt_sfcu8R8DxeM",
   "source": "youtube_search",
   "date": "2026-12-04",
@@ -193,6 +264,21 @@
   "thumbnail": "https://i.ytimg.com/vi/sfcu8R8DxeM/mqdefault.jpg",
   "channel": "디스패치 / Dispatch",
   "upload_date": "2026-12-04"
+ },
+ {
+  "id": "yt_OkVBVaTKhZU",
+  "source": "youtube",
+  "date": "2026-12-04",
+  "time": "02:01",
+  "groups": [
+   "twice"
+  ],
+  "category": "award",
+  "title": "[#2026MAMA] BEHIND THE QUEEN #NAYEON (TWICE) | Mnet 261204 방송",
+  "url": "https://www.youtube.com/watch?v=OkVBVaTKhZU",
+  "thumbnail": "https://i.ytimg.com/vi/OkVBVaTKhZU/mqdefault.jpg",
+  "channel": "Mnet K-POP",
+  "upload_date": "2026-12-05"
  },
  {
   "id": "yt_rzu1MGn04ps",

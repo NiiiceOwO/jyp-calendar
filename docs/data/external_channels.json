@@ -2,8 +2,8 @@
  "UCkPp7PMd1sOcsJCq8_3-1fw": {
   "title": "뉴스엔·Newsen",
   "subs": 1170000,
-  "count": 3,
-  "last_seen": "2026-12-03"
+  "count": 5,
+  "last_seen": "2026-12-04"
  },
  "UC1reoal0esOCQkomB97e9wQ": {
   "title": "디스패치 / Dispatch",
@@ -11,17 +11,17 @@
   "count": 3,
   "last_seen": "2026-12-03"
  },
+ "UC18Jkl7X_iAscUgVMKMwK2g": {
+  "title": "CegooK",
+  "subs": 182000,
+  "count": 3,
+  "last_seen": "2026-12-05"
+ },
  "UCCq0LTOLQi6oaeWHylP0qBA": {
   "title": "カラオケDAM公式チャンネル",
   "subs": 145000,
   "count": 2,
   "last_seen": "2026-12-01"
- },
- "UC18Jkl7X_iAscUgVMKMwK2g": {
-  "title": "CegooK",
-  "subs": 181000,
-  "count": 2,
-  "last_seen": "2026-12-03"
  },
  "UC70Hwe3nc_0I09_hgrYJsSg": {
   "title": "K-POP 날것이 좋아",
@@ -64,5 +64,11 @@
   "subs": 366000,
   "count": 1,
   "last_seen": "2026-12-03"
+ },
+ "UCU23GMwI7z5zSMCHIanbSkQ": {
+  "title": "KO1KEYZ",
+  "subs": 215000,
+  "count": 1,
+  "last_seen": "2026-12-04"
  }
 }
