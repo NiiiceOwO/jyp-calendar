@@ -1,5 +1,20 @@
 [
  {
+  "id": "yt_JHwpucBH114",
+  "source": "youtube",
+  "date": "2026-12-05",
+  "time": "10:00",
+  "groups": [
+   "twice"
+  ],
+  "category": "shorts",
+  "title": "트와이스가 보내는 시그널...❤ #MBCRADIO #Mhz #므흐즈 #트와이스 #TWICE #라이브",
+  "url": "https://www.youtube.com/watch?v=JHwpucBH114",
+  "thumbnail": "https://i.ytimg.com/vi/JHwpucBH114/mqdefault.jpg",
+  "channel": "Mhz 므흐즈: MBC RADIO",
+  "upload_date": "2026-12-05"
+ },
+ {
   "id": "yt_vwJbi7nc2iY",
   "source": "youtube_search",
   "date": "2026-12-05",
@@ -11,7 +26,8 @@
   "title": "Just One 10 MINUTES #TWICE #트와이스 #MOMO #모모 #YesIamMOMO 4K  #shorts",
   "url": "https://www.youtube.com/watch?v=vwJbi7nc2iY",
   "thumbnail": "https://i.ytimg.com/vi/vwJbi7nc2iY/mqdefault.jpg",
-  "channel": "CegooK"
+  "channel": "CegooK",
+  "upload_date": "2026-12-05"
  },
  {
   "id": "yt__W2brnBqfKc",
@@ -70,7 +86,8 @@
   "title": "트와이스 미사모(미나·사나·모모), 인천국제공항 출국✈️TWICE 'MISAMO'(MINA·SANA·MOMO) Airport Departure 2026.12.4 Newsen",
   "url": "https://www.youtube.com/watch?v=-gTDLC3va-A",
   "thumbnail": "https://i.ytimg.com/vi/-gTDLC3va-A/mqdefault.jpg",
-  "channel": "뉴스엔·Newsen"
+  "channel": "뉴스엔·Newsen",
+  "upload_date": "2026-12-04"
  },
  {
   "id": "yt_9fPTQwvRnW0",
@@ -200,11 +217,12 @@
   "groups": [
    "nexz"
   ],
-  "category": "release",
+  "category": "shorts",
   "title": "'Celebrate' w/ #NEXZ #YUKI さん｜コラボありがとうございました！",
   "url": "https://www.youtube.com/watch?v=92rnUnoyNXg",
   "thumbnail": "https://i.ytimg.com/vi/92rnUnoyNXg/mqdefault.jpg",
-  "channel": "KO1KEYZ"
+  "channel": "KO1KEYZ",
+  "upload_date": "2026-12-04"
  },
  {
   "id": "yt_QyAh6Y1Av8k",
@@ -248,7 +266,8 @@
   "title": "있지 '예지·류진·리아', ‘AAA 2026’ 인천국제공항 출국✈️’ITZY YEJI·RYUJIN·LIA’ ICN Airport Departure 2026.12.4 Newsen",
   "url": "https://www.youtube.com/watch?v=4qEO20OSLbc",
   "thumbnail": "https://i.ytimg.com/vi/4qEO20OSLbc/mqdefault.jpg",
-  "channel": "뉴스엔·Newsen"
+  "channel": "뉴스엔·Newsen",
+  "upload_date": "2026-12-04"
  },
  {
   "id": "yt_sfcu8R8DxeM",
@@ -8336,6 +8355,21 @@
   "thumbnail": "https://i.ytimg.com/vi/wzzOH3Fv0Ks/mqdefault.jpg",
   "channel": "Xdinary Heroes",
   "upload_date": "2026-11-04"
+ },
+ {
+  "id": "yt_k1VXoaVOi0c",
+  "source": "youtube",
+  "date": "2026-11-04",
+  "time": "10:00",
+  "groups": [
+   "twice"
+  ],
+  "category": "music_show",
+  "title": "[ALLIVE] 살아남았다는 것은 강하다는 것🔥 서바이벌 출신 여돌 플리🎧 | #MBCRADIO #TWICE #BABYMONSTER #아일릿 | MBC 261104 방송 외",
+  "url": "https://www.youtube.com/watch?v=k1VXoaVOi0c",
+  "thumbnail": "https://i.ytimg.com/vi/k1VXoaVOi0c/mqdefault.jpg",
+  "channel": "Mhz 므흐즈: MBC RADIO",
+  "upload_date": "2026-12-05"
  },
  {
   "id": "yt_Daz9_JRPRt8",

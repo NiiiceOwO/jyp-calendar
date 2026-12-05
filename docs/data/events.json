@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T04:51+08:00",
+ "updated_at": "2026-12-05T11:39+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -73858,6 +73858,22 @@
    "status": "available"
   },
   {
+   "id": "yt_k1VXoaVOi0c",
+   "source": "youtube",
+   "date": "2026-11-04",
+   "time": "10:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "music_show",
+   "title": "[ALLIVE] 살아남았다는 것은 강하다는 것🔥 서바이벌 출신 여돌 플리🎧 | #MBCRADIO #TWICE #BABYMONSTER #아일릿 | MBC 261104 방송 외",
+   "url": "https://www.youtube.com/watch?v=k1VXoaVOi0c",
+   "thumbnail": "https://i.ytimg.com/vi/k1VXoaVOi0c/mqdefault.jpg",
+   "channel": "Mhz 므흐즈: MBC RADIO",
+   "upload_date": "2026-12-05",
+   "status": "available"
+  },
+  {
    "id": "yt_fs61GhQuuvM",
    "source": "youtube",
    "date": "2026-11-04",
@@ -83397,6 +83413,7 @@
    "url": "https://www.youtube.com/watch?v=4qEO20OSLbc",
    "thumbnail": "https://i.ytimg.com/vi/4qEO20OSLbc/mqdefault.jpg",
    "channel": "뉴스엔·Newsen",
+   "upload_date": "2026-12-04",
    "status": "available"
   },
   {
@@ -83455,11 +83472,12 @@
    "groups": [
     "nexz"
    ],
-   "category": "release",
+   "category": "shorts",
    "title": "'Celebrate' w/ #NEXZ #YUKI さん｜コラボありがとうございました！",
    "url": "https://www.youtube.com/watch?v=92rnUnoyNXg",
    "thumbnail": "https://i.ytimg.com/vi/92rnUnoyNXg/mqdefault.jpg",
    "channel": "KO1KEYZ",
+   "upload_date": "2026-12-04",
    "status": "available"
   },
   {
@@ -83587,6 +83605,7 @@
    "url": "https://www.youtube.com/watch?v=-gTDLC3va-A",
    "thumbnail": "https://i.ytimg.com/vi/-gTDLC3va-A/mqdefault.jpg",
    "channel": "뉴스엔·Newsen",
+   "upload_date": "2026-12-04",
    "status": "available"
   },
   {
@@ -83775,6 +83794,23 @@
    "url": "https://www.youtube.com/watch?v=vwJbi7nc2iY",
    "thumbnail": "https://i.ytimg.com/vi/vwJbi7nc2iY/mqdefault.jpg",
    "channel": "CegooK",
+   "upload_date": "2026-12-05",
+   "status": "available"
+  },
+  {
+   "id": "yt_JHwpucBH114",
+   "source": "youtube",
+   "date": "2026-12-05",
+   "time": "10:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "shorts",
+   "title": "트와이스가 보내는 시그널...❤ #MBCRADIO #Mhz #므흐즈 #트와이스 #TWICE #라이브",
+   "url": "https://www.youtube.com/watch?v=JHwpucBH114",
+   "thumbnail": "https://i.ytimg.com/vi/JHwpucBH114/mqdefault.jpg",
+   "channel": "Mhz 므흐즈: MBC RADIO",
+   "upload_date": "2026-12-05",
    "status": "available"
   },
   {
