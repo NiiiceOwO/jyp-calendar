@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T05:54+08:00",
+ "updated_at": "2026-12-06T11:16+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -83113,6 +83113,22 @@
    "status": "available"
   },
   {
+   "id": "yt_W51cliZWSUE",
+   "source": "youtube_search",
+   "date": "2026-12-03",
+   "time": "15:12",
+   "groups": [
+    "xdh"
+   ],
+   "category": "award",
+   "title": "최예나, 에이티즈, 엑스디너리 히어로즈, 키스오브라이프, 아이딧, 아워벌스데이 | AAA 출국 직캠(fancam) | 261203",
+   "url": "https://www.youtube.com/watch?v=W51cliZWSUE",
+   "thumbnail": "https://i.ytimg.com/vi/W51cliZWSUE/mqdefault.jpg",
+   "channel": "욘 바인첼",
+   "upload_date": "2026-12-05",
+   "status": "available"
+  },
+  {
    "id": "yt_QEcczWlXJy8",
    "source": "youtube",
    "date": "2026-12-03",
@@ -83702,23 +83718,8 @@
    "title": "AAA 2026 in Kaohsiung",
    "location": null,
    "url": null,
-   "videos": [
-    {
-     "title": "[#AAA2026] ITZY (있지) – ‘THAT’S A NO NO + Imaginary Friend + Motto’",
-     "url": "https://www.youtube.com/watch?v=-qFcY8ygRro",
-     "thumbnail": "https://i.ytimg.com/vi/-qFcY8ygRro/mqdefault.jpg",
-     "channel": "스타뉴스 STARNEWS",
-     "time": "22:27"
-    },
-    {
-     "title": "[#AAA2026] ITZY (있지) | Full Stage Cam",
-     "url": "https://www.youtube.com/watch?v=ebAtFWUmHaY",
-     "thumbnail": "https://i.ytimg.com/vi/ebAtFWUmHaY/mqdefault.jpg",
-     "channel": "스타뉴스 STARNEWS",
-     "time": "21:32"
-    }
-   ],
-   "status": "available"
+   "videos": [],
+   "status": "scheduled"
   },
   {
    "id": "sch_9899",
@@ -83774,16 +83775,8 @@
    "title": "AAA 2026 (원필)",
    "location": null,
    "url": null,
-   "videos": [
-    {
-     "title": "[#AAA2026] WONPIL of DAY6 (데이식스 원필) – ‘Toxic Love + 사랑병동 (Highs and Lows)’",
-     "url": "https://www.youtube.com/watch?v=atA1Akyh8D0",
-     "thumbnail": "https://i.ytimg.com/vi/atA1Akyh8D0/mqdefault.jpg",
-     "channel": "스타뉴스 STARNEWS",
-     "time": "22:17"
-    }
-   ],
-   "status": "available"
+   "videos": [],
+   "status": "scheduled"
   },
   {
    "id": "sch_9779",
@@ -83801,25 +83794,11 @@
    "url": null,
    "videos": [
     {
-     "title": "[#AAA2026] Xdinary Heroes (엑스디너리 히어로즈) – ‘Obsessed with Youth + FiRE (My Sweet Misery)’",
-     "url": "https://www.youtube.com/watch?v=ik-JqjuoIYg",
-     "thumbnail": "https://i.ytimg.com/vi/ik-JqjuoIYg/mqdefault.jpg",
-     "channel": "스타뉴스 STARNEWS",
-     "time": "20:28"
-    },
-    {
-     "title": "Xdinary Heroes (엑스디너리 히어로즈) – Red Carpet #AAA2026",
-     "url": "https://www.youtube.com/watch?v=f_LbpSGEm5w",
-     "thumbnail": "https://i.ytimg.com/vi/f_LbpSGEm5w/mqdefault.jpg",
-     "channel": "스타뉴스 STARNEWS",
-     "time": "16:47"
-    },
-    {
-     "title": "최예나, 에이티즈, 엑스디너리 히어로즈, 키스오브라이프, 아이딧, 아워벌스데이 | AAA 출국 직캠(fancam) | 261203",
-     "url": "https://www.youtube.com/watch?v=W51cliZWSUE",
-     "thumbnail": "https://i.ytimg.com/vi/W51cliZWSUE/mqdefault.jpg",
-     "channel": "욘 바인첼",
-     "time": "15:12"
+     "title": "How each band member reacts when they win an award🏆",
+     "url": "https://www.youtube.com/watch?v=o6ZuhcmxWLo",
+     "thumbnail": "https://i.ytimg.com/vi/o6ZuhcmxWLo/mqdefault.jpg",
+     "channel": "Xdinary Heroes",
+     "time": "11:00"
     }
    ],
    "status": "available"
@@ -83838,16 +83817,8 @@
    "title": "2026 Asia Artist Awards",
    "location": null,
    "url": null,
-   "videos": [
-    {
-     "title": "[#AAA2026] NEXZ (넥스지) – ‘INTRO + SAUCIN'’",
-     "url": "https://www.youtube.com/watch?v=0xaL9mCUAW8",
-     "thumbnail": "https://i.ytimg.com/vi/0xaL9mCUAW8/mqdefault.jpg",
-     "channel": "스타뉴스 STARNEWS",
-     "time": "19:14"
-    }
-   ],
-   "status": "available"
+   "videos": [],
+   "status": "scheduled"
   },
   {
    "id": "yt_vwJbi7nc2iY",
@@ -83962,6 +83933,22 @@
    "status": "available"
   },
   {
+   "id": "yt_f_LbpSGEm5w",
+   "source": "youtube_search",
+   "date": "2026-12-05",
+   "time": "16:47",
+   "groups": [
+    "xdh"
+   ],
+   "category": "other",
+   "title": "Xdinary Heroes (엑스디너리 히어로즈) – Red Carpet #AAA2026",
+   "url": "https://www.youtube.com/watch?v=f_LbpSGEm5w",
+   "thumbnail": "https://i.ytimg.com/vi/f_LbpSGEm5w/mqdefault.jpg",
+   "channel": "스타뉴스 STARNEWS",
+   "upload_date": "2026-12-05",
+   "status": "available"
+  },
+  {
    "id": "yt_0DcR705Wv-c",
    "source": "youtube",
    "date": "2026-12-05",
@@ -83990,6 +83977,86 @@
    "url": "https://www.youtube.com/watch?v=80ca5Jm6ZiU",
    "thumbnail": "https://i.ytimg.com/vi/80ca5Jm6ZiU/mqdefault.jpg",
    "channel": "Mnet K-POP",
+   "upload_date": "2026-12-05",
+   "status": "available"
+  },
+  {
+   "id": "yt_0xaL9mCUAW8",
+   "source": "youtube_search",
+   "date": "2026-12-05",
+   "time": "19:14",
+   "groups": [
+    "nexz"
+   ],
+   "category": "release",
+   "title": "[#AAA2026] NEXZ (넥스지) – ‘INTRO + SAUCIN'’",
+   "url": "https://www.youtube.com/watch?v=0xaL9mCUAW8",
+   "thumbnail": "https://i.ytimg.com/vi/0xaL9mCUAW8/mqdefault.jpg",
+   "channel": "스타뉴스 STARNEWS",
+   "upload_date": "2026-12-05",
+   "status": "available"
+  },
+  {
+   "id": "yt_ik-JqjuoIYg",
+   "source": "youtube_search",
+   "date": "2026-12-05",
+   "time": "20:28",
+   "groups": [
+    "xdh"
+   ],
+   "category": "other",
+   "title": "[#AAA2026] Xdinary Heroes (엑스디너리 히어로즈) – ‘Obsessed with Youth + FiRE (My Sweet Misery)’",
+   "url": "https://www.youtube.com/watch?v=ik-JqjuoIYg",
+   "thumbnail": "https://i.ytimg.com/vi/ik-JqjuoIYg/mqdefault.jpg",
+   "channel": "스타뉴스 STARNEWS",
+   "upload_date": "2026-12-05",
+   "status": "available"
+  },
+  {
+   "id": "yt_ebAtFWUmHaY",
+   "source": "youtube_search",
+   "date": "2026-12-05",
+   "time": "21:32",
+   "groups": [
+    "itzy"
+   ],
+   "category": "other",
+   "title": "[#AAA2026] ITZY (있지) | Full Stage Cam",
+   "url": "https://www.youtube.com/watch?v=ebAtFWUmHaY",
+   "thumbnail": "https://i.ytimg.com/vi/ebAtFWUmHaY/mqdefault.jpg",
+   "channel": "스타뉴스 STARNEWS",
+   "upload_date": "2026-12-05",
+   "status": "available"
+  },
+  {
+   "id": "yt_atA1Akyh8D0",
+   "source": "youtube_search",
+   "date": "2026-12-05",
+   "time": "22:17",
+   "groups": [
+    "day6"
+   ],
+   "category": "other",
+   "title": "[#AAA2026] WONPIL of DAY6 (데이식스 원필) – ‘Toxic Love + 사랑병동 (Highs and Lows)’",
+   "url": "https://www.youtube.com/watch?v=atA1Akyh8D0",
+   "thumbnail": "https://i.ytimg.com/vi/atA1Akyh8D0/mqdefault.jpg",
+   "channel": "스타뉴스 STARNEWS",
+   "upload_date": "2026-12-05",
+   "status": "available"
+  },
+  {
+   "id": "yt_-qFcY8ygRro",
+   "source": "youtube_search",
+   "date": "2026-12-05",
+   "time": "22:27",
+   "groups": [
+    "itzy"
+   ],
+   "category": "other",
+   "title": "[#AAA2026] ITZY (있지) – ‘THAT’S A NO NO + Imaginary Friend + Motto’",
+   "url": "https://www.youtube.com/watch?v=-qFcY8ygRro",
+   "thumbnail": "https://i.ytimg.com/vi/-qFcY8ygRro/mqdefault.jpg",
+   "channel": "스타뉴스 STARNEWS",
    "upload_date": "2026-12-05",
    "status": "available"
   },
@@ -84099,16 +84166,8 @@
    "title": "AAA 2026 in Kaohsiung (채령, 유나)",
    "location": null,
    "url": null,
-   "videos": [
-    {
-     "title": "[#AAA2026] 있지(ITZY), ‘유나 수상에 엙? 당황했지’",
-     "url": "https://www.youtube.com/watch?v=WWTgptWiwm0",
-     "thumbnail": "https://i.ytimg.com/vi/WWTgptWiwm0/mqdefault.jpg",
-     "channel": "스타뉴스 STARNEWS",
-     "time": "01:49"
-    }
-   ],
-   "status": "available"
+   "videos": [],
+   "status": "scheduled"
   },
   {
    "id": "sch_9073",
@@ -84126,6 +84185,22 @@
    "url": null,
    "videos": [],
    "status": "scheduled"
+  },
+  {
+   "id": "yt_WWTgptWiwm0",
+   "source": "youtube_search",
+   "date": "2026-12-06",
+   "time": "01:49",
+   "groups": [
+    "itzy"
+   ],
+   "category": "other",
+   "title": "[#AAA2026] 있지(ITZY), ‘유나 수상에 엙? 당황했지’",
+   "url": "https://www.youtube.com/watch?v=WWTgptWiwm0",
+   "thumbnail": "https://i.ytimg.com/vi/WWTgptWiwm0/mqdefault.jpg",
+   "channel": "스타뉴스 STARNEWS",
+   "upload_date": "2026-12-06",
+   "status": "available"
   },
   {
    "id": "sch_9907",
