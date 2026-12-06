@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T21:30+08:00",
+ "updated_at": "2026-12-07T05:53+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -82083,6 +82083,22 @@
    "status": "available"
   },
   {
+   "id": "yt_XA72z5Wb3aw",
+   "source": "youtube",
+   "date": "2026-11-29",
+   "time": "19:48",
+   "groups": [
+    "nexz"
+   ],
+   "category": "other",
+   "title": "NEXZ 라이브 스트리밍 중",
+   "url": "https://www.youtube.com/watch?v=XA72z5Wb3aw",
+   "thumbnail": "https://i.ytimg.com/vi/XA72z5Wb3aw/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-11-29",
+   "status": "available"
+  },
+  {
    "id": "yt_bK0zD35h6Qk",
    "source": "youtube",
    "date": "2026-11-29",
@@ -83817,8 +83833,23 @@
    "title": "2026 Asia Artist Awards",
    "location": null,
    "url": null,
-   "videos": [],
-   "status": "scheduled"
+   "videos": [
+    {
+     "title": "[#AAA2026] NEXZ (넥스지) – ‘Legacy + Mmchk’",
+     "url": "https://www.youtube.com/watch?v=4ntjptq98TY",
+     "thumbnail": "https://i.ytimg.com/vi/4ntjptq98TY/mqdefault.jpg",
+     "channel": "ASIA ARTIST AWARDS 스타뉴스",
+     "time": "23:16"
+    },
+    {
+     "title": "넥스티! 우리 AAA 상 받았어~🏆🏆🏆",
+     "url": "https://www.youtube.com/watch?v=SFneF2WMHdc",
+     "thumbnail": "https://i.ytimg.com/vi/SFneF2WMHdc/mqdefault.jpg",
+     "channel": "NEXZ",
+     "time": "23:11"
+    }
+   ],
+   "status": "available"
   },
   {
    "id": "yt_vwJbi7nc2iY",
@@ -84166,8 +84197,16 @@
    "title": "AAA 2026 in Kaohsiung (채령, 유나)",
    "location": null,
    "url": null,
-   "videos": [],
-   "status": "scheduled"
+   "videos": [
+    {
+     "title": "[#AAA2026] CHAERYEONG of ITZY (있지 채령) – ‘INTRO + Lovesick’",
+     "url": "https://www.youtube.com/watch?v=C6h4ZZHN-rw",
+     "thumbnail": "https://i.ytimg.com/vi/C6h4ZZHN-rw/mqdefault.jpg",
+     "channel": "ASIA ARTIST AWARDS 스타뉴스",
+     "time": "20:31"
+    }
+   ],
+   "status": "available"
   },
   {
    "id": "sch_9073",
@@ -84384,6 +84423,67 @@
    "thumbnail": "https://i.ytimg.com/vi/O85rGergVLM/mqdefault.jpg",
    "channel": "TWICE",
    "upload_date": "2026-12-06",
+   "status": "available"
+  },
+  {
+   "id": "yt_LzY6WUdocRM",
+   "source": "youtube_search",
+   "date": "2026-12-07",
+   "time": "00:37",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "award",
+   "title": "[#AAA2026] NMIXX (엔믹스) | Full Stage Cam",
+   "url": "https://www.youtube.com/watch?v=LzY6WUdocRM",
+   "thumbnail": "https://i.ytimg.com/vi/LzY6WUdocRM/mqdefault.jpg",
+   "channel": "ASIA ARTIST AWARDS 스타뉴스",
+   "status": "available"
+  },
+  {
+   "id": "yt_tduXcD9fXXI",
+   "source": "youtube",
+   "date": "2026-12-07",
+   "time": "00:45",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "award",
+   "title": "월간 5️⃣☀️1️⃣ #44 AAA 끝났슴다",
+   "url": "https://www.youtube.com/watch?v=tduXcD9fXXI",
+   "thumbnail": "https://i.ytimg.com/vi/tduXcD9fXXI/mqdefault.jpg",
+   "channel": "NMIXX",
+   "upload_date": "2026-12-07",
+   "status": "available"
+  },
+  {
+   "id": "yt_JWEWWWf_ZlI",
+   "source": "youtube_search",
+   "date": "2026-12-07",
+   "time": "02:17",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "award",
+   "title": "[#AAA2026] NMIXX (엔믹스) – ‘Heavy Serenade + BEAT BEAT + 긴 소원 (Birthday Wish)’",
+   "url": "https://www.youtube.com/watch?v=JWEWWWf_ZlI",
+   "thumbnail": "https://i.ytimg.com/vi/JWEWWWf_ZlI/mqdefault.jpg",
+   "channel": "ASIA ARTIST AWARDS 스타뉴스",
+   "status": "available"
+  },
+  {
+   "id": "yt_PcToI1GCQWc",
+   "source": "youtube_search",
+   "date": "2026-12-07",
+   "time": "03:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "shorts",
+   "title": "261206 Do you love me? #TZUYU #쯔위 #ツウィ #子瑜 #TWICE #트와이스 IG update 4K  #shorts",
+   "url": "https://www.youtube.com/watch?v=PcToI1GCQWc",
+   "thumbnail": "https://i.ytimg.com/vi/PcToI1GCQWc/mqdefault.jpg",
+   "channel": "CegooK",
    "status": "available"
   },
   {
