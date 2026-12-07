@@ -412,6 +412,24 @@
   "__typename": "Schedule"
  },
  {
+  "id": "9908",
+  "slug": "zph4np74mc",
+  "title": "MBC 신인감독 김연경2 (Young K)",
+  "body": null,
+  "category": "SHOW",
+  "isAllDay": true,
+  "scheduledAt": "2026-12-06T00:00:00+09:00",
+  "scheduledDate": "2026-12-06",
+  "location": null,
+  "artists": [
+   {
+    "name": "Young K",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
   "id": "9811",
   "slug": "3as384b3w2",
   "title": "2026 DAY6 Special Concert ‘The Present’ DAY1",

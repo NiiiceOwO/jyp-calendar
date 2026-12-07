@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T05:53+08:00",
+ "updated_at": "2026-12-07T11:31+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -83835,13 +83835,6 @@
    "url": null,
    "videos": [
     {
-     "title": "[#AAA2026] NEXZ (넥스지) – ‘Legacy + Mmchk’",
-     "url": "https://www.youtube.com/watch?v=4ntjptq98TY",
-     "thumbnail": "https://i.ytimg.com/vi/4ntjptq98TY/mqdefault.jpg",
-     "channel": "ASIA ARTIST AWARDS 스타뉴스",
-     "time": "23:16"
-    },
-    {
      "title": "넥스티! 우리 AAA 상 받았어~🏆🏆🏆",
      "url": "https://www.youtube.com/watch?v=SFneF2WMHdc",
      "thumbnail": "https://i.ytimg.com/vi/SFneF2WMHdc/mqdefault.jpg",
@@ -84197,16 +84190,8 @@
    "title": "AAA 2026 in Kaohsiung (채령, 유나)",
    "location": null,
    "url": null,
-   "videos": [
-    {
-     "title": "[#AAA2026] CHAERYEONG of ITZY (있지 채령) – ‘INTRO + Lovesick’",
-     "url": "https://www.youtube.com/watch?v=C6h4ZZHN-rw",
-     "thumbnail": "https://i.ytimg.com/vi/C6h4ZZHN-rw/mqdefault.jpg",
-     "channel": "ASIA ARTIST AWARDS 스타뉴스",
-     "time": "20:31"
-    }
-   ],
-   "status": "available"
+   "videos": [],
+   "status": "scheduled"
   },
   {
    "id": "sch_9073",
@@ -84234,6 +84219,25 @@
    "status": "available"
   },
   {
+   "id": "sch_9908",
+   "source": "official_schedule",
+   "date": "2026-12-06",
+   "time": null,
+   "groups": [
+    "day6"
+   ],
+   "members": [
+    "Young K"
+   ],
+   "category": "variety",
+   "official_category": "SHOW",
+   "title": "MBC 신인감독 김연경2 (Young K)",
+   "location": null,
+   "url": null,
+   "videos": [],
+   "status": "scheduled"
+  },
+  {
    "id": "yt_WWTgptWiwm0",
    "source": "youtube_search",
    "date": "2026-12-06",
@@ -84247,6 +84251,22 @@
    "thumbnail": "https://i.ytimg.com/vi/WWTgptWiwm0/mqdefault.jpg",
    "channel": "스타뉴스 STARNEWS",
    "upload_date": "2026-12-06",
+   "status": "available"
+  },
+  {
+   "id": "yt_PcToI1GCQWc",
+   "source": "youtube_search",
+   "date": "2026-12-06",
+   "time": "03:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "shorts",
+   "title": "261206 Do you love me? #TZUYU #쯔위 #ツウィ #子瑜 #TWICE #트와이스 IG update 4K  #shorts",
+   "url": "https://www.youtube.com/watch?v=PcToI1GCQWc",
+   "thumbnail": "https://i.ytimg.com/vi/PcToI1GCQWc/mqdefault.jpg",
+   "channel": "CegooK",
+   "upload_date": "2026-12-07",
    "status": "available"
   },
   {
@@ -84426,6 +84446,38 @@
    "status": "available"
   },
   {
+   "id": "yt_C6h4ZZHN-rw",
+   "source": "youtube_search",
+   "date": "2026-12-06",
+   "time": "20:31",
+   "groups": [
+    "itzy"
+   ],
+   "category": "release",
+   "title": "[#AAA2026] CHAERYEONG of ITZY (있지 채령) – ‘INTRO + Lovesick’",
+   "url": "https://www.youtube.com/watch?v=C6h4ZZHN-rw",
+   "thumbnail": "https://i.ytimg.com/vi/C6h4ZZHN-rw/mqdefault.jpg",
+   "channel": "ASIA ARTIST AWARDS 스타뉴스",
+   "upload_date": "2026-12-06",
+   "status": "available"
+  },
+  {
+   "id": "yt_4ntjptq98TY",
+   "source": "youtube_search",
+   "date": "2026-12-06",
+   "time": "23:16",
+   "groups": [
+    "nexz"
+   ],
+   "category": "variety",
+   "title": "[#AAA2026] NEXZ (넥스지) – ‘Legacy + Mmchk’",
+   "url": "https://www.youtube.com/watch?v=4ntjptq98TY",
+   "thumbnail": "https://i.ytimg.com/vi/4ntjptq98TY/mqdefault.jpg",
+   "channel": "ASIA ARTIST AWARDS 스타뉴스",
+   "upload_date": "2026-12-06",
+   "status": "available"
+  },
+  {
    "id": "yt_LzY6WUdocRM",
    "source": "youtube_search",
    "date": "2026-12-07",
@@ -84433,11 +84485,12 @@
    "groups": [
     "nmixx"
    ],
-   "category": "award",
+   "category": "other",
    "title": "[#AAA2026] NMIXX (엔믹스) | Full Stage Cam",
    "url": "https://www.youtube.com/watch?v=LzY6WUdocRM",
    "thumbnail": "https://i.ytimg.com/vi/LzY6WUdocRM/mqdefault.jpg",
    "channel": "ASIA ARTIST AWARDS 스타뉴스",
+   "upload_date": "2026-12-07",
    "status": "available"
   },
   {
@@ -84464,26 +84517,12 @@
    "groups": [
     "nmixx"
    ],
-   "category": "award",
+   "category": "anniversary",
    "title": "[#AAA2026] NMIXX (엔믹스) – ‘Heavy Serenade + BEAT BEAT + 긴 소원 (Birthday Wish)’",
    "url": "https://www.youtube.com/watch?v=JWEWWWf_ZlI",
    "thumbnail": "https://i.ytimg.com/vi/JWEWWWf_ZlI/mqdefault.jpg",
    "channel": "ASIA ARTIST AWARDS 스타뉴스",
-   "status": "available"
-  },
-  {
-   "id": "yt_PcToI1GCQWc",
-   "source": "youtube_search",
-   "date": "2026-12-07",
-   "time": "03:00",
-   "groups": [
-    "twice"
-   ],
-   "category": "shorts",
-   "title": "261206 Do you love me? #TZUYU #쯔위 #ツウィ #子瑜 #TWICE #트와이스 IG update 4K  #shorts",
-   "url": "https://www.youtube.com/watch?v=PcToI1GCQWc",
-   "thumbnail": "https://i.ytimg.com/vi/PcToI1GCQWc/mqdefault.jpg",
-   "channel": "CegooK",
+   "upload_date": "2026-12-07",
    "status": "available"
   },
   {
@@ -84498,6 +84537,23 @@
    "category": "release",
    "official_category": "RELEASE",
    "title": "NMIXX “Winter Special Album” Release",
+   "location": null,
+   "url": null,
+   "videos": [],
+   "status": "scheduled"
+  },
+  {
+   "id": "sch_9909",
+   "source": "official_schedule",
+   "date": "2026-12-08",
+   "time": "23:00",
+   "groups": [
+    "nmixx"
+   ],
+   "members": [],
+   "category": "release",
+   "official_category": "RELEASE",
+   "title": "NMIXX JAPAN DEBUT BEST ALBUM 『N=MIXX』 Release",
    "location": null,
    "url": null,
    "videos": [],

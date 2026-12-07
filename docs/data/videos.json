@@ -1,19 +1,5 @@
 [
  {
-  "id": "yt_PcToI1GCQWc",
-  "source": "youtube_search",
-  "date": "2026-12-07",
-  "time": "03:00",
-  "groups": [
-   "twice"
-  ],
-  "category": "shorts",
-  "title": "261206 Do you love me? #TZUYU #쯔위 #ツウィ #子瑜 #TWICE #트와이스 IG update 4K  #shorts",
-  "url": "https://www.youtube.com/watch?v=PcToI1GCQWc",
-  "thumbnail": "https://i.ytimg.com/vi/PcToI1GCQWc/mqdefault.jpg",
-  "channel": "CegooK"
- },
- {
   "id": "yt_JWEWWWf_ZlI",
   "source": "youtube_search",
   "date": "2026-12-07",
@@ -21,11 +7,12 @@
   "groups": [
    "nmixx"
   ],
-  "category": "award",
+  "category": "anniversary",
   "title": "[#AAA2026] NMIXX (엔믹스) – ‘Heavy Serenade + BEAT BEAT + 긴 소원 (Birthday Wish)’",
   "url": "https://www.youtube.com/watch?v=JWEWWWf_ZlI",
   "thumbnail": "https://i.ytimg.com/vi/JWEWWWf_ZlI/mqdefault.jpg",
-  "channel": "ASIA ARTIST AWARDS 스타뉴스"
+  "channel": "ASIA ARTIST AWARDS 스타뉴스",
+  "upload_date": "2026-12-07"
  },
  {
   "id": "yt_tduXcD9fXXI",
@@ -50,11 +37,12 @@
   "groups": [
    "nmixx"
   ],
-  "category": "award",
+  "category": "other",
   "title": "[#AAA2026] NMIXX (엔믹스) | Full Stage Cam",
   "url": "https://www.youtube.com/watch?v=LzY6WUdocRM",
   "thumbnail": "https://i.ytimg.com/vi/LzY6WUdocRM/mqdefault.jpg",
-  "channel": "ASIA ARTIST AWARDS 스타뉴스"
+  "channel": "ASIA ARTIST AWARDS 스타뉴스",
+  "upload_date": "2026-12-07"
  },
  {
   "id": "yt_4ntjptq98TY",
@@ -64,11 +52,12 @@
   "groups": [
    "nexz"
   ],
-  "category": "award",
+  "category": "variety",
   "title": "[#AAA2026] NEXZ (넥스지) – ‘Legacy + Mmchk’",
   "url": "https://www.youtube.com/watch?v=4ntjptq98TY",
   "thumbnail": "https://i.ytimg.com/vi/4ntjptq98TY/mqdefault.jpg",
-  "channel": "ASIA ARTIST AWARDS 스타뉴스"
+  "channel": "ASIA ARTIST AWARDS 스타뉴스",
+  "upload_date": "2026-12-06"
  },
  {
   "id": "yt_SFneF2WMHdc",
@@ -108,11 +97,12 @@
   "groups": [
    "itzy"
   ],
-  "category": "award",
+  "category": "release",
   "title": "[#AAA2026] CHAERYEONG of ITZY (있지 채령) – ‘INTRO + Lovesick’",
   "url": "https://www.youtube.com/watch?v=C6h4ZZHN-rw",
   "thumbnail": "https://i.ytimg.com/vi/C6h4ZZHN-rw/mqdefault.jpg",
-  "channel": "ASIA ARTIST AWARDS 스타뉴스"
+  "channel": "ASIA ARTIST AWARDS 스타뉴스",
+  "upload_date": "2026-12-06"
  },
  {
   "id": "yt_O85rGergVLM",
@@ -293,6 +283,21 @@
   "thumbnail": "https://i.ytimg.com/vi/o6ZuhcmxWLo/mqdefault.jpg",
   "channel": "Xdinary Heroes",
   "upload_date": "2026-12-06"
+ },
+ {
+  "id": "yt_PcToI1GCQWc",
+  "source": "youtube_search",
+  "date": "2026-12-06",
+  "time": "03:00",
+  "groups": [
+   "twice"
+  ],
+  "category": "shorts",
+  "title": "261206 Do you love me? #TZUYU #쯔위 #ツウィ #子瑜 #TWICE #트와이스 IG update 4K  #shorts",
+  "url": "https://www.youtube.com/watch?v=PcToI1GCQWc",
+  "thumbnail": "https://i.ytimg.com/vi/PcToI1GCQWc/mqdefault.jpg",
+  "channel": "CegooK",
+  "upload_date": "2026-12-07"
  },
  {
   "id": "yt_WWTgptWiwm0",

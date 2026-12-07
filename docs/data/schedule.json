@@ -2298,6 +2298,23 @@
   "url": null
  },
  {
+  "id": "sch_9908",
+  "source": "official_schedule",
+  "date": "2026-12-06",
+  "time": null,
+  "groups": [
+   "day6"
+  ],
+  "members": [
+   "Young K"
+  ],
+  "category": "variety",
+  "official_category": "SHOW",
+  "title": "MBC 신인감독 김연경2 (Young K)",
+  "location": null,
+  "url": null
+ },
+ {
   "id": "sch_9907",
   "source": "official_schedule",
   "date": "2026-12-07",
@@ -2309,6 +2326,21 @@
   "category": "release",
   "official_category": "RELEASE",
   "title": "NMIXX “Winter Special Album” Release",
+  "location": null,
+  "url": null
+ },
+ {
+  "id": "sch_9909",
+  "source": "official_schedule",
+  "date": "2026-12-08",
+  "time": "23:00",
+  "groups": [
+   "nmixx"
+  ],
+  "members": [],
+  "category": "release",
+  "official_category": "RELEASE",
+  "title": "NMIXX JAPAN DEBUT BEST ALBUM 『N=MIXX』 Release",
   "location": null,
   "url": null
  },
