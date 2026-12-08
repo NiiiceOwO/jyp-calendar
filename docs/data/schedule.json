@@ -2516,6 +2516,21 @@
   "url": null
  },
  {
+  "id": "sch_9912",
+  "source": "official_schedule",
+  "date": "2026-12-18",
+  "time": "18:00",
+  "groups": [
+   "nmixx"
+  ],
+  "members": [],
+  "category": "award",
+  "official_category": "SHOW",
+  "title": "KBS2 2026 가요대축제 글로벌 페스티벌",
+  "location": null,
+  "url": null
+ },
+ {
   "id": "sch_8982",
   "source": "official_schedule",
   "date": "2026-12-18",

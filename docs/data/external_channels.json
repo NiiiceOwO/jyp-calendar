@@ -1,9 +1,9 @@
 {
  "UCtmqiS_54E4CgpEt9pNX9Rw": {
   "title": "스타뉴스 STARNEWS",
-  "subs": 334000,
-  "count": 7,
-  "last_seen": "2026-12-05"
+  "subs": 346000,
+  "count": 8,
+  "last_seen": "2026-12-08"
  },
  "UCkPp7PMd1sOcsJCq8_3-1fw": {
   "title": "뉴스엔·Newsen",
@@ -26,8 +26,14 @@
  "UC1reoal0esOCQkomB97e9wQ": {
   "title": "디스패치 / Dispatch",
   "subs": 2160000,
+  "count": 4,
+  "last_seen": "2026-12-08"
+ },
+ "UC8yPhlmo-4MY5ZfF-cw3JRg": {
+  "title": "Rock Music",
+  "subs": 1910000,
   "count": 3,
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-08"
  },
  "UCCq0LTOLQi6oaeWHylP0qBA": {
   "title": "カラオケDAM公式チャンネル",
@@ -94,5 +100,23 @@
   "subs": 651000,
   "count": 1,
   "last_seen": "2026-12-07"
+ },
+ "UC5_2fynXBhMjL3IFcierQbQ": {
+  "title": "日テレNEWSカルチャー【公式】",
+  "subs": 178000,
+  "count": 1,
+  "last_seen": "2026-12-08"
+ },
+ "UCtfyAiqf095_0_ux8ruwGfA": {
+  "title": "MUSINSA TV",
+  "subs": 432000,
+  "count": 1,
+  "last_seen": "2026-12-08"
+ },
+ "UCcTWmzBmvxAKtM1tQ0VMwZA": {
+  "title": "Allure Korea",
+  "subs": 187000,
+  "count": 1,
+  "last_seen": "2026-12-08"
  }
 }

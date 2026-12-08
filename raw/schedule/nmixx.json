@@ -393,6 +393,19 @@
   "__typename": "Schedule"
  },
  {
+  "id": "9912",
+  "slug": "avz9aw1fun",
+  "title": "KBS2 2026 가요대축제 글로벌 페스티벌",
+  "body": "KBS2 2026 가요대축제 글로벌 페스티벌",
+  "category": "SHOW",
+  "isAllDay": false,
+  "scheduledAt": "2026-12-18T19:00:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
   "id": "9885",
   "slug": "6i9qbmxxpf",
   "title": "SBS 2026 가요대전",
