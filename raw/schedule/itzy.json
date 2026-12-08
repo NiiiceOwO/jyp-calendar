@@ -1034,6 +1034,19 @@
   "__typename": "Schedule"
  },
  {
+  "id": "9910",
+  "slug": "z1rl4l2r5j",
+  "title": "ITZY?ITZY! EP 279 (Youtube)",
+  "body": "ITZY?ITZY! EP 279 (Youtube)",
+  "category": "SHOW",
+  "isAllDay": true,
+  "scheduledAt": "2026-12-08T00:00:00+09:00",
+  "scheduledDate": "2026-12-08",
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
   "id": "9895",
   "slug": "iw01lrg249",
   "title": "CHAERYEONG <Lovesick> VIDEO CALL EVENT",

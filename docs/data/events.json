@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T23:21+08:00",
+ "updated_at": "2026-12-08T13:02+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -84192,6 +84192,13 @@
    "url": null,
    "videos": [
     {
+     "title": "[#AAA2026] YUNA of ITZY (있지 유나) – ‘B-Boy + Ice Cream’",
+     "url": "https://www.youtube.com/watch?v=_dE3t_18iQs",
+     "thumbnail": "https://i.ytimg.com/vi/_dE3t_18iQs/mqdefault.jpg",
+     "channel": "ASIA ARTIST AWARDS 스타뉴스",
+     "time": "19:10"
+    },
+    {
      "title": "#윤경호 님과 Lo-lo-lo #LovesickChallenge @ AAA ✩°｡⋆⸜( ·  ̫·) #ITZY #CHAERYEONG #채령 #Chaeryeong_Lovesick",
      "url": "https://www.youtube.com/watch?v=wd69j316qiE",
      "thumbnail": "https://i.ytimg.com/vi/wd69j316qiE/mqdefault.jpg",
@@ -84531,6 +84538,21 @@
    "thumbnail": "https://i.ytimg.com/vi/JWEWWWf_ZlI/mqdefault.jpg",
    "channel": "ASIA ARTIST AWARDS 스타뉴스",
    "upload_date": "2026-12-07",
+   "status": "available"
+  },
+  {
+   "id": "yt_DOnve3kn4Ng",
+   "source": "youtube_search",
+   "date": "2026-12-07",
+   "time": "09:00",
+   "groups": [
+    "itzy"
+   ],
+   "category": "other",
+   "title": "[SUB] 상품권은 그만!✋ 선물 고르는 데 진심인 ITZY 유나의 연말 선물 리스트🎁",
+   "url": "https://www.youtube.com/watch?v=DOnve3kn4Ng",
+   "thumbnail": "https://i.ytimg.com/vi/DOnve3kn4Ng/mqdefault.jpg",
+   "channel": "W KOREA",
    "status": "available"
   },
   {
@@ -84884,6 +84906,39 @@
    "thumbnail": "https://i.ytimg.com/vi/BHexIabEHWA/mqdefault.jpg",
    "channel": "딩고 뮤직 / dingo music",
    "upload_date": "2026-12-07",
+   "status": "available"
+  },
+  {
+   "id": "sch_9910",
+   "source": "official_schedule",
+   "date": "2026-12-08",
+   "time": null,
+   "groups": [
+    "itzy"
+   ],
+   "members": [],
+   "category": "variety",
+   "official_category": "SHOW",
+   "title": "ITZY?ITZY! EP 279 (Youtube)",
+   "location": null,
+   "url": null,
+   "videos": [],
+   "status": "scheduled"
+  },
+  {
+   "id": "yt_GtkCe-Gpqk4",
+   "source": "youtube",
+   "date": "2026-12-08",
+   "time": "13:00",
+   "groups": [
+    "nexz"
+   ],
+   "category": "concert",
+   "title": "JYP 접근성 개선 프로젝트 [NEXZ 1ST ASIA TOUR  SAUCIN' THE WORLD]",
+   "url": "https://www.youtube.com/watch?v=GtkCe-Gpqk4",
+   "thumbnail": "https://i.ytimg.com/vi/GtkCe-Gpqk4/mqdefault.jpg",
+   "channel": "JYP Entertainment",
+   "upload_date": "2026-12-08",
    "status": "available"
   },
   {

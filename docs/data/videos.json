@@ -1,5 +1,20 @@
 [
  {
+  "id": "yt_GtkCe-Gpqk4",
+  "source": "youtube",
+  "date": "2026-12-08",
+  "time": "13:00",
+  "groups": [
+   "nexz"
+  ],
+  "category": "concert",
+  "title": "JYP 접근성 개선 프로젝트 [NEXZ 1ST ASIA TOUR  SAUCIN' THE WORLD]",
+  "url": "https://www.youtube.com/watch?v=GtkCe-Gpqk4",
+  "thumbnail": "https://i.ytimg.com/vi/GtkCe-Gpqk4/mqdefault.jpg",
+  "channel": "JYP Entertainment",
+  "upload_date": "2026-12-08"
+ },
+ {
   "id": "yt_010klG7hDb4",
   "source": "youtube",
   "date": "2026-12-07",
@@ -88,6 +103,20 @@
   "thumbnail": "https://i.ytimg.com/vi/jR_rJwxSE2I/mqdefault.jpg",
   "channel": "딩고 뮤직 / dingo music",
   "upload_date": "2026-12-07"
+ },
+ {
+  "id": "yt__dE3t_18iQs",
+  "source": "youtube_search",
+  "date": "2026-12-07",
+  "time": "19:10",
+  "groups": [
+   "itzy"
+  ],
+  "category": "award",
+  "title": "[#AAA2026] YUNA of ITZY (있지 유나) – ‘B-Boy + Ice Cream’",
+  "url": "https://www.youtube.com/watch?v=_dE3t_18iQs",
+  "thumbnail": "https://i.ytimg.com/vi/_dE3t_18iQs/mqdefault.jpg",
+  "channel": "ASIA ARTIST AWARDS 스타뉴스"
  },
  {
   "id": "yt_1bFycSttG8M",
@@ -328,6 +357,20 @@
   "thumbnail": "https://i.ytimg.com/vi/CpHvoG4bCjc/mqdefault.jpg",
   "channel": "TWICE",
   "upload_date": "2026-12-07"
+ },
+ {
+  "id": "yt_DOnve3kn4Ng",
+  "source": "youtube_search",
+  "date": "2026-12-07",
+  "time": "09:00",
+  "groups": [
+   "itzy"
+  ],
+  "category": "other",
+  "title": "[SUB] 상품권은 그만!✋ 선물 고르는 데 진심인 ITZY 유나의 연말 선물 리스트🎁",
+  "url": "https://www.youtube.com/watch?v=DOnve3kn4Ng",
+  "thumbnail": "https://i.ytimg.com/vi/DOnve3kn4Ng/mqdefault.jpg",
+  "channel": "W KOREA"
  },
  {
   "id": "yt_JWEWWWf_ZlI",
