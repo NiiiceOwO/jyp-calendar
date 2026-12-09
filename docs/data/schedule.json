@@ -2907,6 +2907,23 @@
   "url": null
  },
  {
+  "id": "sch_9913",
+  "source": "official_schedule",
+  "date": "2027-01-23",
+  "time": null,
+  "groups": [
+   "itzy"
+  ],
+  "members": [
+   "채령"
+  ],
+  "category": "fansign",
+  "official_category": "EVENT",
+  "title": "CHAERYEONG <Lovesick> FANSIGN & PHOTO EVENT in TAIPEI",
+  "location": null,
+  "url": null
+ },
+ {
   "id": "sch_9870",
   "source": "official_schedule",
   "date": "2027-01-24",

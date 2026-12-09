@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T12:48+08:00",
+ "updated_at": "2026-12-10T04:57+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -85447,6 +85447,228 @@
    "status": "scheduled"
   },
   {
+   "id": "yt_bEM11xMxUi4",
+   "source": "youtube_search",
+   "date": "2026-12-09",
+   "time": "12:45",
+   "groups": [
+    "itzy"
+   ],
+   "category": "award",
+   "title": "申有娜生日快樂🎂ITZY YUNA AAA SOLO舞台〈B-Boy〉＋〈Ice Cream〉！女神魅力全開😍 #ITZY #YUNA #유나 #있지 #신유나 #申有娜 #HappyYunaDay",
+   "url": "https://www.youtube.com/watch?v=bEM11xMxUi4",
+   "thumbnail": "https://i.ytimg.com/vi/bEM11xMxUi4/mqdefault.jpg",
+   "channel": "台式應援團 Taiwaning LA",
+   "status": "available"
+  },
+  {
+   "id": "yt_g-6ePMMn3zA",
+   "source": "youtube",
+   "date": "2026-12-09",
+   "time": "13:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "shorts",
+   "title": "🪞🖤💥 #TWICE #트와이스 #MOMO #모모 #YesIamMOMO",
+   "url": "https://www.youtube.com/watch?v=g-6ePMMn3zA",
+   "thumbnail": "https://i.ytimg.com/vi/g-6ePMMn3zA/mqdefault.jpg",
+   "channel": "TWICE",
+   "upload_date": "2026-12-09",
+   "status": "available"
+  },
+  {
+   "id": "yt__IuHg9ooF20",
+   "source": "youtube",
+   "date": "2026-12-09",
+   "time": "16:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "mv",
+   "title": "NAYEON \"BOY\" M/V Behind the Scenes | IM NAYEON",
+   "url": "https://www.youtube.com/watch?v=_IuHg9ooF20",
+   "thumbnail": "https://i.ytimg.com/vi/_IuHg9ooF20/mqdefault.jpg",
+   "channel": "IM NAYEON",
+   "upload_date": "2026-12-09",
+   "status": "available"
+  },
+  {
+   "id": "yt_wu3Cb34lHUk",
+   "source": "youtube",
+   "date": "2026-12-09",
+   "time": "16:00",
+   "groups": [
+    "straykids"
+   ],
+   "category": "behind",
+   "title": "💫シリアルナンバー応募対象郵送プレゼント💫＜メンバー手作りオリジナルチェキ＞ #Changbin の制作メイキング映像を公開🐖🐇🩵 #StrayKids#スキズ#SKZ_SUIATSU",
+   "url": "https://www.youtube.com/watch?v=wu3Cb34lHUk",
+   "thumbnail": "https://i.ytimg.com/vi/wu3Cb34lHUk/mqdefault.jpg",
+   "channel": "Stray Kids Japan Official YouTube",
+   "upload_date": "2026-12-09",
+   "status": "available"
+  },
+  {
+   "id": "yt_J8EmUKSpXCo",
+   "source": "youtube",
+   "date": "2026-12-09",
+   "time": "16:00",
+   "groups": [
+    "straykids"
+   ],
+   "category": "behind",
+   "title": "💫シリアルナンバー応募対象郵送プレゼント💫＜メンバー手作りオリジナルチェキ＞ #LeeKnow の制作メイキング映像を公開🐰🩵 #StrayKids#スキズ#SKZ_SUIATSU",
+   "url": "https://www.youtube.com/watch?v=J8EmUKSpXCo",
+   "thumbnail": "https://i.ytimg.com/vi/J8EmUKSpXCo/mqdefault.jpg",
+   "channel": "Stray Kids Japan Official YouTube",
+   "upload_date": "2026-12-09",
+   "status": "available"
+  },
+  {
+   "id": "yt_jix8NrmQhaA",
+   "source": "youtube",
+   "date": "2026-12-09",
+   "time": "16:00",
+   "groups": [
+    "straykids"
+   ],
+   "category": "behind",
+   "title": "💫シリアルナンバー応募対象郵送プレゼント💫＜メンバー手作りオリジナルチェキ＞ #BangChan の制作メイキング映像を公開🐺🩵 #StrayKids#スキズ#SKZ_SUIATSU",
+   "url": "https://www.youtube.com/watch?v=jix8NrmQhaA",
+   "thumbnail": "https://i.ytimg.com/vi/jix8NrmQhaA/mqdefault.jpg",
+   "channel": "Stray Kids Japan Official YouTube",
+   "upload_date": "2026-12-09",
+   "status": "available"
+  },
+  {
+   "id": "yt_58LdjNGJqvo",
+   "source": "youtube",
+   "date": "2026-12-09",
+   "time": "16:00",
+   "groups": [
+    "itzy"
+   ],
+   "category": "shorts",
+   "title": "It’s YUNA day 🎂🥳 #ITZY #MIDZY #YUNA #유나 #HappyYunaDay #Shorts",
+   "url": "https://www.youtube.com/watch?v=58LdjNGJqvo",
+   "thumbnail": "https://i.ytimg.com/vi/58LdjNGJqvo/mqdefault.jpg",
+   "channel": "ITZY",
+   "upload_date": "2026-12-09",
+   "status": "available"
+  },
+  {
+   "id": "yt_y1D01V1Q1VM",
+   "source": "youtube",
+   "date": "2026-12-09",
+   "time": "17:00",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "behind",
+   "title": "바르셀로나에서 눈물과 함께 치얼쓰 ˖ ࣪⊹🍷 | 바르셀로나 브이로그, 트래블릴링, 꿀대구, 상그리아, 추로스, 고딕 지구 | MIXX Log",
+   "url": "https://www.youtube.com/watch?v=y1D01V1Q1VM",
+   "thumbnail": "https://i.ytimg.com/vi/y1D01V1Q1VM/mqdefault.jpg",
+   "channel": "NMIXX",
+   "upload_date": "2026-12-09",
+   "status": "available"
+  },
+  {
+   "id": "yt_ELAYOc4hjVE",
+   "source": "youtube",
+   "date": "2026-12-09",
+   "time": "17:00",
+   "groups": [
+    "xdh"
+   ],
+   "category": "concert",
+   "title": "Xdinary Heroes Concert 〈IMPULSE〉 Making Film",
+   "url": "https://www.youtube.com/watch?v=ELAYOc4hjVE",
+   "thumbnail": "https://i.ytimg.com/vi/ELAYOc4hjVE/mqdefault.jpg",
+   "channel": "Xdinary Heroes",
+   "upload_date": "2026-12-09",
+   "status": "available"
+  },
+  {
+   "id": "yt_Jmplw511OjU",
+   "source": "youtube",
+   "date": "2026-12-09",
+   "time": "17:00",
+   "groups": [
+    "nexz"
+   ],
+   "category": "shorts",
+   "title": "​@ITZY #ITZY #채령 선배님과 Take your Shot 🍒📷 | #TOMOYA",
+   "url": "https://www.youtube.com/watch?v=Jmplw511OjU",
+   "thumbnail": "https://i.ytimg.com/vi/Jmplw511OjU/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-09",
+   "status": "available"
+  },
+  {
+   "id": "yt_KFvC1tzQncA",
+   "source": "youtube_search",
+   "date": "2026-12-09",
+   "time": "18:09",
+   "groups": [
+    "nexz"
+   ],
+   "category": "music_show",
+   "title": "[BEST 나!왔어] NEXZ - SAUCIN' | Show Champion | EP.622 | 261209",
+   "url": "https://www.youtube.com/watch?v=KFvC1tzQncA",
+   "thumbnail": "https://i.ytimg.com/vi/KFvC1tzQncA/mqdefault.jpg",
+   "channel": "ALL THE K-POP",
+   "status": "available"
+  },
+  {
+   "id": "yt_DC5CtlMhktw",
+   "source": "youtube",
+   "date": "2026-12-09",
+   "time": "18:59",
+   "groups": [
+    "straykids"
+   ],
+   "category": "shorts",
+   "title": "like a destiny ✶⋆. #StrayKids #스트레이키즈 #방찬 #BangChan #아이엔 #I_N #YouMakeStrayKidsStay",
+   "url": "https://www.youtube.com/watch?v=DC5CtlMhktw",
+   "thumbnail": "https://i.ytimg.com/vi/DC5CtlMhktw/mqdefault.jpg",
+   "channel": "Stray Kids",
+   "upload_date": "2026-12-09",
+   "status": "available"
+  },
+  {
+   "id": "yt_VIx3t3omz8U",
+   "source": "youtube",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "shorts",
+   "title": "We ate 🥄 #NMIXX #LILY #SULLYOON",
+   "url": "https://www.youtube.com/watch?v=VIx3t3omz8U",
+   "thumbnail": "https://i.ytimg.com/vi/VIx3t3omz8U/mqdefault.jpg",
+   "channel": "NMIXX",
+   "upload_date": "2026-12-09",
+   "status": "available"
+  },
+  {
+   "id": "yt_gVb6lOZEdIQ",
+   "source": "youtube",
+   "date": "2026-12-09",
+   "time": "21:00",
+   "groups": [
+    "nexz"
+   ],
+   "category": "shorts",
+   "title": "Ｃｉｒｏ Ｃｉｒｏ | #HARU #SEITA",
+   "url": "https://www.youtube.com/watch?v=gVb6lOZEdIQ",
+   "thumbnail": "https://i.ytimg.com/vi/gVb6lOZEdIQ/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-09",
+   "status": "available"
+  },
+  {
    "id": "sch_9262",
    "source": "official_schedule",
    "date": "2026-12-12",
@@ -86020,6 +86242,25 @@
    "category": "concert",
    "official_category": "EVENT",
    "title": "NEXZ 1ST ASIA TOUR <SAUCIN' THE WORLD> IN JAPAN - AICHI",
+   "location": null,
+   "url": null,
+   "videos": [],
+   "status": "scheduled"
+  },
+  {
+   "id": "sch_9913",
+   "source": "official_schedule",
+   "date": "2027-01-23",
+   "time": null,
+   "groups": [
+    "itzy"
+   ],
+   "members": [
+    "채령"
+   ],
+   "category": "fansign",
+   "official_category": "EVENT",
+   "title": "CHAERYEONG <Lovesick> FANSIGN & PHOTO EVENT in TAIPEI",
    "location": null,
    "url": null,
    "videos": [],

@@ -1197,5 +1197,23 @@
    }
   ],
   "__typename": "Schedule"
+ },
+ {
+  "id": "9913",
+  "slug": "6y9lik6rve",
+  "title": "CHAERYEONG <Lovesick> FANSIGN & PHOTO EVENT in TAIPEI",
+  "body": "CHAERYEONG <Lovesick> FANSIGN & PHOTO EVENT in TAIPEI",
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2027-01-23T00:00:00+09:00",
+  "scheduledDate": "2027-01-23",
+  "location": null,
+  "artists": [
+   {
+    "name": "채령",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
  }
 ]
