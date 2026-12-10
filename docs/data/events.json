@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T04:57+08:00",
+ "updated_at": "2026-12-10T18:25+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -85459,6 +85459,7 @@
    "url": "https://www.youtube.com/watch?v=bEM11xMxUi4",
    "thumbnail": "https://i.ytimg.com/vi/bEM11xMxUi4/mqdefault.jpg",
    "channel": "台式應援團 Taiwaning LA",
+   "upload_date": "2026-12-09",
    "status": "available"
   },
   {
@@ -85618,6 +85619,7 @@
    "url": "https://www.youtube.com/watch?v=KFvC1tzQncA",
    "thumbnail": "https://i.ytimg.com/vi/KFvC1tzQncA/mqdefault.jpg",
    "channel": "ALL THE K-POP",
+   "upload_date": "2026-12-09",
    "status": "available"
   },
   {
@@ -85666,6 +85668,166 @@
    "thumbnail": "https://i.ytimg.com/vi/gVb6lOZEdIQ/mqdefault.jpg",
    "channel": "NEXZ",
    "upload_date": "2026-12-09",
+   "status": "available"
+  },
+  {
+   "id": "yt_-PBaAE4cmB0",
+   "source": "youtube",
+   "date": "2026-12-10",
+   "time": "13:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "shorts",
+   "title": "With BABY ANGEL #MINAMI 👼🪽#TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL #RESCENE #리센느 #미나미",
+   "url": "https://www.youtube.com/watch?v=-PBaAE4cmB0",
+   "thumbnail": "https://i.ytimg.com/vi/-PBaAE4cmB0/mqdefault.jpg",
+   "channel": "TWICE",
+   "upload_date": "2026-12-10",
+   "status": "available"
+  },
+  {
+   "id": "yt_9K421XwFpHU",
+   "source": "youtube",
+   "date": "2026-12-10",
+   "time": "14:00",
+   "groups": [
+    "itzy"
+   ],
+   "category": "shorts",
+   "title": "굿파트너 #김혜윤 님과 #LovesickChallenge (っ⸝⸝･-･)⊃♥️ #ITZY #CHAERYEONG #채령 #Chaeryeong_Lovesick #shorts",
+   "url": "https://www.youtube.com/watch?v=9K421XwFpHU",
+   "thumbnail": "https://i.ytimg.com/vi/9K421XwFpHU/mqdefault.jpg",
+   "channel": "ITZY",
+   "upload_date": "2026-12-10",
+   "status": "available"
+  },
+  {
+   "id": "yt_uQ2ZXCtirIE",
+   "source": "youtube",
+   "date": "2026-12-10",
+   "time": "16:04",
+   "groups": [
+    "straykids"
+   ],
+   "category": "behind",
+   "title": "💫シリアルナンバー応募対象郵送プレゼント💫＜メンバー手作りオリジナルチェキ＞ #Hyunjin の制作メイキング映像を公開🥟💙 #StrayKids#スキズ#SKZ_SUIATSU",
+   "url": "https://www.youtube.com/watch?v=uQ2ZXCtirIE",
+   "thumbnail": "https://i.ytimg.com/vi/uQ2ZXCtirIE/mqdefault.jpg",
+   "channel": "Stray Kids Japan Official YouTube",
+   "upload_date": "2026-12-10",
+   "status": "available"
+  },
+  {
+   "id": "yt_0frfmjtG8XE",
+   "source": "youtube",
+   "date": "2026-12-10",
+   "time": "16:06",
+   "groups": [
+    "straykids"
+   ],
+   "category": "behind",
+   "title": "💫シリアルナンバー応募対象郵送プレゼント💫＜メンバー手作りオリジナルチェキ＞ #HAN の制作メイキング映像を公開🐿️💙 #StrayKids#スキズ#SKZ_SUIATSU",
+   "url": "https://www.youtube.com/watch?v=0frfmjtG8XE",
+   "thumbnail": "https://i.ytimg.com/vi/0frfmjtG8XE/mqdefault.jpg",
+   "channel": "Stray Kids Japan Official YouTube",
+   "upload_date": "2026-12-10",
+   "status": "available"
+  },
+  {
+   "id": "yt_FQ9B-XM9ILY",
+   "source": "youtube",
+   "date": "2026-12-10",
+   "time": "16:07",
+   "groups": [
+    "straykids"
+   ],
+   "category": "behind",
+   "title": "💫シリアルナンバー応募対象郵送プレゼント💫＜メンバー手作りオリジナルチェキ＞ #Felix の制作メイキング映像を公開🐥💙 #StrayKids#スキズ#SKZ_SUIATSU",
+   "url": "https://www.youtube.com/watch?v=FQ9B-XM9ILY",
+   "thumbnail": "https://i.ytimg.com/vi/FQ9B-XM9ILY/mqdefault.jpg",
+   "channel": "Stray Kids Japan Official YouTube",
+   "upload_date": "2026-12-10",
+   "status": "available"
+  },
+  {
+   "id": "yt_vwn7bYdvPl0",
+   "source": "youtube",
+   "date": "2026-12-10",
+   "time": "17:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "variety",
+   "title": "[AT NAYEON’s] ASK MEEEEEE ANYTHING | EP.04",
+   "url": "https://www.youtube.com/watch?v=vwn7bYdvPl0",
+   "thumbnail": "https://i.ytimg.com/vi/vwn7bYdvPl0/mqdefault.jpg",
+   "channel": "IM NAYEON",
+   "upload_date": "2026-12-10",
+   "status": "available"
+  },
+  {
+   "id": "yt_NB0aciBqZT4",
+   "source": "youtube",
+   "date": "2026-12-10",
+   "time": "17:00",
+   "groups": [
+    "nexz"
+   ],
+   "category": "shorts",
+   "title": "#음문석 님도 '음'츠크 '음'츠크 🤭 | #NEXZ ​‪@UMbelievable",
+   "url": "https://www.youtube.com/watch?v=NB0aciBqZT4",
+   "thumbnail": "https://i.ytimg.com/vi/NB0aciBqZT4/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-10",
+   "status": "available"
+  },
+  {
+   "id": "yt_SuzFD0p_AoE",
+   "source": "youtube",
+   "date": "2026-12-10",
+   "time": "18:00",
+   "groups": [
+    "itzy"
+   ],
+   "category": "shorts",
+   "title": "#미나미 님과의 #LovesickChallenge 에 빠져들지 𝘿𝙤 𝙮𝙤𝙪?💓 #ITZY #CHAERYEONG #RESCENE #리센느 #MINAMI",
+   "url": "https://www.youtube.com/watch?v=SuzFD0p_AoE",
+   "thumbnail": "https://i.ytimg.com/vi/SuzFD0p_AoE/mqdefault.jpg",
+   "channel": "ITZY",
+   "upload_date": "2026-12-10",
+   "status": "available"
+  },
+  {
+   "id": "yt_B7jO_t-_NP0",
+   "source": "youtube",
+   "date": "2026-12-10",
+   "time": "18:00",
+   "groups": [
+    "xdh"
+   ],
+   "category": "concert",
+   "title": "Intro + Give Up The Ghost | Xdinary Heroes Concert 〈IMPULSE〉",
+   "url": "https://www.youtube.com/watch?v=B7jO_t-_NP0",
+   "thumbnail": "https://i.ytimg.com/vi/B7jO_t-_NP0/mqdefault.jpg",
+   "channel": "Xdinary Heroes",
+   "upload_date": "2026-12-10",
+   "status": "available"
+  },
+  {
+   "id": "yt_8DyL_JrUCLQ",
+   "source": "youtube",
+   "date": "2026-12-10",
+   "time": "18:00",
+   "groups": [
+    "nexz"
+   ],
+   "category": "shorts",
+   "title": "𝙹𝚊𝚜𝚖𝚒𝚗𝚎, 𝚠𝚒𝚝𝚑𝚘𝚞𝚝 𝚢𝚘𝚞🌼 | #TOMOYA",
+   "url": "https://www.youtube.com/watch?v=8DyL_JrUCLQ",
+   "thumbnail": "https://i.ytimg.com/vi/8DyL_JrUCLQ/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-10",
    "status": "available"
   },
   {
