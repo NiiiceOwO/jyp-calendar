@@ -2685,6 +2685,21 @@
   "url": null
  },
  {
+  "id": "sch_9917",
+  "source": "official_schedule",
+  "date": "2026-12-26",
+  "time": "23:00",
+  "groups": [
+   "nmixx"
+  ],
+  "members": [],
+  "category": "concert",
+  "official_category": "EVENT",
+  "title": "2026 K-WONDER CONCERT <BAND STAGE> IN TAIPEI",
+  "location": null,
+  "url": null
+ },
+ {
   "id": "sch_9884",
   "source": "official_schedule",
   "date": "2026-12-27",

@@ -1,9 +1,15 @@
 {
  "UCtmqiS_54E4CgpEt9pNX9Rw": {
   "title": "스타뉴스 STARNEWS",
-  "subs": 346000,
-  "count": 8,
-  "last_seen": "2026-12-08"
+  "subs": 350000,
+  "count": 9,
+  "last_seen": "2026-12-11"
+ },
+ "UC1reoal0esOCQkomB97e9wQ": {
+  "title": "디스패치 / Dispatch",
+  "subs": 2160000,
+  "count": 6,
+  "last_seen": "2026-12-11"
  },
  "UCkPp7PMd1sOcsJCq8_3-1fw": {
   "title": "뉴스엔·Newsen",
@@ -23,23 +29,29 @@
   "count": 4,
   "last_seen": "2026-12-07"
  },
- "UC1reoal0esOCQkomB97e9wQ": {
-  "title": "디스패치 / Dispatch",
-  "subs": 2160000,
-  "count": 4,
-  "last_seen": "2026-12-08"
- },
  "UC8yPhlmo-4MY5ZfF-cw3JRg": {
   "title": "Rock Music",
   "subs": 1910000,
   "count": 3,
   "last_seen": "2026-12-08"
  },
+ "UCQyxOz9CAWelhRbXYdKaWqA": {
+  "title": "스타뉴스 STARPLUS",
+  "subs": 366000,
+  "count": 3,
+  "last_seen": "2026-12-11"
+ },
  "UCCq0LTOLQi6oaeWHylP0qBA": {
   "title": "カラオケDAM公式チャンネル",
   "subs": 145000,
   "count": 2,
   "last_seen": "2026-12-01"
+ },
+ "UCFpfKdO4MMSc9ZoMjk2Tikg": {
+  "title": "ENA K-POP",
+  "subs": 327000,
+  "count": 2,
+  "last_seen": "2026-12-10"
  },
  "UC70Hwe3nc_0I09_hgrYJsSg": {
   "title": "K-POP 날것이 좋아",
@@ -65,21 +77,9 @@
   "count": 1,
   "last_seen": "2026-12-02"
  },
- "UCFpfKdO4MMSc9ZoMjk2Tikg": {
-  "title": "ENA K-POP",
-  "subs": 326000,
-  "count": 1,
-  "last_seen": "2026-12-03"
- },
  "UC6y6hbm6ryM6I4OTKhwqMaw": {
   "title": "MTN STAR",
   "subs": 277000,
-  "count": 1,
-  "last_seen": "2026-12-03"
- },
- "UCQyxOz9CAWelhRbXYdKaWqA": {
-  "title": "스타뉴스 STARPLUS",
-  "subs": 366000,
   "count": 1,
   "last_seen": "2026-12-03"
  },
@@ -130,5 +130,23 @@
   "subs": 6960000,
   "count": 1,
   "last_seen": "2026-12-09"
+ },
+ "UCFXwXfbr4b1HHl-YKCOaydA": {
+  "title": "맛깔스튜디오 by롯데웰푸드",
+  "subs": 152000,
+  "count": 1,
+  "last_seen": "2026-12-11"
+ },
+ "UC36P-1B0e65rwg_K9plRpsA": {
+  "title": "소행성",
+  "subs": 118000,
+  "count": 1,
+  "last_seen": "2026-12-11"
+ },
+ "UCve0b6qhfxTpKeqzZ4u0MjQ": {
+  "title": "TOON STUDIO",
+  "subs": 194000,
+  "count": 1,
+  "last_seen": "2026-12-10"
  }
 }

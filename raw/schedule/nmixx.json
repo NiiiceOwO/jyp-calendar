@@ -419,6 +419,19 @@
   "__typename": "Schedule"
  },
  {
+  "id": "9917",
+  "slug": "m7au6a2gw7",
+  "title": "2026 K-WONDER CONCERT <BAND STAGE> IN TAIPEI",
+  "body": "2026 K-WONDER CONCERT <BAND STAGE> IN TAIPEI",
+  "category": "EVENT",
+  "isAllDay": false,
+  "scheduledAt": "2026-12-27T00:00:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
   "id": "8861",
   "slug": "37yh8b5v94",
   "title": "HAPPY BAE DAY",
