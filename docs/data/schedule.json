@@ -2409,6 +2409,23 @@
   "url": null
  },
  {
+  "id": "sch_9918",
+  "source": "official_schedule",
+  "date": "2026-12-12",
+  "time": null,
+  "groups": [
+   "day6"
+  ],
+  "members": [
+   "Young K"
+  ],
+  "category": "variety",
+  "official_category": "SHOW",
+  "title": "tvN 놀라운 토요일 (Young K)",
+  "location": null,
+  "url": null
+ },
+ {
   "id": "sch_9773",
   "source": "official_schedule",
   "date": "2026-12-12",
@@ -2516,6 +2533,41 @@
   "url": null
  },
  {
+  "id": "sch_9919",
+  "source": "official_schedule",
+  "date": "2026-12-18",
+  "time": null,
+  "groups": [
+   "itzy"
+  ],
+  "members": [
+   "류진",
+   "채령"
+  ],
+  "category": "variety",
+  "official_category": "SHOW",
+  "title": "할명수 (YouTube) (류진, 채령)",
+  "location": null,
+  "url": null
+ },
+ {
+  "id": "sch_9922",
+  "source": "official_schedule",
+  "date": "2026-12-18",
+  "time": null,
+  "groups": [
+   "day6"
+  ],
+  "members": [
+   "WONPIL"
+  ],
+  "category": "variety",
+  "official_category": "SHOW",
+  "title": "JTBC 산타셰프 (원필)",
+  "location": null,
+  "url": null
+ },
+ {
   "id": "sch_9912",
   "source": "official_schedule",
   "date": "2026-12-18",
@@ -2574,6 +2626,23 @@
   "category": "fanmeeting",
   "official_category": "EVENT",
   "title": "NEXZ 2ND FAN MEETING ˙˚*.❅ 𝐌𝐄𝐑𝐑𝐘 𝐌𝐄𝐑𝐑𝐘 𝐍𝐄𝐗𝟐𝐘! ❆.*˚˙",
+  "location": null,
+  "url": null
+ },
+ {
+  "id": "sch_9920",
+  "source": "official_schedule",
+  "date": "2026-12-19",
+  "time": null,
+  "groups": [
+   "day6"
+  ],
+  "members": [
+   "Young K"
+  ],
+  "category": "variety",
+  "official_category": "SHOW",
+  "title": "tvN 놀라운 토요일 (Young K)",
   "location": null,
   "url": null
  },
@@ -2681,6 +2750,23 @@
   "category": "concert",
   "official_category": "EVENT",
   "title": "CHAERYEONG <Lovesick> MEET & CALL EVENT",
+  "location": null,
+  "url": null
+ },
+ {
+  "id": "sch_9921",
+  "source": "official_schedule",
+  "date": "2026-12-26",
+  "time": null,
+  "groups": [
+   "day6"
+  ],
+  "members": [
+   "Young K"
+  ],
+  "category": "variety",
+  "official_category": "SHOW",
+  "title": "tvN 놀라운 토요일 (Young K)",
   "location": null,
   "url": null
  },

@@ -430,6 +430,42 @@
   "__typename": "Schedule"
  },
  {
+  "id": "9918",
+  "slug": "5cuy5148fr",
+  "title": "tvN 놀라운 토요일 (Young K)",
+  "body": null,
+  "category": "SHOW",
+  "isAllDay": true,
+  "scheduledAt": "2026-12-12T00:00:00+09:00",
+  "scheduledDate": "2026-12-12",
+  "location": null,
+  "artists": [
+   {
+    "name": "Young K",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9922",
+  "slug": "wq7800l2re",
+  "title": "JTBC 산타셰프 (원필)",
+  "body": null,
+  "category": "SHOW",
+  "isAllDay": true,
+  "scheduledAt": "2026-12-18T00:00:00+09:00",
+  "scheduledDate": "2026-12-18",
+  "location": null,
+  "artists": [
+   {
+    "name": "WONPIL",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
   "id": "9811",
   "slug": "3as384b3w2",
   "title": "2026 DAY6 Special Concert ‘The Present’ DAY1",
@@ -440,6 +476,24 @@
   "scheduledDate": "2026-12-18",
   "location": null,
   "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9920",
+  "slug": "gxvt563pzg",
+  "title": "tvN 놀라운 토요일 (Young K)",
+  "body": null,
+  "category": "SHOW",
+  "isAllDay": true,
+  "scheduledAt": "2026-12-19T00:00:00+09:00",
+  "scheduledDate": "2026-12-19",
+  "location": null,
+  "artists": [
+   {
+    "name": "Young K",
+    "__typename": "Artist"
+   }
+  ],
   "__typename": "Schedule"
  },
  {
@@ -466,6 +520,24 @@
   "scheduledDate": "2026-12-20",
   "location": null,
   "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9921",
+  "slug": "80vdcrwpwy",
+  "title": "tvN 놀라운 토요일 (Young K)",
+  "body": null,
+  "category": "SHOW",
+  "isAllDay": true,
+  "scheduledAt": "2026-12-26T00:00:00+09:00",
+  "scheduledDate": "2026-12-26",
+  "location": null,
+  "artists": [
+   {
+    "name": "Young K",
+    "__typename": "Artist"
+   }
+  ],
   "__typename": "Schedule"
  },
  {

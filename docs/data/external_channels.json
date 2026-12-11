@@ -8,14 +8,14 @@
  "UC1reoal0esOCQkomB97e9wQ": {
   "title": "디스패치 / Dispatch",
   "subs": 2160000,
-  "count": 6,
+  "count": 7,
   "last_seen": "2026-12-11"
  },
  "UCkPp7PMd1sOcsJCq8_3-1fw": {
   "title": "뉴스엔·Newsen",
   "subs": 1170000,
-  "count": 5,
-  "last_seen": "2026-12-04"
+  "count": 6,
+  "last_seen": "2026-12-11"
  },
  "UCIYOI59PWwwOtsXmTnLOp_w": {
   "title": "ASIA ARTIST AWARDS 스타뉴스",
@@ -53,15 +53,15 @@
   "count": 2,
   "last_seen": "2026-12-10"
  },
+ "UCO3vxRqjGpz4KE-elUBhdhQ": {
+  "title": "예목(짱목)",
+  "subs": 108000,
+  "count": 2,
+  "last_seen": "2026-12-11"
+ },
  "UC70Hwe3nc_0I09_hgrYJsSg": {
   "title": "K-POP 날것이 좋아",
   "subs": 358000,
-  "count": 1,
-  "last_seen": "2026-12-02"
- },
- "UCO3vxRqjGpz4KE-elUBhdhQ": {
-  "title": "짱목(예목)",
-  "subs": 106000,
   "count": 1,
   "last_seen": "2026-12-02"
  },
@@ -148,5 +148,23 @@
   "subs": 194000,
   "count": 1,
   "last_seen": "2026-12-10"
+ },
+ "UCS7W22-coWXOmlyN97S2pvg": {
+  "title": "Spinel CAM",
+  "subs": 902000,
+  "count": 1,
+  "last_seen": "2026-12-12"
+ },
+ "UC3m0s5XAQydCtbLHc8j1Uog": {
+  "title": "KBS 한국방송",
+  "subs": 2810000,
+  "count": 1,
+  "last_seen": "2026-12-11"
+ },
+ "UC2kPiS-BcDwSei14ORViq5A": {
+  "title": "스튜디오 드리밍 [Dreaming]",
+  "subs": 199000,
+  "count": 1,
+  "last_seen": "2026-12-11"
  }
 }

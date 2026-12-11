@@ -1096,6 +1096,28 @@
   "__typename": "Schedule"
  },
  {
+  "id": "9919",
+  "slug": "lbp3jek6n0",
+  "title": "할명수 (YouTube) (류진, 채령)",
+  "body": null,
+  "category": "SHOW",
+  "isAllDay": true,
+  "scheduledAt": "2026-12-18T00:00:00+09:00",
+  "scheduledDate": "2026-12-18",
+  "location": null,
+  "artists": [
+   {
+    "name": "류진",
+    "__typename": "Artist"
+   },
+   {
+    "name": "채령",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
   "id": "9829",
   "slug": "a4pzpleqc6",
   "title": "CHAERYEONG <Lovesick> MEET & CALL EVENT",
