@@ -1,5 +1,96 @@
 [
  {
+  "id": "yt_PeDt6zFRGVk",
+  "source": "youtube",
+  "date": "2026-12-12",
+  "time": "22:30",
+  "groups": [
+   "twice"
+  ],
+  "category": "shorts",
+  "title": "Biceps Heart with #IAN & #YE_ON 💪💗 #TWICE #트와이스 #NAYEON #나연 #Hearts2Hearts #H2H",
+  "url": "https://www.youtube.com/watch?v=PeDt6zFRGVk",
+  "thumbnail": "https://i.ytimg.com/vi/PeDt6zFRGVk/mqdefault.jpg",
+  "channel": "TWICE",
+  "upload_date": "2026-12-12"
+ },
+ {
+  "id": "yt_Y6KSlJL2Fcs",
+  "source": "youtube",
+  "date": "2026-12-12",
+  "time": "22:00",
+  "groups": [
+   "twice"
+  ],
+  "category": "shorts",
+  "title": "With BABY ANGEL #WINTER 👼🪽#TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL #aespa #에스파 #윈터",
+  "url": "https://www.youtube.com/watch?v=Y6KSlJL2Fcs",
+  "thumbnail": "https://i.ytimg.com/vi/Y6KSlJL2Fcs/mqdefault.jpg",
+  "channel": "TWICE",
+  "upload_date": "2026-12-12"
+ },
+ {
+  "id": "yt_Em9ldcBng9M",
+  "source": "youtube",
+  "date": "2026-12-12",
+  "time": "21:45",
+  "groups": [
+   "twice"
+  ],
+  "category": "shorts",
+  "title": "#JIWOO 에게 자꾸 끌려💓 #TWICE #트와이스 #SANA #사나 #Hearts2Hearts #H2H",
+  "url": "https://www.youtube.com/watch?v=Em9ldcBng9M",
+  "thumbnail": "https://i.ytimg.com/vi/Em9ldcBng9M/mqdefault.jpg",
+  "channel": "TWICE",
+  "upload_date": "2026-12-12"
+ },
+ {
+  "id": "yt_2-uWHQDsd9k",
+  "source": "youtube",
+  "date": "2026-12-12",
+  "time": "21:30",
+  "groups": [
+   "twice"
+  ],
+  "category": "shorts",
+  "title": "NaMiSaMo🎹 #TWICE #트와이스 #NAYEON #나연 #MOMO #모모 #SANA #사나 #MINA #미나",
+  "url": "https://www.youtube.com/watch?v=2-uWHQDsd9k",
+  "thumbnail": "https://i.ytimg.com/vi/2-uWHQDsd9k/mqdefault.jpg",
+  "channel": "TWICE",
+  "upload_date": "2026-12-12"
+ },
+ {
+  "id": "yt_XNE82_62bzQ",
+  "source": "youtube",
+  "date": "2026-12-12",
+  "time": "10:10",
+  "groups": [
+   "nexz"
+  ],
+  "category": "shorts",
+  "title": "한 번 들으면 하루 종일 음츠크 음츠크 #MBCRADIO #Mhz #므흐즈 #정오의희망곡김신영입니다 #김신영 #정희 #NEXZ #넥스지 #라이브",
+  "url": "https://www.youtube.com/watch?v=XNE82_62bzQ",
+  "thumbnail": "https://i.ytimg.com/vi/XNE82_62bzQ/mqdefault.jpg",
+  "channel": "Mhz 므흐즈: MBC RADIO",
+  "upload_date": "2026-12-12"
+ },
+ {
+  "id": "yt_ivhPAptFL3Y",
+  "source": "youtube",
+  "date": "2026-12-12",
+  "time": "10:00",
+  "groups": [
+   "straykids",
+   "nexz"
+  ],
+  "category": "music_show",
+  "title": "[ALLIVE] 제왑삐랑 취향 겹치시는 분? 일단 저요🙋‍♀️ JYP 남돌 라이브 플리🎧 | #MBCRADIO #킥플립 #스키즈 #갓세븐 #JYP | MBC 260506 방송 외",
+  "url": "https://www.youtube.com/watch?v=ivhPAptFL3Y",
+  "thumbnail": "https://i.ytimg.com/vi/ivhPAptFL3Y/mqdefault.jpg",
+  "channel": "Mhz 므흐즈: MBC RADIO",
+  "upload_date": "2026-12-12"
+ },
+ {
   "id": "yt_Jx_Ffvu4E9k",
   "source": "youtube_search",
   "date": "2026-12-12",
@@ -7,11 +98,12 @@
   "groups": [
    "twice"
   ],
-  "category": "fancam",
+  "category": "shorts",
   "title": "트와이스 사나 하의실종 검스 공항룩 #SANA #TWICE",
   "url": "https://www.youtube.com/watch?v=Jx_Ffvu4E9k",
   "thumbnail": "https://i.ytimg.com/vi/Jx_Ffvu4E9k/mqdefault.jpg",
-  "channel": "Spinel CAM"
+  "channel": "Spinel CAM",
+  "upload_date": "2026-12-12"
  },
  {
   "id": "yt_94_8NEIEUb8",
@@ -25,21 +117,8 @@
   "title": "오해원 악플 #nmixx #haewon #shorts #해원 #짱구 #엔믹스",
   "url": "https://www.youtube.com/watch?v=94_8NEIEUb8",
   "thumbnail": "https://i.ytimg.com/vi/94_8NEIEUb8/mqdefault.jpg",
-  "channel": "예목(짱목)"
- },
- {
-  "id": "yt_Uk6F8MSrtSw",
-  "source": "youtube_search",
-  "date": "2026-12-11",
-  "time": "21:40",
-  "groups": [
-   "nmixx"
-  ],
-  "category": "music_show",
-  "title": "\"겸상을 하다니..💗\" 차승원 밥차에 등장한 엔믹스! #편스토랑ㅣKBS 261210 방송",
-  "url": "https://www.youtube.com/watch?v=Uk6F8MSrtSw",
-  "thumbnail": "https://i.ytimg.com/vi/Uk6F8MSrtSw/mqdefault.jpg",
-  "channel": "KBS 한국방송"
+  "channel": "예목(짱목)",
+  "upload_date": "2026-12-11"
  },
  {
   "id": "yt_ECe3jqOkbPo",
@@ -109,11 +188,12 @@
   "groups": [
    "xdh"
   ],
-  "category": "dance",
+  "category": "other",
   "title": "먼데이 키즈, 주연 (Xdinary Heroes) - 오로라",
   "url": "https://www.youtube.com/watch?v=VL5E8FDQmvA",
   "thumbnail": "https://i.ytimg.com/vi/VL5E8FDQmvA/mqdefault.jpg",
-  "channel": "스튜디오 드리밍 [Dreaming]"
+  "channel": "스튜디오 드리밍 [Dreaming]",
+  "upload_date": "2026-12-11"
  },
  {
   "id": "yt_5AX3Ncn293g",
@@ -217,7 +297,8 @@
   "title": "나연·미사모(트와이스),\"뮤직뱅크 글로벌 페스티벌 출국\"ㅣNAYEON·MISAMO(TWICE), \"Departing for MUSIC BANK GLOBAL FESTIVAL\"[공항]",
   "url": "https://www.youtube.com/watch?v=qVeYCMl9crE",
   "thumbnail": "https://i.ytimg.com/vi/qVeYCMl9crE/mqdefault.jpg",
-  "channel": "디스패치 / Dispatch"
+  "channel": "디스패치 / Dispatch",
+  "upload_date": "2026-12-11"
  },
  {
   "id": "yt_yhX9MmEKxtg",
@@ -231,7 +312,8 @@
   "title": "트와이스 미사모 & 나연, 김포국제공항 출국✈️TWICE 'MISAMO & NAYEON' Airport Departure 2026.12.11 Newsen",
   "url": "https://www.youtube.com/watch?v=yhX9MmEKxtg",
   "thumbnail": "https://i.ytimg.com/vi/yhX9MmEKxtg/mqdefault.jpg",
-  "channel": "뉴스엔·Newsen"
+  "channel": "뉴스엔·Newsen",
+  "upload_date": "2026-12-11"
  },
  {
   "id": "yt_wqNZvr8ZMLI",
@@ -316,11 +398,12 @@
   "groups": [
    "xdh"
   ],
-  "category": "award",
+  "category": "other",
   "title": "[#AAA2026] 엑스디너리 히어로즈(XdinaryHeroes), '히어로들의 무대 퇴근길'",
   "url": "https://www.youtube.com/watch?v=gP4epvquQEI",
   "thumbnail": "https://i.ytimg.com/vi/gP4epvquQEI/mqdefault.jpg",
-  "channel": "스타뉴스 STARNEWS"
+  "channel": "스타뉴스 STARNEWS",
+  "upload_date": "2026-12-11"
  },
  {
   "id": "yt_Q660MYOQSW8",
@@ -350,6 +433,21 @@
   "url": "https://www.youtube.com/watch?v=udxNbQGe5FA",
   "thumbnail": "https://i.ytimg.com/vi/udxNbQGe5FA/mqdefault.jpg",
   "channel": "소행성",
+  "upload_date": "2026-12-11"
+ },
+ {
+  "id": "yt_Uk6F8MSrtSw",
+  "source": "youtube_search",
+  "date": "2026-12-10",
+  "time": "21:40",
+  "groups": [
+   "nmixx"
+  ],
+  "category": "music_show",
+  "title": "\"겸상을 하다니..💗\" 차승원 밥차에 등장한 엔믹스! #편스토랑ㅣKBS 261210 방송",
+  "url": "https://www.youtube.com/watch?v=Uk6F8MSrtSw",
+  "thumbnail": "https://i.ytimg.com/vi/Uk6F8MSrtSw/mqdefault.jpg",
+  "channel": "KBS 한국방송",
   "upload_date": "2026-12-11"
  },
  {
