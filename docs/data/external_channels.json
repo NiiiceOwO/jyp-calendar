@@ -5,17 +5,17 @@
   "count": 9,
   "last_seen": "2026-12-11"
  },
+ "UCkPp7PMd1sOcsJCq8_3-1fw": {
+  "title": "뉴스엔·Newsen",
+  "subs": 1170000,
+  "count": 8,
+  "last_seen": "2026-12-13"
+ },
  "UC1reoal0esOCQkomB97e9wQ": {
   "title": "디스패치 / Dispatch",
   "subs": 2160000,
   "count": 7,
   "last_seen": "2026-12-11"
- },
- "UCkPp7PMd1sOcsJCq8_3-1fw": {
-  "title": "뉴스엔·Newsen",
-  "subs": 1170000,
-  "count": 7,
-  "last_seen": "2026-12-12"
  },
  "UCIYOI59PWwwOtsXmTnLOp_w": {
   "title": "ASIA ARTIST AWARDS 스타뉴스",
@@ -58,6 +58,12 @@
   "subs": 108000,
   "count": 2,
   "last_seen": "2026-12-11"
+ },
+ "UCS7W22-coWXOmlyN97S2pvg": {
+  "title": "Spinel CAM",
+  "subs": 902000,
+  "count": 2,
+  "last_seen": "2026-12-13"
  },
  "UC70Hwe3nc_0I09_hgrYJsSg": {
   "title": "K-POP 날것이 좋아",
@@ -149,12 +155,6 @@
   "count": 1,
   "last_seen": "2026-12-10"
  },
- "UCS7W22-coWXOmlyN97S2pvg": {
-  "title": "Spinel CAM",
-  "subs": 902000,
-  "count": 1,
-  "last_seen": "2026-12-12"
- },
  "UC3m0s5XAQydCtbLHc8j1Uog": {
   "title": "KBS 한국방송",
   "subs": 2810000,
@@ -184,5 +184,23 @@
   "subs": 163000,
   "count": 1,
   "last_seen": "2026-12-12"
+ },
+ "UC1DCedRgGHBdm81E1llLhOQ": {
+  "title": "Pekora Ch. 兎田ぺこら",
+  "subs": 2800000,
+  "count": 1,
+  "last_seen": "2026-12-13"
+ },
+ "UCvaTdHTWBGv3MKj3KVqJVCw": {
+  "title": "Okayu Ch. 猫又おかゆ",
+  "subs": 2150000,
+  "count": 1,
+  "last_seen": "2026-12-13"
+ },
+ "UC0TXe_LYZ4scaW2XMyi5_kw": {
+  "title": "AZKi Channel",
+  "subs": 1350000,
+  "count": 1,
+  "last_seen": "2026-12-13"
  }
 }

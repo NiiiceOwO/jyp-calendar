@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T14:26+08:00",
+ "updated_at": "2026-12-14T07:48+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -86421,6 +86421,7 @@
    "url": "https://www.youtube.com/watch?v=ORVQ2L_N20s",
    "thumbnail": "https://i.ytimg.com/vi/ORVQ2L_N20s/mqdefault.jpg",
    "channel": "뉴스엔·Newsen",
+   "upload_date": "2026-12-12",
    "status": "available"
   },
   {
@@ -86431,11 +86432,12 @@
    "groups": [
     "nexz"
    ],
-   "category": "music_show",
+   "category": "behind",
    "title": "넥스지(NEXZ), 강렬 눈빛에 귀여움까지 풀장착 '뮤뱅 향한 신나는 발걸음' NEXZ Airport Departure [공항, 비하인드][4K] #넥스지 #NEXZ",
    "url": "https://www.youtube.com/watch?v=dopXVE8gKXI",
    "thumbnail": "https://i.ytimg.com/vi/dopXVE8gKXI/mqdefault.jpg",
    "channel": "비하인드 BEHIND ",
+   "upload_date": "2026-12-12",
    "status": "available"
   },
   {
@@ -86583,6 +86585,7 @@
    "url": "https://www.youtube.com/watch?v=0_naKwXqWeQ",
    "thumbnail": "https://i.ytimg.com/vi/0_naKwXqWeQ/mqdefault.jpg",
    "channel": "단박에- CBC뉴스",
+   "upload_date": "2026-12-13",
    "status": "available"
   },
   {
@@ -86598,6 +86601,7 @@
    "url": "https://www.youtube.com/watch?v=VxKci39PLY0",
    "thumbnail": "https://i.ytimg.com/vi/VxKci39PLY0/mqdefault.jpg",
    "channel": "싱싱 - Sing Sing",
+   "upload_date": "2026-12-13",
    "status": "available"
   },
   {
@@ -86617,6 +86621,36 @@
    "status": "available"
   },
   {
+   "id": "yt_ATTSzcUSAss",
+   "source": "youtube_search",
+   "date": "2026-12-13",
+   "time": "14:24",
+   "groups": [
+    "twice"
+   ],
+   "category": "music_show",
+   "title": "트와이스 나연, 김포국제공항 입국✈️TWICE 'NAYEON' GMP Airport Arrival 2026.12.13 Newsen",
+   "url": "https://www.youtube.com/watch?v=ATTSzcUSAss",
+   "thumbnail": "https://i.ytimg.com/vi/ATTSzcUSAss/mqdefault.jpg",
+   "channel": "뉴스엔·Newsen",
+   "status": "available"
+  },
+  {
+   "id": "yt_aIZu1uoUieg",
+   "source": "youtube_search",
+   "date": "2026-12-13",
+   "time": "14:28",
+   "groups": [
+    "twice"
+   ],
+   "category": "fancam",
+   "title": "트와이스 나연 '뮤직뱅크 글로벌 페스티벌' 입국 직캠｜TWICE NAYEON Airport Arrival 261213",
+   "url": "https://www.youtube.com/watch?v=aIZu1uoUieg",
+   "thumbnail": "https://i.ytimg.com/vi/aIZu1uoUieg/mqdefault.jpg",
+   "channel": "Spinel CAM",
+   "status": "available"
+  },
+  {
    "id": "sch_9645",
    "source": "official_schedule",
    "date": "2026-12-13",
@@ -86632,6 +86666,99 @@
    "url": null,
    "videos": [],
    "status": "scheduled"
+  },
+  {
+   "id": "yt_QpKpdBvpmzY",
+   "source": "youtube",
+   "date": "2026-12-13",
+   "time": "18:00",
+   "groups": [
+    "xdh"
+   ],
+   "category": "concert",
+   "title": "Bicycle + Freddy | Xdinary Heroes Concert 〈IMPULSE〉",
+   "url": "https://www.youtube.com/watch?v=QpKpdBvpmzY",
+   "thumbnail": "https://i.ytimg.com/vi/QpKpdBvpmzY/mqdefault.jpg",
+   "channel": "Xdinary Heroes",
+   "upload_date": "2026-12-13",
+   "status": "available"
+  },
+  {
+   "id": "yt_dba0d0rHf-c",
+   "source": "youtube",
+   "date": "2026-12-13",
+   "time": "19:00",
+   "groups": [
+    "xdh"
+   ],
+   "category": "variety",
+   "title": "Endless - 플라워 | Covered by Xdinary Heroes Jooyeon",
+   "url": "https://www.youtube.com/watch?v=dba0d0rHf-c",
+   "thumbnail": "https://i.ytimg.com/vi/dba0d0rHf-c/mqdefault.jpg",
+   "channel": "Xdinary Heroes",
+   "upload_date": "2026-12-13",
+   "status": "available"
+  },
+  {
+   "id": "yt_f4ihnT0NhME",
+   "source": "youtube",
+   "date": "2026-12-13",
+   "time": "21:15",
+   "groups": [
+    "itzy"
+   ],
+   "category": "shorts",
+   "title": "흥칫뿡 ( ,,•̀⤙•́,, ) #ITZY #YEJI #예지 #YUNA #유나 #shorts",
+   "url": "https://www.youtube.com/watch?v=f4ihnT0NhME",
+   "thumbnail": "https://i.ytimg.com/vi/f4ihnT0NhME/mqdefault.jpg",
+   "channel": "ITZY",
+   "upload_date": "2026-12-13",
+   "status": "available"
+  },
+  {
+   "id": "yt_5FtLY9WsmJI",
+   "source": "youtube_search",
+   "date": "2026-12-13",
+   "time": "23:35",
+   "groups": [
+    "day6"
+   ],
+   "category": "concert",
+   "title": "【 #ホロ7DTD/DAY6  】みんなでゾンビに立ち向かえ!!🧟🔥【 猫又おかゆ視点/ホロライブ 】",
+   "url": "https://www.youtube.com/watch?v=5FtLY9WsmJI",
+   "thumbnail": "https://i.ytimg.com/vi/5FtLY9WsmJI/mqdefault.jpg",
+   "channel": "Okayu Ch. 猫又おかゆ",
+   "status": "available"
+  },
+  {
+   "id": "yt_BSazoO4uu3s",
+   "source": "youtube_search",
+   "date": "2026-12-13",
+   "time": "23:35",
+   "groups": [
+    "day6"
+   ],
+   "category": "concert",
+   "title": "【#ホロ7DTD】はじめての7 Days to Die！生き残りたい――DAY6【ホロライブ / AZKi】",
+   "url": "https://www.youtube.com/watch?v=BSazoO4uu3s",
+   "thumbnail": "https://i.ytimg.com/vi/BSazoO4uu3s/mqdefault.jpg",
+   "channel": "AZKi Channel",
+   "status": "available"
+  },
+  {
+   "id": "yt_qXdVD74tctM",
+   "source": "youtube_search",
+   "date": "2026-12-13",
+   "time": "23:39",
+   "groups": [
+    "day6"
+   ],
+   "category": "concert",
+   "title": "【#ホロ7DTD】みんなで7 Days to Dieやる🧟DAY6 ぺこ！【ホロライブ/兎田ぺこら】",
+   "url": "https://www.youtube.com/watch?v=qXdVD74tctM",
+   "thumbnail": "https://i.ytimg.com/vi/qXdVD74tctM/mqdefault.jpg",
+   "channel": "Pekora Ch. 兎田ぺこら",
+   "status": "available"
   },
   {
    "id": "sch_9829",
