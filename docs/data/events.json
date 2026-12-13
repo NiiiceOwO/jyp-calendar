@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T22:48+08:00",
+ "updated_at": "2026-12-13T14:26+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -86308,8 +86308,37 @@
    "title": "Stray Kids World Tour <RUN IT> TAIPEI",
    "location": null,
    "url": null,
-   "videos": [],
-   "status": "scheduled"
+   "videos": [
+    {
+     "title": "Stray Kids World Tour ＜RUN IT TAIPEI＞",
+     "url": "https://www.youtube.com/watch?v=C0vx2Bv1YeY",
+     "thumbnail": "https://i.ytimg.com/vi/C0vx2Bv1YeY/mqdefault.jpg",
+     "channel": "Stray Kids",
+     "time": "23:20"
+    },
+    {
+     "title": "Stray Kids World Tour ＜RUN IT TAIPEI＞",
+     "url": "https://www.youtube.com/watch?v=CDmVbtvaQ-Y",
+     "thumbnail": "https://i.ytimg.com/vi/CDmVbtvaQ-Y/mqdefault.jpg",
+     "channel": "Stray Kids",
+     "time": "23:20"
+    },
+    {
+     "title": "Stray Kids World Tour ＜RUN IT TAIPEI＞",
+     "url": "https://www.youtube.com/watch?v=WEeV1kGuAOs",
+     "thumbnail": "https://i.ytimg.com/vi/WEeV1kGuAOs/mqdefault.jpg",
+     "channel": "Stray Kids",
+     "time": "23:19"
+    },
+    {
+     "title": "Stray Kids World Tour ＜RUN IT TAIPEI＞",
+     "url": "https://www.youtube.com/watch?v=buNBGFQN8BQ",
+     "thumbnail": "https://i.ytimg.com/vi/buNBGFQN8BQ/mqdefault.jpg",
+     "channel": "Stray Kids",
+     "time": "23:19"
+    }
+   ],
+   "status": "available"
   },
   {
    "id": "sch_9918",
@@ -86377,6 +86406,36 @@
    "thumbnail": "https://i.ytimg.com/vi/XNE82_62bzQ/mqdefault.jpg",
    "channel": "Mhz 므흐즈: MBC RADIO",
    "upload_date": "2026-12-12",
+   "status": "available"
+  },
+  {
+   "id": "yt_ORVQ2L_N20s",
+   "source": "youtube_search",
+   "date": "2026-12-12",
+   "time": "13:30",
+   "groups": [
+    "itzy"
+   ],
+   "category": "other",
+   "title": "있지, 김포국제공항 출국✈️ 'ITZY' GMP Airport Departure 2026.12.12 Newsen",
+   "url": "https://www.youtube.com/watch?v=ORVQ2L_N20s",
+   "thumbnail": "https://i.ytimg.com/vi/ORVQ2L_N20s/mqdefault.jpg",
+   "channel": "뉴스엔·Newsen",
+   "status": "available"
+  },
+  {
+   "id": "yt_dopXVE8gKXI",
+   "source": "youtube_search",
+   "date": "2026-12-12",
+   "time": "14:50",
+   "groups": [
+    "nexz"
+   ],
+   "category": "music_show",
+   "title": "넥스지(NEXZ), 강렬 눈빛에 귀여움까지 풀장착 '뮤뱅 향한 신나는 발걸음' NEXZ Airport Departure [공항, 비하인드][4K] #넥스지 #NEXZ",
+   "url": "https://www.youtube.com/watch?v=dopXVE8gKXI",
+   "thumbnail": "https://i.ytimg.com/vi/dopXVE8gKXI/mqdefault.jpg",
+   "channel": "비하인드 BEHIND ",
    "status": "available"
   },
   {
@@ -86510,6 +86569,52 @@
    "url": null,
    "videos": [],
    "status": "scheduled"
+  },
+  {
+   "id": "yt_0_naKwXqWeQ",
+   "source": "youtube_search",
+   "date": "2026-12-13",
+   "time": "06:39",
+   "groups": [
+    "straykids"
+   ],
+   "category": "other",
+   "title": "스트레이키즈, 빌보드 200 40계단 폭등…오늘 도쿄 무대, 지금은? #shorts",
+   "url": "https://www.youtube.com/watch?v=0_naKwXqWeQ",
+   "thumbnail": "https://i.ytimg.com/vi/0_naKwXqWeQ/mqdefault.jpg",
+   "channel": "단박에- CBC뉴스",
+   "status": "available"
+  },
+  {
+   "id": "yt_VxKci39PLY0",
+   "source": "youtube_search",
+   "date": "2026-12-13",
+   "time": "10:48",
+   "groups": [
+    "straykids"
+   ],
+   "category": "dance",
+   "title": "Stray Kids - SUIATSU, dance tutorial, slowed, mirrored, with SingSinging",
+   "url": "https://www.youtube.com/watch?v=VxKci39PLY0",
+   "thumbnail": "https://i.ytimg.com/vi/VxKci39PLY0/mqdefault.jpg",
+   "channel": "싱싱 - Sing Sing",
+   "status": "available"
+  },
+  {
+   "id": "yt_xKWjRSSkrzQ",
+   "source": "youtube",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "groups": [
+    "straykids"
+   ],
+   "category": "dance",
+   "title": "#윤마치 님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @MRCHyouregonnaloveme",
+   "url": "https://www.youtube.com/watch?v=xKWjRSSkrzQ",
+   "thumbnail": "https://i.ytimg.com/vi/xKWjRSSkrzQ/mqdefault.jpg",
+   "channel": "Stray Kids",
+   "upload_date": "2026-12-13",
+   "status": "available"
   },
   {
    "id": "sch_9645",
