@@ -590,6 +590,24 @@
   "__typename": "Schedule"
  },
  {
+  "id": "9927",
+  "slug": "09ao02vg8v",
+  "title": "Happy Birthday SUNGJIN ♡",
+  "body": null,
+  "category": "ANNIVERSARY",
+  "isAllDay": true,
+  "scheduledAt": "2027-01-16T00:00:00+09:00",
+  "scheduledDate": "2027-01-16",
+  "location": null,
+  "artists": [
+   {
+    "name": "SUNGJIN",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
   "id": "9348",
   "slug": "r67ocx7u4z",
   "title": "Young K Solo Tour <YOUNGEST> in SINGAPORE",
@@ -677,6 +695,37 @@
     "__typename": "Artist"
    }
   ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9928",
+  "slug": "mgot1zfpnn",
+  "title": "Happy Birthday WONPIL ♡",
+  "body": null,
+  "category": "ANNIVERSARY",
+  "isAllDay": true,
+  "scheduledAt": "2027-04-28T00:00:00+09:00",
+  "scheduledDate": "2027-04-28",
+  "location": null,
+  "artists": [
+   {
+    "name": "WONPIL",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9929",
+  "slug": "j80uqcl6vy",
+  "title": "Happy Birthday My Day ♡",
+  "body": null,
+  "category": "ANNIVERSARY",
+  "isAllDay": true,
+  "scheduledAt": "2027-06-07T00:00:00+09:00",
+  "scheduledDate": "2027-06-07",
+  "location": null,
+  "artists": [],
   "__typename": "Schedule"
  }
 ]

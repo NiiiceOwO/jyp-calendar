@@ -1185,6 +1185,19 @@
   "__typename": "Schedule"
  },
  {
+  "id": "9925",
+  "slug": "exnztei3e2",
+  "title": "2026 MBC 가요대제전",
+  "body": "2026 MBC 가요대제전",
+  "category": "SHOW",
+  "isAllDay": true,
+  "scheduledAt": "2026-12-31T00:00:00+09:00",
+  "scheduledDate": "2026-12-31",
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
   "id": "9896",
   "slug": "pkmgz5gzle",
   "title": "CHAERYEONG <Lovesick> FANSIGN & SPECIAL & VIDEO CALL EVENT in BEIJING",
@@ -1221,6 +1234,24 @@
   "__typename": "Schedule"
  },
  {
+  "id": "9947",
+  "slug": "jfscybg6kw",
+  "title": "CHAERYEONG <Lovesick> MEET & CALL EVENT in BEIJING",
+  "body": null,
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2027-01-09T00:00:00+09:00",
+  "scheduledDate": "2027-01-09",
+  "location": null,
+  "artists": [
+   {
+    "name": "채령",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
   "id": "9913",
   "slug": "6y9lik6rve",
   "title": "CHAERYEONG <Lovesick> FANSIGN & SPECIAL EVENT in TAIPEI",
@@ -1236,6 +1267,19 @@
     "__typename": "Artist"
    }
   ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9924",
+  "slug": "574t6k64xt",
+  "title": "2027 SAKURA MUSIC FESTIVAL",
+  "body": "2027 SAKURA MUSIC FESTIVAL",
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2027-03-12T00:00:00+09:00",
+  "scheduledDate": "2027-03-12",
+  "location": null,
+  "artists": [],
   "__typename": "Schedule"
  }
 ]

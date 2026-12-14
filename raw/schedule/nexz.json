@@ -156,6 +156,32 @@
   "__typename": "Schedule"
  },
  {
+  "id": "9934",
+  "slug": "pods62lst5",
+  "title": "KBS2 2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN",
+  "body": "KBS2 2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN",
+  "category": "SHOW",
+  "isAllDay": false,
+  "scheduledAt": "2026-12-30T20:30:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9936",
+  "slug": "89pxezkrl0",
+  "title": "MBC 2026 가요대제전",
+  "body": "MBC 2026 가요대제전",
+  "category": "SHOW",
+  "isAllDay": false,
+  "scheduledAt": "2026-12-31T20:50:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
   "id": "9833",
   "slug": "t8gli557dd",
   "title": "NEXZ 1ST ASIA TOUR <SAUCIN' THE WORLD> IN JAPAN - HYOGO",

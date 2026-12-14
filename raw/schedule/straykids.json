@@ -166,6 +166,32 @@
   "__typename": "Schedule"
  },
  {
+  "id": "9933",
+  "slug": "sfxdsz6y1s",
+  "title": "KBS2 2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN",
+  "body": "KBS2 2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN",
+  "category": "SHOW",
+  "isAllDay": true,
+  "scheduledAt": "2026-12-30T00:00:00+09:00",
+  "scheduledDate": "2026-12-30",
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9935",
+  "slug": "b1ei5uch8l",
+  "title": "MBC 2026 가요대제전",
+  "body": "MBC 2026 가요대제전",
+  "category": "SHOW",
+  "isAllDay": true,
+  "scheduledAt": "2026-12-31T00:00:00+09:00",
+  "scheduledDate": "2026-12-31",
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
   "id": "9893",
   "slug": "pip1cp6wxh",
   "title": "Stray Kids World Tour <RUN IT SEOUL SPECIAL>",

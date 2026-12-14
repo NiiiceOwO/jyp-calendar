@@ -2835,6 +2835,81 @@
   "url": null
  },
  {
+  "id": "sch_9933",
+  "source": "official_schedule",
+  "date": "2026-12-30",
+  "time": null,
+  "groups": [
+   "straykids"
+  ],
+  "members": [],
+  "category": "music_show",
+  "official_category": "SHOW",
+  "title": "KBS2 2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN",
+  "location": null,
+  "url": null
+ },
+ {
+  "id": "sch_9934",
+  "source": "official_schedule",
+  "date": "2026-12-30",
+  "time": "19:30",
+  "groups": [
+   "nexz"
+  ],
+  "members": [],
+  "category": "music_show",
+  "official_category": "SHOW",
+  "title": "KBS2 2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN",
+  "location": null,
+  "url": null
+ },
+ {
+  "id": "sch_9935",
+  "source": "official_schedule",
+  "date": "2026-12-31",
+  "time": null,
+  "groups": [
+   "straykids"
+  ],
+  "members": [],
+  "category": "award",
+  "official_category": "SHOW",
+  "title": "MBC 2026 가요대제전",
+  "location": null,
+  "url": null
+ },
+ {
+  "id": "sch_9925",
+  "source": "official_schedule",
+  "date": "2026-12-31",
+  "time": null,
+  "groups": [
+   "itzy"
+  ],
+  "members": [],
+  "category": "award",
+  "official_category": "SHOW",
+  "title": "2026 MBC 가요대제전",
+  "location": null,
+  "url": null
+ },
+ {
+  "id": "sch_9936",
+  "source": "official_schedule",
+  "date": "2026-12-31",
+  "time": "19:50",
+  "groups": [
+   "nexz"
+  ],
+  "members": [],
+  "category": "award",
+  "official_category": "SHOW",
+  "title": "MBC 2026 가요대제전",
+  "location": null,
+  "url": null
+ },
+ {
   "id": "sch_9893",
   "source": "official_schedule",
   "date": "2027-01-01",
@@ -2899,6 +2974,23 @@
   "url": null
  },
  {
+  "id": "sch_9947",
+  "source": "official_schedule",
+  "date": "2027-01-09",
+  "time": null,
+  "groups": [
+   "itzy"
+  ],
+  "members": [
+   "채령"
+  ],
+  "category": "concert",
+  "official_category": "EVENT",
+  "title": "CHAERYEONG <Lovesick> MEET & CALL EVENT in BEIJING",
+  "location": null,
+  "url": null
+ },
+ {
   "id": "sch_9347",
   "source": "official_schedule",
   "date": "2027-01-15",
@@ -2942,6 +3034,23 @@
   "category": "concert",
   "official_category": "EVENT",
   "title": "NEXZ 1ST ASIA TOUR <SAUCIN' THE WORLD> IN JAPAN - HYOGO",
+  "location": null,
+  "url": null
+ },
+ {
+  "id": "sch_9927",
+  "source": "official_schedule",
+  "date": "2027-01-16",
+  "time": null,
+  "groups": [
+   "day6"
+  ],
+  "members": [
+   "SUNGJIN"
+  ],
+  "category": "anniversary",
+  "official_category": "ANNIVERSARY",
+  "title": "Happy Birthday SUNGJIN ♡",
   "location": null,
   "url": null
  },
@@ -3181,6 +3290,21 @@
   "url": null
  },
  {
+  "id": "sch_9924",
+  "source": "official_schedule",
+  "date": "2027-03-12",
+  "time": null,
+  "groups": [
+   "itzy"
+  ],
+  "members": [],
+  "category": "festival",
+  "official_category": "EVENT",
+  "title": "2027 SAKURA MUSIC FESTIVAL",
+  "location": null,
+  "url": null
+ },
+ {
   "id": "sch_9350",
   "source": "official_schedule",
   "date": "2027-03-20",
@@ -3209,6 +3333,23 @@
   "category": "concert",
   "official_category": "EVENT",
   "title": "NEXZ 1ST ASIA TOUR <SAUCIN' THE WORLD> IN SINGAPORE",
+  "location": null,
+  "url": null
+ },
+ {
+  "id": "sch_9928",
+  "source": "official_schedule",
+  "date": "2027-04-28",
+  "time": null,
+  "groups": [
+   "day6"
+  ],
+  "members": [
+   "WONPIL"
+  ],
+  "category": "anniversary",
+  "official_category": "ANNIVERSARY",
+  "title": "Happy Birthday WONPIL ♡",
   "location": null,
   "url": null
  },
@@ -3329,6 +3470,21 @@
   "category": "concert",
   "official_category": "EVENT",
   "title": "Stray Kids World Tour <RUN IT> HOUSTON",
+  "location": null,
+  "url": null
+ },
+ {
+  "id": "sch_9929",
+  "source": "official_schedule",
+  "date": "2027-06-07",
+  "time": null,
+  "groups": [
+   "day6"
+  ],
+  "members": [],
+  "category": "anniversary",
+  "official_category": "ANNIVERSARY",
+  "title": "Happy Birthday My Day ♡",
   "location": null,
   "url": null
  },
