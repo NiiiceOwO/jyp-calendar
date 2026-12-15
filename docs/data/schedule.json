@@ -2501,6 +2501,21 @@
   "url": null
  },
  {
+  "id": "sch_9911",
+  "source": "official_schedule",
+  "date": "2026-12-15",
+  "time": null,
+  "groups": [
+   "itzy"
+  ],
+  "members": [],
+  "category": "variety",
+  "official_category": "SHOW",
+  "title": "ITZY?ITZY! EP 280 (Youtube)",
+  "location": null,
+  "url": null
+ },
+ {
   "id": "sch_9829",
   "source": "official_schedule",
   "date": "2026-12-18",
@@ -2987,6 +3002,23 @@
   "category": "concert",
   "official_category": "EVENT",
   "title": "CHAERYEONG <Lovesick> MEET & CALL EVENT in BEIJING",
+  "location": null,
+  "url": null
+ },
+ {
+  "id": "sch_9955",
+  "source": "official_schedule",
+  "date": "2027-01-14",
+  "time": null,
+  "groups": [
+   "xdh"
+  ],
+  "members": [
+   "가온"
+  ],
+  "category": "anniversary",
+  "official_category": "ANNIVERSARY",
+  "title": "♥Happy Birthday GAON♥",
   "location": null,
   "url": null
  },
@@ -3519,6 +3551,23 @@
   "url": null
  },
  {
+  "id": "sch_9956",
+  "source": "official_schedule",
+  "date": "2027-06-11",
+  "time": null,
+  "groups": [
+   "xdh"
+  ],
+  "members": [
+   "O.de"
+  ],
+  "category": "anniversary",
+  "official_category": "ANNIVERSARY",
+  "title": "♥Happy Birthday O.de♥",
+  "location": null,
+  "url": null
+ },
+ {
   "id": "sch_9852",
   "source": "official_schedule",
   "date": "2027-06-14",
@@ -3590,6 +3639,23 @@
   "category": "concert",
   "official_category": "EVENT",
   "title": "Stray Kids World Tour <RUN IT> TORONTO",
+  "location": null,
+  "url": null
+ },
+ {
+  "id": "sch_9954",
+  "source": "official_schedule",
+  "date": "2027-06-26",
+  "time": null,
+  "groups": [
+   "xdh"
+  ],
+  "members": [
+   "정수"
+  ],
+  "category": "anniversary",
+  "official_category": "ANNIVERSARY",
+  "title": "♥Happy Birthday JUNGSU♥",
   "location": null,
   "url": null
  },

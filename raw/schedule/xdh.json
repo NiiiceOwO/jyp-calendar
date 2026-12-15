@@ -206,5 +206,59 @@
   "location": null,
   "artists": [],
   "__typename": "Schedule"
+ },
+ {
+  "id": "9955",
+  "slug": "7hy1pxttbk",
+  "title": "♥Happy Birthday GAON♥",
+  "body": null,
+  "category": "ANNIVERSARY",
+  "isAllDay": true,
+  "scheduledAt": "2027-01-14T00:00:00+09:00",
+  "scheduledDate": "2027-01-14",
+  "location": null,
+  "artists": [
+   {
+    "name": "가온",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9956",
+  "slug": "9d7t69upjc",
+  "title": "♥Happy Birthday O.de♥",
+  "body": null,
+  "category": "ANNIVERSARY",
+  "isAllDay": true,
+  "scheduledAt": "2027-06-11T00:00:00+09:00",
+  "scheduledDate": "2027-06-11",
+  "location": null,
+  "artists": [
+   {
+    "name": "O.de",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9954",
+  "slug": "5xgx0nlipf",
+  "title": "♥Happy Birthday JUNGSU♥",
+  "body": null,
+  "category": "ANNIVERSARY",
+  "isAllDay": true,
+  "scheduledAt": "2027-06-26T00:00:00+09:00",
+  "scheduledDate": "2027-06-26",
+  "location": null,
+  "artists": [
+   {
+    "name": "정수",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
  }
 ]

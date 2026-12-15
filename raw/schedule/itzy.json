@@ -1096,6 +1096,19 @@
   "__typename": "Schedule"
  },
  {
+  "id": "9911",
+  "slug": "2fq6v7u4co",
+  "title": "ITZY?ITZY! EP 280 (Youtube)",
+  "body": "ITZY?ITZY! EP 280 (Youtube)",
+  "category": "SHOW",
+  "isAllDay": true,
+  "scheduledAt": "2026-12-15T00:00:00+09:00",
+  "scheduledDate": "2026-12-15",
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
   "id": "9919",
   "slug": "lbp3jek6n0",
   "title": "할명수 (YouTube) (류진, 채령)",
