@@ -2692,6 +2692,23 @@
   "url": null
  },
  {
+  "id": "sch_9965",
+  "source": "official_schedule",
+  "date": "2026-12-22",
+  "time": null,
+  "groups": [
+   "itzy"
+  ],
+  "members": [
+   "채령"
+  ],
+  "category": "variety",
+  "official_category": "SHOW",
+  "title": "IDOL'S TABLE (Mnet plus) (채령)",
+  "location": null,
+  "url": null
+ },
+ {
   "id": "sch_9885",
   "source": "official_schedule",
   "date": "2026-12-23",

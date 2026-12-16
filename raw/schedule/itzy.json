@@ -1149,6 +1149,24 @@
   "__typename": "Schedule"
  },
  {
+  "id": "9965",
+  "slug": "zvbhwec3cl",
+  "title": "IDOL'S TABLE (Mnet plus) (채령)",
+  "body": null,
+  "category": "SHOW",
+  "isAllDay": true,
+  "scheduledAt": "2026-12-22T00:00:00+09:00",
+  "scheduledDate": "2026-12-22",
+  "location": null,
+  "artists": [
+   {
+    "name": "채령",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
   "id": "9790",
   "slug": "v0svt507uv",
   "title": "2026 SBS 가요대전",
