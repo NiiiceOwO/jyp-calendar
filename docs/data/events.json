@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T13:57+08:00",
+ "updated_at": "2026-12-17T01:14+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -87306,6 +87306,7 @@
    "url": "https://www.youtube.com/watch?v=PAqWCFOWbQA",
    "thumbnail": "https://i.ytimg.com/vi/PAqWCFOWbQA/mqdefault.jpg",
    "channel": "CegooK",
+   "upload_date": "2026-12-16",
    "status": "available"
   },
   {
@@ -87316,11 +87317,27 @@
    "groups": [
     "nmixx"
    ],
-   "category": "anniversary",
+   "category": "other",
    "title": "[퀵브리핑] 엔믹스와 새 옷 입은 이스타항공…매출 1조원 시대 연다",
    "url": "https://www.youtube.com/watch?v=Pt-jjr_IGTg",
    "thumbnail": "https://i.ytimg.com/vi/Pt-jjr_IGTg/mqdefault.jpg",
    "channel": "MTN 머니투데이방송",
+   "upload_date": "2026-12-16",
+   "status": "available"
+  },
+  {
+   "id": "yt_Vcw9x-so_jU",
+   "source": "youtube_search",
+   "date": "2026-12-16",
+   "time": "08:56",
+   "groups": [
+    "twice"
+   ],
+   "category": "other",
+   "title": "트와이스 쯔위 '여신강림' [STARPIC] TWICE Tzuyu at Kaohsiung National Stadium 20261206",
+   "url": "https://www.youtube.com/watch?v=Vcw9x-so_jU",
+   "thumbnail": "https://i.ytimg.com/vi/Vcw9x-so_jU/mqdefault.jpg",
+   "channel": "스타뉴스 STARPLUS",
    "status": "available"
   },
   {
@@ -87336,6 +87353,196 @@
    "url": "https://www.youtube.com/watch?v=8U1dFsCwLQs",
    "thumbnail": "https://i.ytimg.com/vi/8U1dFsCwLQs/mqdefault.jpg",
    "channel": "맛깔스튜디오 by롯데웰푸드",
+   "upload_date": "2026-12-16",
+   "status": "available"
+  },
+  {
+   "id": "yt_hDYX-Zh_0t0",
+   "source": "youtube_search",
+   "date": "2026-12-16",
+   "time": "14:36",
+   "groups": [
+    "nexz"
+   ],
+   "category": "other",
+   "title": "넥스지, 김포국제공항 입국✈️'NEXZ : ネクスジ' GMP Airport Arrival 2026.12.16 Newsen",
+   "url": "https://www.youtube.com/watch?v=hDYX-Zh_0t0",
+   "thumbnail": "https://i.ytimg.com/vi/hDYX-Zh_0t0/mqdefault.jpg",
+   "channel": "뉴스엔·Newsen",
+   "status": "available"
+  },
+  {
+   "id": "yt_zpnRhy8auLM",
+   "source": "youtube_search",
+   "date": "2026-12-16",
+   "time": "14:50",
+   "groups": [
+    "nexz"
+   ],
+   "category": "other",
+   "title": "넥스지(NEXZ) | 공항입국",
+   "url": "https://www.youtube.com/watch?v=zpnRhy8auLM",
+   "thumbnail": "https://i.ytimg.com/vi/zpnRhy8auLM/mqdefault.jpg",
+   "channel": "Korean First Class",
+   "status": "available"
+  },
+  {
+   "id": "yt_GfNO31jYZ2o",
+   "source": "youtube",
+   "date": "2026-12-16",
+   "time": "15:00",
+   "groups": [
+    "straykids"
+   ],
+   "category": "anniversary",
+   "title": "[2026 JYP EDM DAY] 방찬의 첫 연기 도전🐺",
+   "url": "https://www.youtube.com/watch?v=GfNO31jYZ2o",
+   "thumbnail": "https://i.ytimg.com/vi/GfNO31jYZ2o/mqdefault.jpg",
+   "channel": "JYP Entertainment",
+   "upload_date": "2026-12-16",
+   "status": "available"
+  },
+  {
+   "id": "yt_ZFhNEE9C7Dw",
+   "source": "youtube",
+   "date": "2026-12-16",
+   "time": "15:10",
+   "groups": [
+    "straykids"
+   ],
+   "category": "anniversary",
+   "title": "[2026 JYP EDM DAY] 리노의 첫 연기 도전🐰",
+   "url": "https://www.youtube.com/watch?v=ZFhNEE9C7Dw",
+   "thumbnail": "https://i.ytimg.com/vi/ZFhNEE9C7Dw/mqdefault.jpg",
+   "channel": "JYP Entertainment",
+   "upload_date": "2026-12-16",
+   "status": "available"
+  },
+  {
+   "id": "yt_hehpR0O6U98",
+   "source": "youtube_search",
+   "date": "2026-12-16",
+   "time": "15:19",
+   "groups": [
+    "xdh"
+   ],
+   "category": "shorts",
+   "title": "Xdinary Heroes - 2027 Season's Greetings [SPIKE! THE X] #Ktown4u #언박싱 #アルバム開封 #專輯開箱",
+   "url": "https://www.youtube.com/watch?v=hehpR0O6U98",
+   "thumbnail": "https://i.ytimg.com/vi/hehpR0O6U98/mqdefault.jpg",
+   "channel": "Ktown4u Universe",
+   "status": "available"
+  },
+  {
+   "id": "yt_tIguRJxwFZM",
+   "source": "youtube",
+   "date": "2026-12-16",
+   "time": "15:20",
+   "groups": [
+    "straykids"
+   ],
+   "category": "anniversary",
+   "title": "[2026 JYP EDM DAY] 아이엔의 첫 연기 도전🦊",
+   "url": "https://www.youtube.com/watch?v=tIguRJxwFZM",
+   "thumbnail": "https://i.ytimg.com/vi/tIguRJxwFZM/mqdefault.jpg",
+   "channel": "JYP Entertainment",
+   "upload_date": "2026-12-16",
+   "status": "available"
+  },
+  {
+   "id": "yt_0IL2L-zPwV8",
+   "source": "youtube",
+   "date": "2026-12-16",
+   "time": "16:00",
+   "groups": [
+    "itzy"
+   ],
+   "category": "shorts",
+   "title": "𝙂𝙤𝙤𝙙 𝙗𝙤𝙮 #FUMA 님과의 #LovesickChallenge 🐺 #ITZY #CHAERYEONG #채령 #andTEAM #shorts ​⁠",
+   "url": "https://www.youtube.com/watch?v=0IL2L-zPwV8",
+   "thumbnail": "https://i.ytimg.com/vi/0IL2L-zPwV8/mqdefault.jpg",
+   "channel": "ITZY",
+   "upload_date": "2026-12-16",
+   "status": "available"
+  },
+  {
+   "id": "yt_wy4NilefxD4",
+   "source": "youtube",
+   "date": "2026-12-16",
+   "time": "17:00",
+   "groups": [
+    "straykids"
+   ],
+   "category": "shorts",
+   "title": "Cause I want you back #StrayKids #스트레이키즈 #현진 #한 #YouMakeStrayKidsStay",
+   "url": "https://www.youtube.com/watch?v=wy4NilefxD4",
+   "thumbnail": "https://i.ytimg.com/vi/wy4NilefxD4/mqdefault.jpg",
+   "channel": "Stray Kids",
+   "upload_date": "2026-12-16",
+   "status": "available"
+  },
+  {
+   "id": "yt_6HoLsjac0Z8",
+   "source": "youtube",
+   "date": "2026-12-16",
+   "time": "17:00",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "concert",
+   "title": "NMIXX(엔믹스) ‘휙 (WHIP)’ Live Clip @NMIXX 1ST WORLD TOUR ‘EPISODE 1: ZERO FRONTIER’ FINALE",
+   "url": "https://www.youtube.com/watch?v=6HoLsjac0Z8",
+   "thumbnail": "https://i.ytimg.com/vi/6HoLsjac0Z8/mqdefault.jpg",
+   "channel": "NMIXX",
+   "upload_date": "2026-12-16",
+   "status": "available"
+  },
+  {
+   "id": "yt_wgo4J1dxdYQ",
+   "source": "youtube",
+   "date": "2026-12-16",
+   "time": "18:59",
+   "groups": [
+    "straykids"
+   ],
+   "category": "dance",
+   "title": "#로이킴 선배님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @officialroykim",
+   "url": "https://www.youtube.com/watch?v=wgo4J1dxdYQ",
+   "thumbnail": "https://i.ytimg.com/vi/wgo4J1dxdYQ/mqdefault.jpg",
+   "channel": "Stray Kids",
+   "upload_date": "2026-12-16",
+   "status": "available"
+  },
+  {
+   "id": "yt_5GkCTdexZ1Y",
+   "source": "youtube",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "shorts",
+   "title": "설장군이 \"그 파트\" 뺏어보겠습니다 🎼 #NMIXX #SULLYOON #HeavySerenade #NMIXX_HeavySerenade",
+   "url": "https://www.youtube.com/watch?v=5GkCTdexZ1Y",
+   "thumbnail": "https://i.ytimg.com/vi/5GkCTdexZ1Y/mqdefault.jpg",
+   "channel": "NMIXX",
+   "upload_date": "2026-12-16",
+   "status": "available"
+  },
+  {
+   "id": "yt_EIEKZKSsLWk",
+   "source": "youtube",
+   "date": "2026-12-16",
+   "time": "21:00",
+   "groups": [
+    "nexz"
+   ],
+   "category": "shorts",
+   "title": "❤️NEX2Y ever after💚 | #HARU #SEITA",
+   "url": "https://www.youtube.com/watch?v=EIEKZKSsLWk",
+   "thumbnail": "https://i.ytimg.com/vi/EIEKZKSsLWk/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-16",
    "status": "available"
   },
   {
