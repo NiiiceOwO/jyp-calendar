@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T01:14+08:00",
+ "updated_at": "2026-12-17T08:05+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -87291,6 +87291,7 @@
    "url": "https://www.youtube.com/watch?v=gLsorGhfs3g",
    "thumbnail": "https://i.ytimg.com/vi/gLsorGhfs3g/mqdefault.jpg",
    "channel": "디바제시카 인기영상",
+   "upload_date": "2026-12-16",
    "status": "available"
   },
   {
@@ -87338,6 +87339,7 @@
    "url": "https://www.youtube.com/watch?v=Vcw9x-so_jU",
    "thumbnail": "https://i.ytimg.com/vi/Vcw9x-so_jU/mqdefault.jpg",
    "channel": "스타뉴스 STARPLUS",
+   "upload_date": "2026-12-16",
    "status": "available"
   },
   {
@@ -87369,6 +87371,7 @@
    "url": "https://www.youtube.com/watch?v=hDYX-Zh_0t0",
    "thumbnail": "https://i.ytimg.com/vi/hDYX-Zh_0t0/mqdefault.jpg",
    "channel": "뉴스엔·Newsen",
+   "upload_date": "2026-12-16",
    "status": "available"
   },
   {
@@ -87384,6 +87387,7 @@
    "url": "https://www.youtube.com/watch?v=zpnRhy8auLM",
    "thumbnail": "https://i.ytimg.com/vi/zpnRhy8auLM/mqdefault.jpg",
    "channel": "Korean First Class",
+   "upload_date": "2026-12-16",
    "status": "available"
   },
   {
@@ -87431,6 +87435,7 @@
    "url": "https://www.youtube.com/watch?v=hehpR0O6U98",
    "thumbnail": "https://i.ytimg.com/vi/hehpR0O6U98/mqdefault.jpg",
    "channel": "Ktown4u Universe",
+   "upload_date": "2026-12-16",
    "status": "available"
   },
   {
@@ -87543,6 +87548,22 @@
    "thumbnail": "https://i.ytimg.com/vi/EIEKZKSsLWk/mqdefault.jpg",
    "channel": "NEXZ",
    "upload_date": "2026-12-16",
+   "status": "available"
+  },
+  {
+   "id": "yt_ewP2opEipWg",
+   "source": "youtube",
+   "date": "2026-12-17",
+   "time": "06:30",
+   "groups": [
+    "day6"
+   ],
+   "category": "radio",
+   "title": "[RADIO LIVE] 연말 준비? 난 데이식스 라이브를 듣는 선택을 해버려❤️‍🔥 | 라디오 라이브 | MBC RADIO",
+   "url": "https://www.youtube.com/watch?v=ewP2opEipWg",
+   "thumbnail": "https://i.ytimg.com/vi/ewP2opEipWg/mqdefault.jpg",
+   "channel": "아이돌 라디오 유니버스 IDOL RADIO UNIVERSE",
+   "upload_date": "2026-12-17",
    "status": "available"
   },
   {
