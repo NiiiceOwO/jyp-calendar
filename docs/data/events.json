@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T08:05+08:00",
+ "updated_at": "2026-12-17T13:52+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -87563,6 +87563,38 @@
    "url": "https://www.youtube.com/watch?v=ewP2opEipWg",
    "thumbnail": "https://i.ytimg.com/vi/ewP2opEipWg/mqdefault.jpg",
    "channel": "아이돌 라디오 유니버스 IDOL RADIO UNIVERSE",
+   "upload_date": "2026-12-17",
+   "status": "available"
+  },
+  {
+   "id": "yt_yiCVIT5q3Uw",
+   "source": "youtube",
+   "date": "2026-12-17",
+   "time": "13:00",
+   "groups": [
+    "straykids"
+   ],
+   "category": "mv",
+   "title": "Stray Kids \"Irreplaceable\" M/V",
+   "url": "https://www.youtube.com/watch?v=yiCVIT5q3Uw",
+   "thumbnail": "https://i.ytimg.com/vi/yiCVIT5q3Uw/mqdefault.jpg",
+   "channel": "JYP Entertainment",
+   "upload_date": "2026-12-17",
+   "status": "available"
+  },
+  {
+   "id": "yt_7G-h8jEkRwY",
+   "source": "youtube",
+   "date": "2026-12-17",
+   "time": "13:32",
+   "groups": [
+    "straykids"
+   ],
+   "category": "shorts",
+   "title": "Our memories are irreplaceable #StrayKids #SKZREPLAY2026_Pt2 #Irreplaceable #YouMakeStrayKidsStay",
+   "url": "https://www.youtube.com/watch?v=7G-h8jEkRwY",
+   "thumbnail": "https://i.ytimg.com/vi/7G-h8jEkRwY/mqdefault.jpg",
+   "channel": "Stray Kids",
    "upload_date": "2026-12-17",
    "status": "available"
   },
