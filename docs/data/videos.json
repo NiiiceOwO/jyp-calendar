@@ -1,5 +1,19 @@
 [
  {
+  "id": "yt_Pog8UwVj_q4",
+  "source": "youtube_search",
+  "date": "2026-12-18",
+  "time": "00:23",
+  "groups": [
+   "twice"
+  ],
+  "category": "other",
+  "title": "NCT 쟈니& 트와이스 쯔위의 조별과제 희망편",
+  "url": "https://www.youtube.com/watch?v=Pog8UwVj_q4",
+  "thumbnail": "https://i.ytimg.com/vi/Pog8UwVj_q4/mqdefault.jpg",
+  "channel": "W KOREA"
+ },
+ {
   "id": "yt_J7tY6xDiXTc",
   "source": "youtube",
   "date": "2026-12-17",
@@ -163,6 +177,20 @@
   "thumbnail": "https://i.ytimg.com/vi/yiCVIT5q3Uw/mqdefault.jpg",
   "channel": "JYP Entertainment",
   "upload_date": "2026-12-17"
+ },
+ {
+  "id": "yt_ORsYOYcC8Vs",
+  "source": "youtube_search",
+  "date": "2026-12-17",
+  "time": "09:48",
+  "groups": [
+   "day6"
+  ],
+  "category": "other",
+  "title": "[TJ노래방 / MR Live] 사랑병동 - 원필(DAY6) / TJ Karaoke",
+  "url": "https://www.youtube.com/watch?v=ORsYOYcC8Vs",
+  "thumbnail": "https://i.ytimg.com/vi/ORsYOYcC8Vs/mqdefault.jpg",
+  "channel": "TJ노래방 공식 유튜브채널"
  },
  {
   "id": "yt_ewP2opEipWg",
