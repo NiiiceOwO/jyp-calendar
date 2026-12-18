@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T02:55+08:00",
+ "updated_at": "2026-12-19T07:42+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -87862,6 +87862,7 @@
    "url": "https://www.youtube.com/watch?v=U5l0fp8SVA8",
    "thumbnail": "https://i.ytimg.com/vi/U5l0fp8SVA8/mqdefault.jpg",
    "channel": "WAWA DANCE ACADEMY",
+   "upload_date": "2026-12-18",
    "status": "available"
   },
   {
@@ -87974,6 +87975,7 @@
    "url": "https://www.youtube.com/watch?v=DQEuMZmOoak",
    "thumbnail": "https://i.ytimg.com/vi/DQEuMZmOoak/mqdefault.jpg",
    "channel": "MUSINSA TV",
+   "upload_date": "2026-12-18",
    "status": "available"
   },
   {
@@ -88016,11 +88018,12 @@
    "groups": [
     "nmixx"
    ],
-   "category": "fancam",
+   "category": "shorts",
    "title": "헤비 세레나데 해원 #HAEWON #해원 #NMIXX #엔믹스",
    "url": "https://www.youtube.com/watch?v=BponqGIqmI8",
    "thumbnail": "https://i.ytimg.com/vi/BponqGIqmI8/mqdefault.jpg",
    "channel": "Spinel CAM",
+   "upload_date": "2026-12-18",
    "status": "available"
   },
   {
@@ -88047,11 +88050,12 @@
    "groups": [
     "nmixx"
    ],
-   "category": "fancam",
+   "category": "shorts",
    "title": "헤비 세레나데 릴리 #LILY #릴리 #NMIXX #엔믹스",
    "url": "https://www.youtube.com/watch?v=s0LSElRMrfE",
    "thumbnail": "https://i.ytimg.com/vi/s0LSElRMrfE/mqdefault.jpg",
    "channel": "Spinel CAM",
+   "upload_date": "2026-12-18",
    "status": "available"
   },
   {
@@ -88067,6 +88071,7 @@
    "url": "https://www.youtube.com/watch?v=fbq533l3nzk",
    "thumbnail": "https://i.ytimg.com/vi/fbq533l3nzk/mqdefault.jpg",
    "channel": "onemidenvy",
+   "upload_date": "2026-12-18",
    "status": "available"
   },
   {
