@@ -35,6 +35,12 @@
   "count": 4,
   "last_seen": "2026-12-16"
  },
+ "UCS7W22-coWXOmlyN97S2pvg": {
+  "title": "Spinel CAM",
+  "subs": 902000,
+  "count": 4,
+  "last_seen": "2026-12-18"
+ },
  "UC8yPhlmo-4MY5ZfF-cw3JRg": {
   "title": "Rock Music",
   "subs": 1910000,
@@ -65,15 +71,15 @@
   "count": 2,
   "last_seen": "2026-12-10"
  },
- "UCS7W22-coWXOmlyN97S2pvg": {
-  "title": "Spinel CAM",
-  "subs": 902000,
-  "count": 2,
-  "last_seen": "2026-12-13"
- },
  "UCjO3ji06DxmTM1RrzLVwmkA": {
   "title": "W KOREA",
   "subs": 652000,
+  "count": 2,
+  "last_seen": "2026-12-18"
+ },
+ "UCtfyAiqf095_0_ux8ruwGfA": {
+  "title": "MUSINSA TV",
+  "subs": 433000,
   "count": 2,
   "last_seen": "2026-12-18"
  },
@@ -116,12 +122,6 @@
  "UC5_2fynXBhMjL3IFcierQbQ": {
   "title": "日テレNEWSカルチャー【公式】",
   "subs": 178000,
-  "count": 1,
-  "last_seen": "2026-12-08"
- },
- "UCtfyAiqf095_0_ux8ruwGfA": {
-  "title": "MUSINSA TV",
-  "subs": 432000,
   "count": 1,
   "last_seen": "2026-12-08"
  },
@@ -232,5 +232,17 @@
   "subs": 1830000,
   "count": 1,
   "last_seen": "2026-12-17"
+ },
+ "UC0fwn6TtSHwnnrd01yPZmAg": {
+  "title": "WAWA DANCE ACADEMY",
+  "subs": 111000,
+  "count": 1,
+  "last_seen": "2026-12-18"
+ },
+ "UCNqYjnMpobXQLva3Wk_Qx6w": {
+  "title": "onemidenvy",
+  "subs": 116000,
+  "count": 1,
+  "last_seen": "2026-12-18"
  }
 }

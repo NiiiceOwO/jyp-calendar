@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T20:45+08:00",
+ "updated_at": "2026-12-19T02:55+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -87850,6 +87850,21 @@
    "status": "available"
   },
   {
+   "id": "yt_U5l0fp8SVA8",
+   "source": "youtube_search",
+   "date": "2026-12-18",
+   "time": "16:20",
+   "groups": [
+    "itzy"
+   ],
+   "category": "dance",
+   "title": "ITZY(있지) - THAT'S A NO NO | DANCE BREAK(댄브) PART | DANCE TUTORIAL | 챌린지 안무 배우기 [와와댄스마포본점]",
+   "url": "https://www.youtube.com/watch?v=U5l0fp8SVA8",
+   "thumbnail": "https://i.ytimg.com/vi/U5l0fp8SVA8/mqdefault.jpg",
+   "channel": "WAWA DANCE ACADEMY",
+   "status": "available"
+  },
+  {
    "id": "yt_vf7skgFvSMI",
    "source": "youtube",
    "date": "2026-12-18",
@@ -87947,6 +87962,21 @@
    "status": "available"
   },
   {
+   "id": "yt_DQEuMZmOoak",
+   "source": "youtube_search",
+   "date": "2026-12-18",
+   "time": "18:00",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "variety",
+   "title": "[ENG] 엔믹스 막내 탈출?! 17살 차이 동생이 생겼다! l 규진이의 육아일기 [성수기 EP.51]",
+   "url": "https://www.youtube.com/watch?v=DQEuMZmOoak",
+   "thumbnail": "https://i.ytimg.com/vi/DQEuMZmOoak/mqdefault.jpg",
+   "channel": "MUSINSA TV",
+   "status": "available"
+  },
+  {
    "id": "yt_IomCA-YBKPs",
    "source": "youtube",
    "date": "2026-12-18",
@@ -87975,6 +88005,99 @@
    "url": "https://www.youtube.com/watch?v=fhDfYduJp2Q",
    "thumbnail": "https://i.ytimg.com/vi/fhDfYduJp2Q/mqdefault.jpg",
    "channel": "NEXZ",
+   "upload_date": "2026-12-18",
+   "status": "available"
+  },
+  {
+   "id": "yt_BponqGIqmI8",
+   "source": "youtube_search",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "fancam",
+   "title": "헤비 세레나데 해원 #HAEWON #해원 #NMIXX #엔믹스",
+   "url": "https://www.youtube.com/watch?v=BponqGIqmI8",
+   "thumbnail": "https://i.ytimg.com/vi/BponqGIqmI8/mqdefault.jpg",
+   "channel": "Spinel CAM",
+   "status": "available"
+  },
+  {
+   "id": "yt__tghBl6Cusg",
+   "source": "youtube",
+   "date": "2026-12-18",
+   "time": "21:00",
+   "groups": [
+    "nexz"
+   ],
+   "category": "shorts",
+   "title": "막Łй즈 ♡ NёX2y | #HYUI #YUKI",
+   "url": "https://www.youtube.com/watch?v=_tghBl6Cusg",
+   "thumbnail": "https://i.ytimg.com/vi/_tghBl6Cusg/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-18",
+   "status": "available"
+  },
+  {
+   "id": "yt_s0LSElRMrfE",
+   "source": "youtube_search",
+   "date": "2026-12-18",
+   "time": "21:00",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "fancam",
+   "title": "헤비 세레나데 릴리 #LILY #릴리 #NMIXX #엔믹스",
+   "url": "https://www.youtube.com/watch?v=s0LSElRMrfE",
+   "thumbnail": "https://i.ytimg.com/vi/s0LSElRMrfE/mqdefault.jpg",
+   "channel": "Spinel CAM",
+   "status": "available"
+  },
+  {
+   "id": "yt_fbq533l3nzk",
+   "source": "youtube_search",
+   "date": "2026-12-18",
+   "time": "21:50",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "shorts",
+   "title": "Kyujin x Rina #KYUJIN #NMIXX #엔믹스 #NSWER",
+   "url": "https://www.youtube.com/watch?v=fbq533l3nzk",
+   "thumbnail": "https://i.ytimg.com/vi/fbq533l3nzk/mqdefault.jpg",
+   "channel": "onemidenvy",
+   "status": "available"
+  },
+  {
+   "id": "yt_7nCPw2YpB48",
+   "source": "youtube",
+   "date": "2026-12-18",
+   "time": "22:00",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "shorts",
+   "title": "병아리 Serenade 🎼 #NMIXX #LILY  #SULLYOON #BAE #NMIXX_HeavySerenade",
+   "url": "https://www.youtube.com/watch?v=7nCPw2YpB48",
+   "thumbnail": "https://i.ytimg.com/vi/7nCPw2YpB48/mqdefault.jpg",
+   "channel": "NMIXX",
+   "upload_date": "2026-12-18",
+   "status": "available"
+  },
+  {
+   "id": "yt_r3zEzBNJNis",
+   "source": "youtube",
+   "date": "2026-12-18",
+   "time": "22:10",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "shorts",
+   "title": "우따따 Serenade 🎼 #NMIXX #HAEWON #JIWOO #KYUJIN #NMIXX_HeavySerenade",
+   "url": "https://www.youtube.com/watch?v=r3zEzBNJNis",
+   "thumbnail": "https://i.ytimg.com/vi/r3zEzBNJNis/mqdefault.jpg",
+   "channel": "NMIXX",
    "upload_date": "2026-12-18",
    "status": "available"
   },
