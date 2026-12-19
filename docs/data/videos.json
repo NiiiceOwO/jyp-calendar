@@ -1,5 +1,48 @@
 [
  {
+  "id": "yt_yXhxpml-4LQ",
+  "source": "youtube_search",
+  "date": "2026-12-19",
+  "time": "23:00",
+  "groups": [
+   "straykids"
+  ],
+  "category": "other",
+  "title": "waiting for the day Stray Kids performs on the moon 🙏",
+  "url": "https://www.youtube.com/watch?v=yXhxpml-4LQ",
+  "thumbnail": "https://i.ytimg.com/vi/yXhxpml-4LQ/mqdefault.jpg",
+  "channel": "DIVE Studios / 다이브 스튜디오"
+ },
+ {
+  "id": "yt_KfnqqsACgEc",
+  "source": "youtube",
+  "date": "2026-12-19",
+  "time": "21:11",
+  "groups": [
+   "day6"
+  ],
+  "category": "other",
+  "title": "2026 Young K BDAY & WIN 🎂",
+  "url": "https://www.youtube.com/watch?v=KfnqqsACgEc",
+  "thumbnail": "https://i.ytimg.com/vi/KfnqqsACgEc/mqdefault.jpg",
+  "channel": "DAY6",
+  "upload_date": "2026-12-19"
+ },
+ {
+  "id": "yt_NVVWw9OOHso",
+  "source": "youtube_search",
+  "date": "2026-12-19",
+  "time": "20:14",
+  "groups": [
+   "nmixx"
+  ],
+  "category": "shorts",
+  "title": "Heavy Serenade, Bae's version! #NMIXX #엔믹스 #NSWER #BAE",
+  "url": "https://www.youtube.com/watch?v=NVVWw9OOHso",
+  "thumbnail": "https://i.ytimg.com/vi/NVVWw9OOHso/mqdefault.jpg",
+  "channel": "onemidenvy"
+ },
+ {
   "id": "yt_yoGzowYb2Ag",
   "source": "youtube",
   "date": "2026-12-19",
@@ -13,6 +56,20 @@
   "thumbnail": "https://i.ytimg.com/vi/yoGzowYb2Ag/mqdefault.jpg",
   "channel": "Stray Kids",
   "upload_date": "2026-12-19"
+ },
+ {
+  "id": "yt_D-ei0qIGZGI",
+  "source": "youtube_search",
+  "date": "2026-12-19",
+  "time": "13:31",
+  "groups": [
+   "nmixx"
+  ],
+  "category": "award",
+  "title": "엔믹스 @261218 KBS 가요대축제 ♬ RudE TaLK ♬ Heavy Serenade ♬ 긴소원 (Birthday Wish) #NMIXX",
+  "url": "https://www.youtube.com/watch?v=D-ei0qIGZGI",
+  "thumbnail": "https://i.ytimg.com/vi/D-ei0qIGZGI/mqdefault.jpg",
+  "channel": "K-POP 날것이 좋아"
  },
  {
   "id": "yt_eReFLWYCJr8",
@@ -388,6 +445,20 @@
   "thumbnail": "https://i.ytimg.com/vi/rn9wJhGIkL0/mqdefault.jpg",
   "channel": "NMIXX",
   "upload_date": "2026-12-18"
+ },
+ {
+  "id": "yt_C32cuL3xJ24",
+  "source": "youtube_search",
+  "date": "2026-12-18",
+  "time": "16:30",
+  "groups": [
+   "itzy"
+  ],
+  "category": "variety",
+  "title": "(ENG) 지갑은 없지만 아부지는 있지 (ITZY) 류진 채령 딸내미들과 연말 회식🥩🍷 | 할명수 ep.311",
+  "url": "https://www.youtube.com/watch?v=C32cuL3xJ24",
+  "thumbnail": "https://i.ytimg.com/vi/C32cuL3xJ24/mqdefault.jpg",
+  "channel": "할명수"
  },
  {
   "id": "yt_U5l0fp8SVA8",
