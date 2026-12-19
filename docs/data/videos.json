@@ -11,7 +11,8 @@
   "title": "waiting for the day Stray Kids performs on the moon 🙏",
   "url": "https://www.youtube.com/watch?v=yXhxpml-4LQ",
   "thumbnail": "https://i.ytimg.com/vi/yXhxpml-4LQ/mqdefault.jpg",
-  "channel": "DIVE Studios / 다이브 스튜디오"
+  "channel": "DIVE Studios / 다이브 스튜디오",
+  "upload_date": "2026-12-19"
  },
  {
   "id": "yt_KfnqqsACgEc",
@@ -40,7 +41,8 @@
   "title": "Heavy Serenade, Bae's version! #NMIXX #엔믹스 #NSWER #BAE",
   "url": "https://www.youtube.com/watch?v=NVVWw9OOHso",
   "thumbnail": "https://i.ytimg.com/vi/NVVWw9OOHso/mqdefault.jpg",
-  "channel": "onemidenvy"
+  "channel": "onemidenvy",
+  "upload_date": "2026-12-19"
  },
  {
   "id": "yt_yoGzowYb2Ag",
@@ -56,20 +58,6 @@
   "thumbnail": "https://i.ytimg.com/vi/yoGzowYb2Ag/mqdefault.jpg",
   "channel": "Stray Kids",
   "upload_date": "2026-12-19"
- },
- {
-  "id": "yt_D-ei0qIGZGI",
-  "source": "youtube_search",
-  "date": "2026-12-19",
-  "time": "13:31",
-  "groups": [
-   "nmixx"
-  ],
-  "category": "award",
-  "title": "엔믹스 @261218 KBS 가요대축제 ♬ RudE TaLK ♬ Heavy Serenade ♬ 긴소원 (Birthday Wish) #NMIXX",
-  "url": "https://www.youtube.com/watch?v=D-ei0qIGZGI",
-  "thumbnail": "https://i.ytimg.com/vi/D-ei0qIGZGI/mqdefault.jpg",
-  "channel": "K-POP 날것이 좋아"
  },
  {
   "id": "yt_eReFLWYCJr8",
@@ -458,7 +446,8 @@
   "title": "(ENG) 지갑은 없지만 아부지는 있지 (ITZY) 류진 채령 딸내미들과 연말 회식🥩🍷 | 할명수 ep.311",
   "url": "https://www.youtube.com/watch?v=C32cuL3xJ24",
   "thumbnail": "https://i.ytimg.com/vi/C32cuL3xJ24/mqdefault.jpg",
-  "channel": "할명수"
+  "channel": "할명수",
+  "upload_date": "2026-12-18"
  },
  {
   "id": "yt_U5l0fp8SVA8",
@@ -474,6 +463,21 @@
   "thumbnail": "https://i.ytimg.com/vi/U5l0fp8SVA8/mqdefault.jpg",
   "channel": "WAWA DANCE ACADEMY",
   "upload_date": "2026-12-18"
+ },
+ {
+  "id": "yt_D-ei0qIGZGI",
+  "source": "youtube_search",
+  "date": "2026-12-18",
+  "time": "13:31",
+  "groups": [
+   "nmixx"
+  ],
+  "category": "award",
+  "title": "엔믹스 @261218 KBS 가요대축제 ♬ RudE TaLK ♬ Heavy Serenade ♬ 긴소원 (Birthday Wish) #NMIXX",
+  "url": "https://www.youtube.com/watch?v=D-ei0qIGZGI",
+  "thumbnail": "https://i.ytimg.com/vi/D-ei0qIGZGI/mqdefault.jpg",
+  "channel": "K-POP 날것이 좋아",
+  "upload_date": "2026-12-19"
  },
  {
   "id": "yt_Pog8UwVj_q4",

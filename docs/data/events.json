@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T01:05+08:00",
+ "updated_at": "2026-12-20T05:18+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -88399,6 +88399,7 @@
    "url": "https://www.youtube.com/watch?v=NVVWw9OOHso",
    "thumbnail": "https://i.ytimg.com/vi/NVVWw9OOHso/mqdefault.jpg",
    "channel": "onemidenvy",
+   "upload_date": "2026-12-19",
    "status": "available"
   },
   {
@@ -88430,6 +88431,7 @@
    "url": "https://www.youtube.com/watch?v=yXhxpml-4LQ",
    "thumbnail": "https://i.ytimg.com/vi/yXhxpml-4LQ/mqdefault.jpg",
    "channel": "DIVE Studios / 다이브 스튜디오",
+   "upload_date": "2026-12-19",
    "status": "available"
   },
   {
