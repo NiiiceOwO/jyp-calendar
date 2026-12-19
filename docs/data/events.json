@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T07:42+08:00",
+ "updated_at": "2026-12-19T13:12+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -88177,6 +88177,182 @@
    "url": null,
    "videos": [],
    "status": "scheduled"
+  },
+  {
+   "id": "yt_d0Txjz2lvoA",
+   "source": "youtube",
+   "date": "2026-12-19",
+   "time": "09:00",
+   "groups": [
+    "nexz"
+   ],
+   "category": "shorts",
+   "title": "꙳⋆‪࿄ཽ·˖DAY1 기다리고 있을게✩ ࿄ཽ·˖*‬ | #NEXZ",
+   "url": "https://www.youtube.com/watch?v=d0Txjz2lvoA",
+   "thumbnail": "https://i.ytimg.com/vi/d0Txjz2lvoA/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-19",
+   "status": "available"
+  },
+  {
+   "id": "yt_Cj793K6jkpQ",
+   "source": "youtube",
+   "date": "2026-12-19",
+   "time": "10:00",
+   "groups": [
+    "day6"
+   ],
+   "category": "music_show",
+   "title": "[ALLIVE] DAY6(데이식스) - congratulations 외 12곡 | #MBCRADIO #DAY6 #데이식스 #밴드 #JYP | MBC 190718 방송 외",
+   "url": "https://www.youtube.com/watch?v=Cj793K6jkpQ",
+   "thumbnail": "https://i.ytimg.com/vi/Cj793K6jkpQ/mqdefault.jpg",
+   "channel": "Mhz 므흐즈: MBC RADIO",
+   "upload_date": "2026-12-19",
+   "status": "available"
+  },
+  {
+   "id": "yt_nctul0qbemc",
+   "source": "youtube",
+   "date": "2026-12-19",
+   "time": "10:00",
+   "groups": [
+    "day6"
+   ],
+   "category": "shorts",
+   "title": "이 마을에서 이장님은 명창 마데임🍀 #MBCRADIO #Mhz #므흐즈 #아이돌라디오 #IDOLRADIO #DAY6 #데이식스 #성진 #YoungK #원필 #도운",
+   "url": "https://www.youtube.com/watch?v=nctul0qbemc",
+   "thumbnail": "https://i.ytimg.com/vi/nctul0qbemc/mqdefault.jpg",
+   "channel": "Mhz 므흐즈: MBC RADIO",
+   "upload_date": "2026-12-19",
+   "status": "available"
+  },
+  {
+   "id": "yt_xqgVXjsI1Mw",
+   "source": "youtube",
+   "date": "2026-12-19",
+   "time": "10:05",
+   "groups": [
+    "day6"
+   ],
+   "category": "shorts",
+   "title": "어떻게 데뷔 곡이 콩츄?! #MBCRADIO #Mhz #므흐즈 #박정아의달빛낙원 #DAY6 #데이식스 #성진 #YoungK #원필 #도운",
+   "url": "https://www.youtube.com/watch?v=xqgVXjsI1Mw",
+   "thumbnail": "https://i.ytimg.com/vi/xqgVXjsI1Mw/mqdefault.jpg",
+   "channel": "Mhz 므흐즈: MBC RADIO",
+   "upload_date": "2026-12-19",
+   "status": "available"
+  },
+  {
+   "id": "yt_TXPSbRYNzBg",
+   "source": "youtube",
+   "date": "2026-12-19",
+   "time": "10:10",
+   "groups": [
+    "day6"
+   ],
+   "category": "shorts",
+   "title": "이렇게 부르시면 못 놓아 드리죠;;; #Mhz #므흐즈 #박정아의달빛낙원 #DAY6 #데이식스 #성진 #YoungK #원필 #도운",
+   "url": "https://www.youtube.com/watch?v=TXPSbRYNzBg",
+   "thumbnail": "https://i.ytimg.com/vi/TXPSbRYNzBg/mqdefault.jpg",
+   "channel": "Mhz 므흐즈: MBC RADIO",
+   "upload_date": "2026-12-19",
+   "status": "available"
+  },
+  {
+   "id": "yt_gHvICcLCYXM",
+   "source": "youtube",
+   "date": "2026-12-19",
+   "time": "10:15",
+   "groups": [
+    "day6"
+   ],
+   "category": "shorts",
+   "title": "잔말 말고 당장 여행 플리로 틀어 #Mhz #므흐즈 #박정아의달빛낙원 #DAY6 #데이식스 #성진 #YoungK #원필 #도운",
+   "url": "https://www.youtube.com/watch?v=gHvICcLCYXM",
+   "thumbnail": "https://i.ytimg.com/vi/gHvICcLCYXM/mqdefault.jpg",
+   "channel": "Mhz 므흐즈: MBC RADIO",
+   "upload_date": "2026-12-19",
+   "status": "available"
+  },
+  {
+   "id": "yt_j7ZEtv4VEts",
+   "source": "youtube",
+   "date": "2026-12-19",
+   "time": "10:20",
+   "groups": [
+    "day6"
+   ],
+   "category": "shorts",
+   "title": "오히려 너무 밝아서 눈물 나는 데이식스의 한페될🍀 #MBCRADIO #Mhz #므흐즈 #아이돌라디오 #IDOLRADIO #DAY6 #데이식스 #성진 #YoungK #원필 #도운",
+   "url": "https://www.youtube.com/watch?v=j7ZEtv4VEts",
+   "thumbnail": "https://i.ytimg.com/vi/j7ZEtv4VEts/mqdefault.jpg",
+   "channel": "Mhz 므흐즈: MBC RADIO",
+   "upload_date": "2026-12-19",
+   "status": "available"
+  },
+  {
+   "id": "yt_jCZozcicNsY",
+   "source": "youtube",
+   "date": "2026-12-19",
+   "time": "10:25",
+   "groups": [
+    "day6"
+   ],
+   "category": "shorts",
+   "title": "데이식스의 이유 있는 역주행 곡 #MBCRADIO #Mhz #므흐즈 #아이돌라디오 #IDOLRADIO #DAY6 #데이식스 #성진 #YoungK #원필 #도운",
+   "url": "https://www.youtube.com/watch?v=jCZozcicNsY",
+   "thumbnail": "https://i.ytimg.com/vi/jCZozcicNsY/mqdefault.jpg",
+   "channel": "Mhz 므흐즈: MBC RADIO",
+   "upload_date": "2026-12-19",
+   "status": "available"
+  },
+  {
+   "id": "yt_cASbinabqOY",
+   "source": "youtube",
+   "date": "2026-12-19",
+   "time": "10:30",
+   "groups": [
+    "day6"
+   ],
+   "category": "shorts",
+   "title": "2026년도 마지막 날 들을 노래 #MBCRADIO #Mhz #므흐즈 #아이돌라디오 #IDOLRADIO #DAY6 #데이식스 #성진 #YoungK #원필 #도운",
+   "url": "https://www.youtube.com/watch?v=cASbinabqOY",
+   "thumbnail": "https://i.ytimg.com/vi/cASbinabqOY/mqdefault.jpg",
+   "channel": "Mhz 므흐즈: MBC RADIO",
+   "upload_date": "2026-12-19",
+   "status": "available"
+  },
+  {
+   "id": "yt_vGe_Y1Xur0w",
+   "source": "youtube",
+   "date": "2026-12-19",
+   "time": "10:35",
+   "groups": [
+    "day6"
+   ],
+   "category": "shorts",
+   "title": "므흐즈는 인트로를 선택 해버려 #MBCRADIO #Mhz #므흐즈 #아이돌라디오 #IDOLRADIO #DAY6 #데이식스 #성진 #YoungK #원필 #도운",
+   "url": "https://www.youtube.com/watch?v=vGe_Y1Xur0w",
+   "thumbnail": "https://i.ytimg.com/vi/vGe_Y1Xur0w/mqdefault.jpg",
+   "channel": "Mhz 므흐즈: MBC RADIO",
+   "upload_date": "2026-12-19",
+   "status": "available"
+  },
+  {
+   "id": "yt_eReFLWYCJr8",
+   "source": "youtube",
+   "date": "2026-12-19",
+   "time": "11:00",
+   "groups": [
+    "straykids"
+   ],
+   "category": "variety",
+   "title": "[kNOw맘대로(The kNOw Way)] Ep.13",
+   "url": "https://www.youtube.com/watch?v=eReFLWYCJr8",
+   "thumbnail": "https://i.ytimg.com/vi/eReFLWYCJr8/mqdefault.jpg",
+   "channel": "Stray Kids",
+   "upload_date": "2026-12-19",
+   "status": "available"
   },
   {
    "id": "sch_9813",
