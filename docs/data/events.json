@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T13:12+08:00",
+ "updated_at": "2026-12-19T20:06+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -88350,6 +88350,22 @@
    "title": "[kNOw맘대로(The kNOw Way)] Ep.13",
    "url": "https://www.youtube.com/watch?v=eReFLWYCJr8",
    "thumbnail": "https://i.ytimg.com/vi/eReFLWYCJr8/mqdefault.jpg",
+   "channel": "Stray Kids",
+   "upload_date": "2026-12-19",
+   "status": "available"
+  },
+  {
+   "id": "yt_yoGzowYb2Ag",
+   "source": "youtube",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "groups": [
+    "straykids"
+   ],
+   "category": "dance",
+   "title": "#ITZY #리아 님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @ITZY",
+   "url": "https://www.youtube.com/watch?v=yoGzowYb2Ag",
+   "thumbnail": "https://i.ytimg.com/vi/yoGzowYb2Ag/mqdefault.jpg",
    "channel": "Stray Kids",
    "upload_date": "2026-12-19",
    "status": "available"
