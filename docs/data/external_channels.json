@@ -14,8 +14,14 @@
  "UC1reoal0esOCQkomB97e9wQ": {
   "title": "디스패치 / Dispatch",
   "subs": 2160000,
-  "count": 7,
-  "last_seen": "2026-12-11"
+  "count": 9,
+  "last_seen": "2026-12-21"
+ },
+ "UCQyxOz9CAWelhRbXYdKaWqA": {
+  "title": "스타뉴스 STARPLUS",
+  "subs": 367000,
+  "count": 6,
+  "last_seen": "2026-12-21"
  },
  "UCIYOI59PWwwOtsXmTnLOp_w": {
   "title": "ASIA ARTIST AWARDS 스타뉴스",
@@ -27,12 +33,6 @@
   "title": "CegooK",
   "subs": 190000,
   "count": 5,
-  "last_seen": "2026-12-16"
- },
- "UCQyxOz9CAWelhRbXYdKaWqA": {
-  "title": "스타뉴스 STARPLUS",
-  "subs": 367000,
-  "count": 4,
   "last_seen": "2026-12-16"
  },
  "UCS7W22-coWXOmlyN97S2pvg": {
@@ -256,5 +256,11 @@
   "subs": 1740000,
   "count": 1,
   "last_seen": "2026-12-18"
+ },
+ "UC_TB84O6gD4uhxPgPG4JqSw": {
+  "title": "らっだぁの寝床",
+  "subs": 550000,
+  "count": 1,
+  "last_seen": "2026-12-21"
  }
 }
