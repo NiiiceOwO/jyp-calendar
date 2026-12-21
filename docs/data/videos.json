@@ -165,6 +165,20 @@
   "upload_date": "2026-12-21"
  },
  {
+  "id": "yt_GnKunu3RaY0",
+  "source": "youtube_search",
+  "date": "2026-12-21",
+  "time": "08:00",
+  "groups": [
+   "xdh"
+  ],
+  "category": "award",
+  "title": "[#AAA2026] Xdinary Heroes(엑스디너리 히어로즈) | Backstage Interview",
+  "url": "https://www.youtube.com/watch?v=GnKunu3RaY0",
+  "thumbnail": "https://i.ytimg.com/vi/GnKunu3RaY0/mqdefault.jpg",
+  "channel": "스타뉴스 STARNEWS"
+ },
+ {
   "id": "yt_pv3aBqDBnVM",
   "source": "youtube_search",
   "date": "2026-12-21",

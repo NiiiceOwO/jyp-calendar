@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T23:19+08:00",
+ "updated_at": "2026-12-22T07:01+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -88796,6 +88796,21 @@
    "thumbnail": "https://i.ytimg.com/vi/pv3aBqDBnVM/mqdefault.jpg",
    "channel": "디스패치 / Dispatch",
    "upload_date": "2026-12-21",
+   "status": "available"
+  },
+  {
+   "id": "yt_GnKunu3RaY0",
+   "source": "youtube_search",
+   "date": "2026-12-21",
+   "time": "08:00",
+   "groups": [
+    "xdh"
+   ],
+   "category": "award",
+   "title": "[#AAA2026] Xdinary Heroes(엑스디너리 히어로즈) | Backstage Interview",
+   "url": "https://www.youtube.com/watch?v=GnKunu3RaY0",
+   "thumbnail": "https://i.ytimg.com/vi/GnKunu3RaY0/mqdefault.jpg",
+   "channel": "스타뉴스 STARNEWS",
    "status": "available"
   },
   {
