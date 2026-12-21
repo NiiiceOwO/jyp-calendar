@@ -2709,6 +2709,21 @@
   "url": null
  },
  {
+  "id": "sch_9963",
+  "source": "official_schedule",
+  "date": "2026-12-22",
+  "time": null,
+  "groups": [
+   "itzy"
+  ],
+  "members": [],
+  "category": "variety",
+  "official_category": "SHOW",
+  "title": "ITZY?ITZY! EP 281 (Youtube)",
+  "location": null,
+  "url": null
+ },
+ {
   "id": "sch_9885",
   "source": "official_schedule",
   "date": "2026-12-23",
@@ -3009,6 +3024,23 @@
   "id": "sch_9947",
   "source": "official_schedule",
   "date": "2027-01-09",
+  "time": null,
+  "groups": [
+   "itzy"
+  ],
+  "members": [
+   "채령"
+  ],
+  "category": "concert",
+  "official_category": "EVENT",
+  "title": "CHAERYEONG <Lovesick> MEET & CALL EVENT in BEIJING",
+  "location": null,
+  "url": null
+ },
+ {
+  "id": "sch_9969",
+  "source": "official_schedule",
+  "date": "2027-01-10",
   "time": null,
   "groups": [
    "itzy"
