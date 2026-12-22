@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T14:44+08:00",
+ "updated_at": "2026-12-22T23:53+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -89006,8 +89006,16 @@
    "title": "IDOL'S TABLE (Mnet plus) (채령)",
    "location": null,
    "url": null,
-   "videos": [],
-   "status": "scheduled"
+   "videos": [
+    {
+     "title": "[ITZY? ITZY!] EP 281 | Chaeryeong COSMOPOLITAN X Maison Clover & Ryujin VOGUE Hong Kong",
+     "url": "https://www.youtube.com/watch?v=N2Onh-3q8dQ",
+     "thumbnail": "https://i.ytimg.com/vi/N2Onh-3q8dQ/mqdefault.jpg",
+     "channel": "ITZY",
+     "time": "17:00"
+    }
+   ],
+   "status": "available"
   },
   {
    "id": "sch_9963",
@@ -89039,6 +89047,102 @@
    "url": "https://www.youtube.com/watch?v=1xtHpP-GVco",
    "thumbnail": "https://i.ytimg.com/vi/1xtHpP-GVco/mqdefault.jpg",
    "channel": "NMIXX",
+   "upload_date": "2026-12-22",
+   "status": "available"
+  },
+  {
+   "id": "yt_sIpbnHIk3Es",
+   "source": "youtube",
+   "date": "2026-12-22",
+   "time": "17:00",
+   "groups": [
+    "day6"
+   ],
+   "category": "concert",
+   "title": "2026 DAY6(데이식스) Special Concert ‘The Present’ MD Shooting Sketch 📸",
+   "url": "https://www.youtube.com/watch?v=sIpbnHIk3Es",
+   "thumbnail": "https://i.ytimg.com/vi/sIpbnHIk3Es/mqdefault.jpg",
+   "channel": "DAY6",
+   "upload_date": "2026-12-22",
+   "status": "available"
+  },
+  {
+   "id": "yt_Zw8OjIKfpUU",
+   "source": "youtube",
+   "date": "2026-12-22",
+   "time": "18:00",
+   "groups": [
+    "straykids"
+   ],
+   "category": "dance",
+   "title": "#NMIXX #릴리 님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @NMIXXOfficial",
+   "url": "https://www.youtube.com/watch?v=Zw8OjIKfpUU",
+   "thumbnail": "https://i.ytimg.com/vi/Zw8OjIKfpUU/mqdefault.jpg",
+   "channel": "Stray Kids",
+   "upload_date": "2026-12-22",
+   "status": "available"
+  },
+  {
+   "id": "yt_UCE7kYr7YoI",
+   "source": "youtube",
+   "date": "2026-12-22",
+   "time": "18:00",
+   "groups": [
+    "xdh"
+   ],
+   "category": "concert",
+   "title": "Walking to the Moon + PLUTO + Voyager | Xdinary Heroes Concert 〈IMPULSE〉",
+   "url": "https://www.youtube.com/watch?v=UCE7kYr7YoI",
+   "thumbnail": "https://i.ytimg.com/vi/UCE7kYr7YoI/mqdefault.jpg",
+   "channel": "Xdinary Heroes",
+   "upload_date": "2026-12-22",
+   "status": "available"
+  },
+  {
+   "id": "yt_oaDdJhTY35E",
+   "source": "youtube",
+   "date": "2026-12-22",
+   "time": "19:00",
+   "groups": [
+    "straykids"
+   ],
+   "category": "behind",
+   "title": "Stray Kids \"Irreplaceable\" Recording Scene",
+   "url": "https://www.youtube.com/watch?v=oaDdJhTY35E",
+   "thumbnail": "https://i.ytimg.com/vi/oaDdJhTY35E/mqdefault.jpg",
+   "channel": "Stray Kids",
+   "upload_date": "2026-12-22",
+   "status": "available"
+  },
+  {
+   "id": "yt_c5RPMGT9_Rw",
+   "source": "youtube",
+   "date": "2026-12-22",
+   "time": "19:00",
+   "groups": [
+    "nexz"
+   ],
+   "category": "dance",
+   "title": "NEXZ Archive 2026 | Behind the Scene |  Sean Lew Choreography | CHINEKE - Tobe Nwigwe, Busta Rhymes",
+   "url": "https://www.youtube.com/watch?v=c5RPMGT9_Rw",
+   "thumbnail": "https://i.ytimg.com/vi/c5RPMGT9_Rw/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-22",
+   "status": "available"
+  },
+  {
+   "id": "yt_m9c_FyYgxcQ",
+   "source": "youtube",
+   "date": "2026-12-22",
+   "time": "23:00",
+   "groups": [
+    "straykids"
+   ],
+   "category": "teaser",
+   "title": "Lee Know \"KNOW\" Trailer",
+   "url": "https://www.youtube.com/watch?v=m9c_FyYgxcQ",
+   "thumbnail": "https://i.ytimg.com/vi/m9c_FyYgxcQ/mqdefault.jpg",
+   "channel": "JYP Entertainment",
    "upload_date": "2026-12-22",
    "status": "available"
   },
