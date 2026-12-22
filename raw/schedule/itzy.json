@@ -1242,6 +1242,24 @@
   "__typename": "Schedule"
  },
  {
+  "id": "9970",
+  "slug": "h0xkd6i799",
+  "title": "<고딩형사> 무대인사",
+  "body": "<고딩형사> 무대인사",
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2027-01-01T00:00:00+09:00",
+  "scheduledDate": "2027-01-01",
+  "location": null,
+  "artists": [
+   {
+    "name": "류진",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
   "id": "9896",
   "slug": "pkmgz5gzle",
   "title": "CHAERYEONG <Lovesick> FANSIGN & SPECIAL & VIDEO CALL EVENT in BEIJING",
@@ -1278,6 +1296,24 @@
   "__typename": "Schedule"
  },
  {
+  "id": "9971",
+  "slug": "qdla8sp5gn",
+  "title": "<고딩형사> 무대인사",
+  "body": "<고딩형사> 무대인사",
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2027-01-09T00:00:00+09:00",
+  "scheduledDate": "2027-01-09",
+  "location": null,
+  "artists": [
+   {
+    "name": "류진",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
   "id": "9947",
   "slug": "jfscybg6kw",
   "title": "CHAERYEONG <Lovesick> MEET & CALL EVENT in BEIJING",
@@ -1308,6 +1344,24 @@
   "artists": [
    {
     "name": "채령",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9972",
+  "slug": "xrochskmir",
+  "title": "<고딩형사> 무대인사",
+  "body": "<고딩형사> 무대인사",
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2027-01-13T00:00:00+09:00",
+  "scheduledDate": "2027-01-13",
+  "location": null,
+  "artists": [
+   {
+    "name": "류진",
     "__typename": "Artist"
    }
   ],

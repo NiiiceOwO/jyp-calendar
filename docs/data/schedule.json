@@ -2972,6 +2972,23 @@
   "url": null
  },
  {
+  "id": "sch_9970",
+  "source": "official_schedule",
+  "date": "2027-01-01",
+  "time": null,
+  "groups": [
+   "itzy"
+  ],
+  "members": [
+   "류진"
+  ],
+  "category": "behind",
+  "official_category": "EVENT",
+  "title": "<고딩형사> 무대인사",
+  "location": null,
+  "url": null
+ },
+ {
   "id": "sch_9892",
   "source": "official_schedule",
   "date": "2027-01-02",
@@ -3038,6 +3055,23 @@
   "url": null
  },
  {
+  "id": "sch_9971",
+  "source": "official_schedule",
+  "date": "2027-01-09",
+  "time": null,
+  "groups": [
+   "itzy"
+  ],
+  "members": [
+   "류진"
+  ],
+  "category": "behind",
+  "official_category": "EVENT",
+  "title": "<고딩형사> 무대인사",
+  "location": null,
+  "url": null
+ },
+ {
   "id": "sch_9969",
   "source": "official_schedule",
   "date": "2027-01-10",
@@ -3051,6 +3085,23 @@
   "category": "concert",
   "official_category": "EVENT",
   "title": "CHAERYEONG <Lovesick> MEET & CALL EVENT in BEIJING",
+  "location": null,
+  "url": null
+ },
+ {
+  "id": "sch_9972",
+  "source": "official_schedule",
+  "date": "2027-01-13",
+  "time": null,
+  "groups": [
+   "itzy"
+  ],
+  "members": [
+   "류진"
+  ],
+  "category": "behind",
+  "official_category": "EVENT",
+  "title": "<고딩형사> 무대인사",
   "location": null,
   "url": null
  },

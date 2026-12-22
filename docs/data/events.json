@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T07:01+08:00",
+ "updated_at": "2026-12-22T14:44+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -88806,11 +88806,12 @@
    "groups": [
     "xdh"
    ],
-   "category": "award",
+   "category": "variety",
    "title": "[#AAA2026] Xdinary Heroes(엑스디너리 히어로즈) | Backstage Interview",
    "url": "https://www.youtube.com/watch?v=GnKunu3RaY0",
    "thumbnail": "https://i.ytimg.com/vi/GnKunu3RaY0/mqdefault.jpg",
    "channel": "스타뉴스 STARNEWS",
+   "upload_date": "2026-12-21",
    "status": "available"
   },
   {
@@ -89024,6 +89025,22 @@
    "url": null,
    "videos": [],
    "status": "scheduled"
+  },
+  {
+   "id": "yt_1xtHpP-GVco",
+   "source": "youtube",
+   "date": "2026-12-22",
+   "time": "13:00",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "shorts",
+   "title": "#KISSOFLIFE #HANEUL 위한 긴 소원을 빌게 🦋༘⋆🐶 #NMIXX #JIWOO #긴소원_BirthdayWish",
+   "url": "https://www.youtube.com/watch?v=1xtHpP-GVco",
+   "thumbnail": "https://i.ytimg.com/vi/1xtHpP-GVco/mqdefault.jpg",
+   "channel": "NMIXX",
+   "upload_date": "2026-12-22",
+   "status": "available"
   },
   {
    "id": "sch_9885",
@@ -89306,6 +89323,25 @@
    "status": "scheduled"
   },
   {
+   "id": "sch_9970",
+   "source": "official_schedule",
+   "date": "2027-01-01",
+   "time": null,
+   "groups": [
+    "itzy"
+   ],
+   "members": [
+    "류진"
+   ],
+   "category": "behind",
+   "official_category": "EVENT",
+   "title": "<고딩형사> 무대인사",
+   "location": null,
+   "url": null,
+   "videos": [],
+   "status": "scheduled"
+  },
+  {
    "id": "sch_9892",
    "source": "official_schedule",
    "date": "2027-01-02",
@@ -89380,6 +89416,25 @@
    "status": "scheduled"
   },
   {
+   "id": "sch_9971",
+   "source": "official_schedule",
+   "date": "2027-01-09",
+   "time": null,
+   "groups": [
+    "itzy"
+   ],
+   "members": [
+    "류진"
+   ],
+   "category": "behind",
+   "official_category": "EVENT",
+   "title": "<고딩형사> 무대인사",
+   "location": null,
+   "url": null,
+   "videos": [],
+   "status": "scheduled"
+  },
+  {
    "id": "sch_9969",
    "source": "official_schedule",
    "date": "2027-01-10",
@@ -89393,6 +89448,25 @@
    "category": "concert",
    "official_category": "EVENT",
    "title": "CHAERYEONG <Lovesick> MEET & CALL EVENT in BEIJING",
+   "location": null,
+   "url": null,
+   "videos": [],
+   "status": "scheduled"
+  },
+  {
+   "id": "sch_9972",
+   "source": "official_schedule",
+   "date": "2027-01-13",
+   "time": null,
+   "groups": [
+    "itzy"
+   ],
+   "members": [
+    "류진"
+   ],
+   "category": "behind",
+   "official_category": "EVENT",
+   "title": "<고딩형사> 무대인사",
    "location": null,
    "url": null,
    "videos": [],

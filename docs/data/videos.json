@@ -1,5 +1,20 @@
 [
  {
+  "id": "yt_1xtHpP-GVco",
+  "source": "youtube",
+  "date": "2026-12-22",
+  "time": "13:00",
+  "groups": [
+   "nmixx"
+  ],
+  "category": "shorts",
+  "title": "#KISSOFLIFE #HANEUL 위한 긴 소원을 빌게 🦋༘⋆🐶 #NMIXX #JIWOO #긴소원_BirthdayWish",
+  "url": "https://www.youtube.com/watch?v=1xtHpP-GVco",
+  "thumbnail": "https://i.ytimg.com/vi/1xtHpP-GVco/mqdefault.jpg",
+  "channel": "NMIXX",
+  "upload_date": "2026-12-22"
+ },
+ {
   "id": "yt_7Qbn-6g3BU0",
   "source": "youtube",
   "date": "2026-12-21",
@@ -172,11 +187,12 @@
   "groups": [
    "xdh"
   ],
-  "category": "award",
+  "category": "variety",
   "title": "[#AAA2026] Xdinary Heroes(엑스디너리 히어로즈) | Backstage Interview",
   "url": "https://www.youtube.com/watch?v=GnKunu3RaY0",
   "thumbnail": "https://i.ytimg.com/vi/GnKunu3RaY0/mqdefault.jpg",
-  "channel": "스타뉴스 STARNEWS"
+  "channel": "스타뉴스 STARNEWS",
+  "upload_date": "2026-12-21"
  },
  {
   "id": "yt_pv3aBqDBnVM",
