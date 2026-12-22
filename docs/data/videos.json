@@ -75,6 +75,20 @@
   "upload_date": "2026-12-22"
  },
  {
+  "id": "yt_267TOJX_i3M",
+  "source": "youtube_search",
+  "date": "2026-12-22",
+  "time": "17:30",
+  "groups": [
+   "itzy"
+  ],
+  "category": "release",
+  "title": "ITZY、日本デビュー5周年！ベスト盤を本日リリース「私たちのとても大切な曲たちです」",
+  "url": "https://www.youtube.com/watch?v=267TOJX_i3M",
+  "thumbnail": "https://i.ytimg.com/vi/267TOJX_i3M/mqdefault.jpg",
+  "channel": "Kstyle"
+ },
+ {
   "id": "yt_N2Onh-3q8dQ",
   "source": "youtube",
   "date": "2026-12-22",
@@ -103,6 +117,20 @@
   "thumbnail": "https://i.ytimg.com/vi/sIpbnHIk3Es/mqdefault.jpg",
   "channel": "DAY6",
   "upload_date": "2026-12-22"
+ },
+ {
+  "id": "yt_TMqmRi4dpQA",
+  "source": "youtube_search",
+  "date": "2026-12-22",
+  "time": "16:00",
+  "groups": [
+   "twice"
+  ],
+  "category": "award",
+  "title": "트와이스 (TWICE) 역대 가요대전 모음.zip #가요대전 #트와이스",
+  "url": "https://www.youtube.com/watch?v=TMqmRi4dpQA",
+  "thumbnail": "https://i.ytimg.com/vi/TMqmRi4dpQA/mqdefault.jpg",
+  "channel": "SBS 옛날 예능 - 빽능"
  },
  {
   "id": "yt_1xtHpP-GVco",
