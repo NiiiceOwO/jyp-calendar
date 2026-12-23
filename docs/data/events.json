@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T19:29+08:00",
+ "updated_at": "2026-12-24T02:59+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -89063,7 +89063,6 @@
    "url": "https://www.youtube.com/watch?v=TMqmRi4dpQA",
    "thumbnail": "https://i.ytimg.com/vi/TMqmRi4dpQA/mqdefault.jpg",
    "channel": "SBS 옛날 예능 - 빽능",
-   "upload_date": "2026-12-22",
    "status": "available"
   },
   {
@@ -89095,7 +89094,6 @@
    "url": "https://www.youtube.com/watch?v=267TOJX_i3M",
    "thumbnail": "https://i.ytimg.com/vi/267TOJX_i3M/mqdefault.jpg",
    "channel": "Kstyle",
-   "upload_date": "2026-12-22",
    "status": "available"
   },
   {
@@ -89176,6 +89174,21 @@
    "thumbnail": "https://i.ytimg.com/vi/m9c_FyYgxcQ/mqdefault.jpg",
    "channel": "JYP Entertainment",
    "upload_date": "2026-12-22",
+   "status": "available"
+  },
+  {
+   "id": "yt_9jbGsXIyqSo",
+   "source": "youtube_search",
+   "date": "2026-12-23",
+   "time": "08:08",
+   "groups": [
+    "xdh"
+   ],
+   "category": "other",
+   "title": "[매직씽아싸노래방] Xdinary Heroes - Obsessed with Youth 노래방(karaoke) | MAGICSING",
+   "url": "https://www.youtube.com/watch?v=9jbGsXIyqSo",
+   "thumbnail": "https://i.ytimg.com/vi/9jbGsXIyqSo/mqdefault.jpg",
+   "channel": "ASSA KARAOKE MAGICSING",
    "status": "available"
   },
   {
@@ -89323,6 +89336,52 @@
    "status": "available"
   },
   {
+   "id": "yt_0fnw8KSdB0k",
+   "source": "youtube",
+   "date": "2026-12-23",
+   "time": "21:00",
+   "groups": [
+    "nexz"
+   ],
+   "category": "shorts",
+   "title": "NEXZ at MERRY MERRY NEX2Y🎄❤️ | #NEXZ",
+   "url": "https://www.youtube.com/watch?v=0fnw8KSdB0k",
+   "thumbnail": "https://i.ytimg.com/vi/0fnw8KSdB0k/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-23",
+   "status": "available"
+  },
+  {
+   "id": "yt_fhoJdPq9Kfc",
+   "source": "youtube_search",
+   "date": "2026-12-23",
+   "time": "21:24",
+   "groups": [
+    "nexz"
+   ],
+   "category": "other",
+   "title": "NEXZの南米人気がすごすぎる！？第5世代ナムジャの国別人気比較予選！現地化グループの勢いが止まらない！",
+   "url": "https://www.youtube.com/watch?v=fhoJdPq9Kfc",
+   "thumbnail": "https://i.ytimg.com/vi/fhoJdPq9Kfc/mqdefault.jpg",
+   "channel": "サランピTV〈SaranpiTV〉",
+   "status": "available"
+  },
+  {
+   "id": "yt_3DGhXgS2xQ8",
+   "source": "youtube_search",
+   "date": "2026-12-23",
+   "time": "21:28",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "shorts",
+   "title": "No plot, just Lily #NMIXX #엔믹스 #NSWER #LILY",
+   "url": "https://www.youtube.com/watch?v=3DGhXgS2xQ8",
+   "thumbnail": "https://i.ytimg.com/vi/3DGhXgS2xQ8/mqdefault.jpg",
+   "channel": "onemidenvy",
+   "status": "available"
+  },
+  {
    "id": "sch_9885",
    "source": "official_schedule",
    "date": "2026-12-23",
@@ -89355,6 +89414,21 @@
    "url": null,
    "videos": [],
    "status": "scheduled"
+  },
+  {
+   "id": "yt_fzQf3cKf-wI",
+   "source": "youtube_search",
+   "date": "2026-12-24",
+   "time": "02:15",
+   "groups": [
+    "day6"
+   ],
+   "category": "variety",
+   "title": "【 VCR STORY 】DAY6🎄参戦するぞ〜〜〜！！！どんな物語になるんだああああああああ【 椎名唯華/にじさんじ】",
+   "url": "https://www.youtube.com/watch?v=fzQf3cKf-wI",
+   "thumbnail": "https://i.ytimg.com/vi/fzQf3cKf-wI/mqdefault.jpg",
+   "channel": "椎名唯華 / Shiina Yuika",
+   "status": "available"
   },
   {
    "id": "sch_9792",
