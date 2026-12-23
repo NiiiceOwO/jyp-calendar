@@ -2957,6 +2957,21 @@
   "url": null
  },
  {
+  "id": "sch_9974",
+  "source": "official_schedule",
+  "date": "2026-12-31",
+  "time": "19:50",
+  "groups": [
+   "nmixx"
+  ],
+  "members": [],
+  "category": "award",
+  "official_category": "SHOW",
+  "title": "MBC 2026 가요대제전",
+  "location": null,
+  "url": null
+ },
+ {
   "id": "sch_9893",
   "source": "official_schedule",
   "date": "2027-01-01",

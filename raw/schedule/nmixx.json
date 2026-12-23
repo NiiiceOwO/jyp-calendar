@@ -448,5 +448,18 @@
    }
   ],
   "__typename": "Schedule"
+ },
+ {
+  "id": "9974",
+  "slug": "x3w366nmpg",
+  "title": "MBC 2026 가요대제전",
+  "body": "MBC 2026 가요대제전",
+  "category": "SHOW",
+  "isAllDay": false,
+  "scheduledAt": "2026-12-31T20:50:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
  }
 ]
