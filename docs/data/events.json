@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T01:16+08:00",
+ "updated_at": "2026-12-25T06:54+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -88037,6 +88037,22 @@
    "status": "available"
   },
   {
+   "id": "yt_WPucHluzcXM",
+   "source": "youtube_search",
+   "date": "2026-12-18",
+   "time": "18:48",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "fancam",
+   "title": "261218 엔믹스 규진 '긴 소원 (Birthday Wish)' 직캠",
+   "url": "https://www.youtube.com/watch?v=WPucHluzcXM",
+   "thumbnail": "https://i.ytimg.com/vi/WPucHluzcXM/mqdefault.jpg",
+   "channel": "Fancam Bot",
+   "upload_date": "2026-12-24",
+   "status": "available"
+  },
+  {
    "id": "yt_IomCA-YBKPs",
    "source": "youtube",
    "date": "2026-12-18",
@@ -89400,16 +89416,8 @@
    "title": "SBS 2026 가요대전",
    "location": null,
    "url": null,
-   "videos": [
-    {
-     "title": "NMIXX - 긴 소원 (Birthday Wish) (Christmas Ver.) + Heavy Serenade (Eve Ver.) #2026SBS가요대전",
-     "url": "https://www.youtube.com/watch?v=rDiZ4lWTsOU",
-     "thumbnail": "https://i.ytimg.com/vi/rDiZ4lWTsOU/mqdefault.jpg",
-     "channel": "SBS Entertainment",
-     "time": "19:32"
-    }
-   ],
-   "status": "available"
+   "videos": [],
+   "status": "scheduled"
   },
   {
    "id": "sch_9791",
@@ -89425,16 +89433,8 @@
    "title": "SBS 가요대전",
    "location": null,
    "url": null,
-   "videos": [
-    {
-     "title": "NEXZ - INTRO + SAUCIN' (Christmas Ver.) #2026SBS가요대전",
-     "url": "https://www.youtube.com/watch?v=9ZV9kboS4I8",
-     "thumbnail": "https://i.ytimg.com/vi/9ZV9kboS4I8/mqdefault.jpg",
-     "channel": "SBS Entertainment",
-     "time": "18:39"
-    }
-   ],
-   "status": "available"
+   "videos": [],
+   "status": "scheduled"
   },
   {
    "id": "yt_fzQf3cKf-wI",
@@ -89717,26 +89717,28 @@
    "groups": [
     "twice"
    ],
-   "category": "award",
+   "category": "other",
    "title": "나연(TWICE) - CANDYFLOSS + BABY ANGEL🎵",
    "url": "https://www.youtube.com/watch?v=w38r6JAdOX8",
    "thumbnail": "https://i.ytimg.com/vi/w38r6JAdOX8/mqdefault.jpg",
    "channel": "SBS Entertainment",
+   "upload_date": "2026-12-24",
    "status": "available"
   },
   {
-   "id": "yt_WPucHluzcXM",
+   "id": "yt_9ZV9kboS4I8",
    "source": "youtube_search",
    "date": "2026-12-24",
-   "time": "18:48",
+   "time": "18:39",
    "groups": [
-    "nmixx"
+    "nexz"
    ],
-   "category": "fancam",
-   "title": "261218 엔믹스 규진 '긴 소원 (Birthday Wish)' 직캠",
-   "url": "https://www.youtube.com/watch?v=WPucHluzcXM",
-   "thumbnail": "https://i.ytimg.com/vi/WPucHluzcXM/mqdefault.jpg",
-   "channel": "Fancam Bot",
+   "category": "release",
+   "title": "NEXZ - INTRO + SAUCIN' (Christmas Ver.) #2026SBS가요대전",
+   "url": "https://www.youtube.com/watch?v=9ZV9kboS4I8",
+   "thumbnail": "https://i.ytimg.com/vi/9ZV9kboS4I8/mqdefault.jpg",
+   "channel": "SBS Entertainment",
+   "upload_date": "2026-12-24",
    "status": "available"
   },
   {
@@ -89852,6 +89854,22 @@
    "status": "available"
   },
   {
+   "id": "yt_rDiZ4lWTsOU",
+   "source": "youtube_search",
+   "date": "2026-12-24",
+   "time": "19:32",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "anniversary",
+   "title": "NMIXX - 긴 소원 (Birthday Wish) (Christmas Ver.) + Heavy Serenade (Eve Ver.) #2026SBS가요대전",
+   "url": "https://www.youtube.com/watch?v=rDiZ4lWTsOU",
+   "thumbnail": "https://i.ytimg.com/vi/rDiZ4lWTsOU/mqdefault.jpg",
+   "channel": "SBS Entertainment",
+   "upload_date": "2026-12-24",
+   "status": "available"
+  },
+  {
    "id": "yt_5PLnjwl68zQ",
    "source": "youtube_search",
    "date": "2026-12-24",
@@ -89859,11 +89877,12 @@
    "groups": [
     "twice"
    ],
-   "category": "award",
+   "category": "other",
    "title": "나연 (TWICE) - CANDYFLOSS + BABY ANGEL #2026SBS가요대전",
    "url": "https://www.youtube.com/watch?v=5PLnjwl68zQ",
    "thumbnail": "https://i.ytimg.com/vi/5PLnjwl68zQ/mqdefault.jpg",
    "channel": "SBS Entertainment",
+   "upload_date": "2026-12-24",
    "status": "available"
   },
   {
@@ -89911,6 +89930,7 @@
    "url": "https://www.youtube.com/watch?v=mylT0JSPESE",
    "thumbnail": "https://i.ytimg.com/vi/mylT0JSPESE/mqdefault.jpg",
    "channel": "onemidenvy",
+   "upload_date": "2026-12-24",
    "status": "available"
   },
   {
@@ -89926,6 +89946,7 @@
    "url": "https://www.youtube.com/watch?v=Hcevz-UJO1E",
    "thumbnail": "https://i.ytimg.com/vi/Hcevz-UJO1E/mqdefault.jpg",
    "channel": "Mrs.best_91",
+   "upload_date": "2026-12-24",
    "status": "available"
   },
   {
@@ -89957,6 +89978,7 @@
    "url": "https://www.youtube.com/watch?v=Pxpt6ZmYFq8",
    "thumbnail": "https://i.ytimg.com/vi/Pxpt6ZmYFq8/mqdefault.jpg",
    "channel": "Rock Music",
+   "upload_date": "2026-12-24",
    "status": "available"
   },
   {
@@ -89988,6 +90010,7 @@
    "url": "https://www.youtube.com/watch?v=5aYCCUovHIg",
    "thumbnail": "https://i.ytimg.com/vi/5aYCCUovHIg/mqdefault.jpg",
    "channel": "Rock Music",
+   "upload_date": "2026-12-24",
    "status": "available"
   },
   {
@@ -90003,6 +90026,7 @@
    "url": "https://www.youtube.com/watch?v=yL7wZC_AFLg",
    "thumbnail": "https://i.ytimg.com/vi/yL7wZC_AFLg/mqdefault.jpg",
    "channel": "Rock Music",
+   "upload_date": "2026-12-24",
    "status": "available"
   },
   {
@@ -90034,6 +90058,7 @@
    "url": "https://www.youtube.com/watch?v=rrTM8t9HlYc",
    "thumbnail": "https://i.ytimg.com/vi/rrTM8t9HlYc/mqdefault.jpg",
    "channel": "싱싱 - Sing Sing",
+   "upload_date": "2026-12-24",
    "status": "available"
   },
   {
@@ -90131,6 +90156,22 @@
    "title": "NMIXX(엔믹스) -  긴 소원 (Birthday Wish) (Christmas Ver.) + Heavy Serenade (Eve Ver.)@2026 SBS GayoDaejeon",
    "url": "https://www.youtube.com/watch?v=zpYxxFhX5OA",
    "thumbnail": "https://i.ytimg.com/vi/zpYxxFhX5OA/mqdefault.jpg",
+   "channel": "SBSKPOP X INKIGAYO",
+   "upload_date": "2026-12-25",
+   "status": "available"
+  },
+  {
+   "id": "yt_ykQrbw3noEI",
+   "source": "youtube",
+   "date": "2026-12-25",
+   "time": "01:38",
+   "groups": [
+    "twice"
+   ],
+   "category": "other",
+   "title": "NAYEON (TWICE)(나연 (트와이스)) - CANDYFLOSS + BABY ANGEL @2026 SBS GayoDaejeon 30TH",
+   "url": "https://www.youtube.com/watch?v=ykQrbw3noEI",
+   "thumbnail": "https://i.ytimg.com/vi/ykQrbw3noEI/mqdefault.jpg",
    "channel": "SBSKPOP X INKIGAYO",
    "upload_date": "2026-12-25",
    "status": "available"
