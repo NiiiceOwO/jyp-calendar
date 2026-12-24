@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T16:52+08:00",
+ "updated_at": "2026-12-25T01:16+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -89400,8 +89400,16 @@
    "title": "SBS 2026 가요대전",
    "location": null,
    "url": null,
-   "videos": [],
-   "status": "scheduled"
+   "videos": [
+    {
+     "title": "NMIXX - 긴 소원 (Birthday Wish) (Christmas Ver.) + Heavy Serenade (Eve Ver.) #2026SBS가요대전",
+     "url": "https://www.youtube.com/watch?v=rDiZ4lWTsOU",
+     "thumbnail": "https://i.ytimg.com/vi/rDiZ4lWTsOU/mqdefault.jpg",
+     "channel": "SBS Entertainment",
+     "time": "19:32"
+    }
+   ],
+   "status": "available"
   },
   {
    "id": "sch_9791",
@@ -89417,8 +89425,16 @@
    "title": "SBS 가요대전",
    "location": null,
    "url": null,
-   "videos": [],
-   "status": "scheduled"
+   "videos": [
+    {
+     "title": "NEXZ - INTRO + SAUCIN' (Christmas Ver.) #2026SBS가요대전",
+     "url": "https://www.youtube.com/watch?v=9ZV9kboS4I8",
+     "thumbnail": "https://i.ytimg.com/vi/9ZV9kboS4I8/mqdefault.jpg",
+     "channel": "SBS Entertainment",
+     "time": "18:39"
+    }
+   ],
+   "status": "available"
   },
   {
    "id": "yt_fzQf3cKf-wI",
@@ -89614,6 +89630,429 @@
    "status": "available"
   },
   {
+   "id": "yt_kPbWv12vVSQ",
+   "source": "youtube",
+   "date": "2026-12-24",
+   "time": "17:00",
+   "groups": [
+    "itzy"
+   ],
+   "category": "other",
+   "title": "ITZY \"IT’ZZZ\" Season 3",
+   "url": "https://www.youtube.com/watch?v=kPbWv12vVSQ",
+   "thumbnail": "https://i.ytimg.com/vi/kPbWv12vVSQ/mqdefault.jpg",
+   "channel": "ITZY",
+   "upload_date": "2026-12-24",
+   "status": "available"
+  },
+  {
+   "id": "yt_CAtO6AElB3A",
+   "source": "youtube",
+   "date": "2026-12-24",
+   "time": "17:00",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "variety",
+   "title": "NMIXX NSWER 미쳤다❤️ | NMIXX 1ST WORLD TOUR FINALE Behind EP.02 | Day MIXX",
+   "url": "https://www.youtube.com/watch?v=CAtO6AElB3A",
+   "thumbnail": "https://i.ytimg.com/vi/CAtO6AElB3A/mqdefault.jpg",
+   "channel": "NMIXX",
+   "upload_date": "2026-12-24",
+   "status": "available"
+  },
+  {
+   "id": "yt_2MNZvjr2UUs",
+   "source": "youtube",
+   "date": "2026-12-24",
+   "time": "18:00",
+   "groups": [
+    "day6"
+   ],
+   "category": "concert",
+   "title": "2026 DAY6(데이식스) Special Concert ‘The Present’ Encore VCR 🎁",
+   "url": "https://www.youtube.com/watch?v=2MNZvjr2UUs",
+   "thumbnail": "https://i.ytimg.com/vi/2MNZvjr2UUs/mqdefault.jpg",
+   "channel": "DAY6",
+   "upload_date": "2026-12-24",
+   "status": "available"
+  },
+  {
+   "id": "yt_F2wauxjW8GE",
+   "source": "youtube",
+   "date": "2026-12-24",
+   "time": "18:00",
+   "groups": [
+    "xdh"
+   ],
+   "category": "concert",
+   "title": "Obsessed with Youth | Xdinary Heroes Concert 〈IMPULSE〉",
+   "url": "https://www.youtube.com/watch?v=F2wauxjW8GE",
+   "thumbnail": "https://i.ytimg.com/vi/F2wauxjW8GE/mqdefault.jpg",
+   "channel": "Xdinary Heroes",
+   "upload_date": "2026-12-24",
+   "status": "available"
+  },
+  {
+   "id": "yt_-FacCaKPYGI",
+   "source": "youtube",
+   "date": "2026-12-24",
+   "time": "18:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "radio",
+   "title": "[핫클립] 그런 남자 여기 있잖아😘 커버 장인 투어스 댄스 모음.zip♥️ | TWS | MBC RADIO",
+   "url": "https://www.youtube.com/watch?v=-FacCaKPYGI",
+   "thumbnail": "https://i.ytimg.com/vi/-FacCaKPYGI/mqdefault.jpg",
+   "channel": "아이돌 라디오 유니버스 IDOL RADIO UNIVERSE",
+   "upload_date": "2026-12-24",
+   "status": "available"
+  },
+  {
+   "id": "yt_w38r6JAdOX8",
+   "source": "youtube_search",
+   "date": "2026-12-24",
+   "time": "18:33",
+   "groups": [
+    "twice"
+   ],
+   "category": "award",
+   "title": "나연(TWICE) - CANDYFLOSS + BABY ANGEL🎵",
+   "url": "https://www.youtube.com/watch?v=w38r6JAdOX8",
+   "thumbnail": "https://i.ytimg.com/vi/w38r6JAdOX8/mqdefault.jpg",
+   "channel": "SBS Entertainment",
+   "status": "available"
+  },
+  {
+   "id": "yt_WPucHluzcXM",
+   "source": "youtube_search",
+   "date": "2026-12-24",
+   "time": "18:48",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "fancam",
+   "title": "261218 엔믹스 규진 '긴 소원 (Birthday Wish)' 직캠",
+   "url": "https://www.youtube.com/watch?v=WPucHluzcXM",
+   "thumbnail": "https://i.ytimg.com/vi/WPucHluzcXM/mqdefault.jpg",
+   "channel": "Fancam Bot",
+   "status": "available"
+  },
+  {
+   "id": "yt_axfQY2L4cVA",
+   "source": "youtube",
+   "date": "2026-12-24",
+   "time": "19:00",
+   "groups": [
+    "straykids"
+   ],
+   "category": "variety",
+   "title": "크리스가 사라졌다 (Where is Chris) #2｜[SKZ CODE] Ep.109",
+   "url": "https://www.youtube.com/watch?v=axfQY2L4cVA",
+   "thumbnail": "https://i.ytimg.com/vi/axfQY2L4cVA/mqdefault.jpg",
+   "channel": "Stray Kids",
+   "upload_date": "2026-12-24",
+   "status": "available"
+  },
+  {
+   "id": "yt_ftQAhmdGcV4",
+   "source": "youtube",
+   "date": "2026-12-24",
+   "time": "19:25",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "[미리보기] 성시경 - 사랑에 빠지고 싶다 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=ftQAhmdGcV4",
+   "thumbnail": "https://i.ytimg.com/vi/ftQAhmdGcV4/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-24",
+   "status": "available"
+  },
+  {
+   "id": "yt_P0ltKtoB1FI",
+   "source": "youtube",
+   "date": "2026-12-24",
+   "time": "19:28",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "[미리보기] 규현X로이킴 - 눈의 꽃 (드라마 ＜미안하다, 사랑한다＞ OST) [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=P0ltKtoB1FI",
+   "thumbnail": "https://i.ytimg.com/vi/P0ltKtoB1FI/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-24",
+   "status": "available"
+  },
+  {
+   "id": "yt_q8HN14jNkoc",
+   "source": "youtube",
+   "date": "2026-12-24",
+   "time": "19:28",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "[미리보기] 이영지 - 체포하겠어 Dance  [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=q8HN14jNkoc",
+   "thumbnail": "https://i.ytimg.com/vi/q8HN14jNkoc/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-24",
+   "status": "available"
+  },
+  {
+   "id": "yt_a77GEIJ9ggI",
+   "source": "youtube",
+   "date": "2026-12-24",
+   "time": "19:28",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "[미리보기] 지창욱 - 혼자 남은 밤 (김광석 VER.) [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=a77GEIJ9ggI",
+   "thumbnail": "https://i.ytimg.com/vi/a77GEIJ9ggI/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-24",
+   "status": "available"
+  },
+  {
+   "id": "yt_XoltAH6sePg",
+   "source": "youtube",
+   "date": "2026-12-24",
+   "time": "19:28",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "[미리보기] 신승훈 - 엄마야 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=XoltAH6sePg",
+   "thumbnail": "https://i.ytimg.com/vi/XoltAH6sePg/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-24",
+   "status": "available"
+  },
+  {
+   "id": "yt_jf0Saqp-iXw",
+   "source": "youtube",
+   "date": "2026-12-24",
+   "time": "19:29",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "[미리보기] 스트레이 키즈 (Stray Kids) - RUN IT [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=jf0Saqp-iXw",
+   "thumbnail": "https://i.ytimg.com/vi/jf0Saqp-iXw/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-24",
+   "status": "available"
+  },
+  {
+   "id": "yt_5PLnjwl68zQ",
+   "source": "youtube_search",
+   "date": "2026-12-24",
+   "time": "20:01",
+   "groups": [
+    "twice"
+   ],
+   "category": "award",
+   "title": "나연 (TWICE) - CANDYFLOSS + BABY ANGEL #2026SBS가요대전",
+   "url": "https://www.youtube.com/watch?v=5PLnjwl68zQ",
+   "thumbnail": "https://i.ytimg.com/vi/5PLnjwl68zQ/mqdefault.jpg",
+   "channel": "SBS Entertainment",
+   "status": "available"
+  },
+  {
+   "id": "yt_fVyvLPA6zZs",
+   "source": "youtube",
+   "date": "2026-12-24",
+   "time": "20:07",
+   "groups": [
+    "day6"
+   ],
+   "category": "other",
+   "title": "𝕁𝕚𝕟𝕘𝕝𝕖 𝕓𝕖𝕝𝕝𝕤, 𝕁𝕚𝕟𝕘𝕝𝕖 𝕓𝕖𝕝𝕝𝕤, 𝕁𝕚𝕟𝕘𝕝𝕖 𝕒𝕝𝕝 𝕥𝕙𝕖 𝕨𝕒𝕪 🔔",
+   "url": "https://www.youtube.com/watch?v=fVyvLPA6zZs",
+   "thumbnail": "https://i.ytimg.com/vi/fVyvLPA6zZs/mqdefault.jpg",
+   "channel": "DAY6",
+   "upload_date": "2026-12-24",
+   "status": "available"
+  },
+  {
+   "id": "yt_UgF4XplvLpw",
+   "source": "youtube",
+   "date": "2026-12-24",
+   "time": "20:20",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "shorts",
+   "title": "𝐶ℎ𝑟𝑖𝑠𝑡𝑚𝑎𝑠 𝑆𝑒𝑟𝑒𝑛𝑎𝑑𝑒 🎄#NMIXX #SULLYOON #BAE #JIWOO #NMIXX_HeavySerenade",
+   "url": "https://www.youtube.com/watch?v=UgF4XplvLpw",
+   "thumbnail": "https://i.ytimg.com/vi/UgF4XplvLpw/mqdefault.jpg",
+   "channel": "NMIXX",
+   "upload_date": "2026-12-24",
+   "status": "available"
+  },
+  {
+   "id": "yt_mylT0JSPESE",
+   "source": "youtube_search",
+   "date": "2026-12-24",
+   "time": "20:25",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "shorts",
+   "title": "When being a lead vocal just ain't enough #NMIXX #엔믹스 #NSWER",
+   "url": "https://www.youtube.com/watch?v=mylT0JSPESE",
+   "thumbnail": "https://i.ytimg.com/vi/mylT0JSPESE/mqdefault.jpg",
+   "channel": "onemidenvy",
+   "status": "available"
+  },
+  {
+   "id": "yt_Hcevz-UJO1E",
+   "source": "youtube_search",
+   "date": "2026-12-24",
+   "time": "20:28",
+   "groups": [
+    "straykids"
+   ],
+   "category": "dance",
+   "title": "STRAY KIDS ALL |Chk Chk Boom! Powerful Vibes & Dance  ChkChkBoom #StrayKids #SKZ #STAY #스트레이키즈 #Kpop",
+   "url": "https://www.youtube.com/watch?v=Hcevz-UJO1E",
+   "thumbnail": "https://i.ytimg.com/vi/Hcevz-UJO1E/mqdefault.jpg",
+   "channel": "Mrs.best_91",
+   "status": "available"
+  },
+  {
+   "id": "yt_T91zvJQeZSk",
+   "source": "youtube",
+   "date": "2026-12-24",
+   "time": "20:30",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "shorts",
+   "title": "𝐶ℎ𝑟𝑖𝑠𝑡𝑚𝑎𝑠 𝑊𝑖𝑠ℎ 🎄#NMIXX #LILY #HAEWON #KYUJIN #긴소원_BirthdayWish",
+   "url": "https://www.youtube.com/watch?v=T91zvJQeZSk",
+   "thumbnail": "https://i.ytimg.com/vi/T91zvJQeZSk/mqdefault.jpg",
+   "channel": "NMIXX",
+   "upload_date": "2026-12-24",
+   "status": "available"
+  },
+  {
+   "id": "yt_Pxpt6ZmYFq8",
+   "source": "youtube_search",
+   "date": "2026-12-24",
+   "time": "21:44",
+   "groups": [
+    "twice"
+   ],
+   "category": "other",
+   "title": "트와이스 사나 'Talk that Talk' (Twice Sana) MinatozakiSana Sana サナ 250416",
+   "url": "https://www.youtube.com/watch?v=Pxpt6ZmYFq8",
+   "thumbnail": "https://i.ytimg.com/vi/Pxpt6ZmYFq8/mqdefault.jpg",
+   "channel": "Rock Music",
+   "status": "available"
+  },
+  {
+   "id": "yt_zoDg2NYty44",
+   "source": "youtube",
+   "date": "2026-12-24",
+   "time": "22:00",
+   "groups": [
+    "nexz"
+   ],
+   "category": "shorts",
+   "title": "쏘씬 쏘씬 🎅🏻💭 | #NEXZ",
+   "url": "https://www.youtube.com/watch?v=zoDg2NYty44",
+   "thumbnail": "https://i.ytimg.com/vi/zoDg2NYty44/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-24",
+   "status": "available"
+  },
+  {
+   "id": "yt_5aYCCUovHIg",
+   "source": "youtube_search",
+   "date": "2026-12-24",
+   "time": "22:12",
+   "groups": [
+    "twice"
+   ],
+   "category": "fancam",
+   "title": "트와이스 미나 'Talk that Talk' (Twice MINA FanCam) 4K 세로직캠 250416",
+   "url": "https://www.youtube.com/watch?v=5aYCCUovHIg",
+   "thumbnail": "https://i.ytimg.com/vi/5aYCCUovHIg/mqdefault.jpg",
+   "channel": "Rock Music",
+   "status": "available"
+  },
+  {
+   "id": "yt_yL7wZC_AFLg",
+   "source": "youtube_search",
+   "date": "2026-12-24",
+   "time": "22:50",
+   "groups": [
+    "twice"
+   ],
+   "category": "fancam",
+   "title": "트와이스 지효 'Talk that Talk' (Twice JIHYO FanCam) 4K 세로직캠 ジヒョ 朴志效 250416",
+   "url": "https://www.youtube.com/watch?v=yL7wZC_AFLg",
+   "thumbnail": "https://i.ytimg.com/vi/yL7wZC_AFLg/mqdefault.jpg",
+   "channel": "Rock Music",
+   "status": "available"
+  },
+  {
+   "id": "yt_cdR4MYwFXCs",
+   "source": "youtube",
+   "date": "2026-12-24",
+   "time": "23:01",
+   "groups": [
+    "straykids"
+   ],
+   "category": "shorts",
+   "title": "꙳⋆🦌 ᴍᴇʀʀʏ ᴄʜʀɪsᴛᴍᴀs sᴛᴀʏ🌲˖ ࣪⊹ #StrayKids #스트레이키즈 #YouMakeStrayKidsStay",
+   "url": "https://www.youtube.com/watch?v=cdR4MYwFXCs",
+   "thumbnail": "https://i.ytimg.com/vi/cdR4MYwFXCs/mqdefault.jpg",
+   "channel": "Stray Kids",
+   "upload_date": "2026-12-24",
+   "status": "available"
+  },
+  {
+   "id": "yt_rrTM8t9HlYc",
+   "source": "youtube_search",
+   "date": "2026-12-24",
+   "time": "23:21",
+   "groups": [
+    "straykids"
+   ],
+   "category": "dance",
+   "title": "Stray Kids - SUIATSU Dance Tutorial - Full Explanation + Practice | Mirrored + Half-Speed",
+   "url": "https://www.youtube.com/watch?v=rrTM8t9HlYc",
+   "thumbnail": "https://i.ytimg.com/vi/rrTM8t9HlYc/mqdefault.jpg",
+   "channel": "싱싱 - Sing Sing",
+   "status": "available"
+  },
+  {
+   "id": "yt_esSEA6yqLcg",
+   "source": "youtube",
+   "date": "2026-12-24",
+   "time": "23:48",
+   "groups": [
+    "nexz"
+   ],
+   "category": "release",
+   "title": "NEXZ(넥스지) -  INTRO + SAUCIN’ (Christmas Ver.) @2026 SBS GayoDaejeon 30TH",
+   "url": "https://www.youtube.com/watch?v=esSEA6yqLcg",
+   "thumbnail": "https://i.ytimg.com/vi/esSEA6yqLcg/mqdefault.jpg",
+   "channel": "SBSKPOP X INKIGAYO",
+   "upload_date": "2026-12-24",
+   "status": "available"
+  },
+  {
    "id": "sch_9792",
    "source": "official_schedule",
    "date": "2026-12-25",
@@ -89646,6 +90085,55 @@
    "url": null,
    "videos": [],
    "status": "scheduled"
+  },
+  {
+   "id": "sch_9980",
+   "source": "official_schedule",
+   "date": "2026-12-25",
+   "time": null,
+   "groups": [
+    "straykids"
+   ],
+   "members": [],
+   "category": "variety",
+   "official_category": "SHOW",
+   "title": "KBS2 더 시즌즈-성시경의 고막남친-크리스마스 기획",
+   "location": null,
+   "url": null,
+   "videos": [],
+   "status": "scheduled"
+  },
+  {
+   "id": "yt_6JKKErbCTbA",
+   "source": "youtube",
+   "date": "2026-12-25",
+   "time": "01:11",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "other",
+   "title": "LEESEO x KYUJIN x MINAMI(이서 x 규진 x 미나미) -  주문 (MIROTIC) (원곡 : 동방신기) (2008)@2026 SBS GayoDaejeon 30TH",
+   "url": "https://www.youtube.com/watch?v=6JKKErbCTbA",
+   "thumbnail": "https://i.ytimg.com/vi/6JKKErbCTbA/mqdefault.jpg",
+   "channel": "SBSKPOP X INKIGAYO",
+   "upload_date": "2026-12-25",
+   "status": "available"
+  },
+  {
+   "id": "yt_zpYxxFhX5OA",
+   "source": "youtube",
+   "date": "2026-12-25",
+   "time": "01:13",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "anniversary",
+   "title": "NMIXX(엔믹스) -  긴 소원 (Birthday Wish) (Christmas Ver.) + Heavy Serenade (Eve Ver.)@2026 SBS GayoDaejeon",
+   "url": "https://www.youtube.com/watch?v=zpYxxFhX5OA",
+   "thumbnail": "https://i.ytimg.com/vi/zpYxxFhX5OA/mqdefault.jpg",
+   "channel": "SBSKPOP X INKIGAYO",
+   "upload_date": "2026-12-25",
+   "status": "available"
   },
   {
    "id": "sch_9876",
@@ -89786,6 +90274,25 @@
    "category": "music_show",
    "official_category": "SHOW",
    "title": "KBS2 2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN",
+   "location": null,
+   "url": null,
+   "videos": [],
+   "status": "scheduled"
+  },
+  {
+   "id": "sch_9981",
+   "source": "official_schedule",
+   "date": "2026-12-30",
+   "time": "23:00",
+   "groups": [
+    "day6"
+   ],
+   "members": [
+    "Young K"
+   ],
+   "category": "variety",
+   "official_category": "SHOW",
+   "title": "SBS 2026 연기대상 (Young K)",
    "location": null,
    "url": null,
    "videos": [],
@@ -90137,6 +90644,44 @@
    "status": "scheduled"
   },
   {
+   "id": "sch_9983",
+   "source": "official_schedule",
+   "date": "2027-01-16",
+   "time": null,
+   "groups": [
+    "itzy"
+   ],
+   "members": [
+    "채령"
+   ],
+   "category": "fansign",
+   "official_category": "EVENT",
+   "title": "CHAERYEONG <Lovesick> FANSIGN & PHOTO & SPECIAL OFFLINE & VIDEO CALL EVENT in HONG KONG",
+   "location": null,
+   "url": null,
+   "videos": [],
+   "status": "scheduled"
+  },
+  {
+   "id": "sch_9978",
+   "source": "official_schedule",
+   "date": "2027-01-16",
+   "time": null,
+   "groups": [
+    "itzy"
+   ],
+   "members": [
+    "류진"
+   ],
+   "category": "behind",
+   "official_category": "EVENT",
+   "title": "<고딩형사> 무대인사",
+   "location": null,
+   "url": null,
+   "videos": [],
+   "status": "scheduled"
+  },
+  {
    "id": "sch_9264",
    "source": "official_schedule",
    "date": "2027-01-17",
@@ -90165,6 +90710,25 @@
    "category": "concert",
    "official_category": "EVENT",
    "title": "NEXZ 1ST ASIA TOUR <SAUCIN' THE WORLD> IN JAPAN - HYOGO",
+   "location": null,
+   "url": null,
+   "videos": [],
+   "status": "scheduled"
+  },
+  {
+   "id": "sch_9979",
+   "source": "official_schedule",
+   "date": "2027-01-17",
+   "time": null,
+   "groups": [
+    "itzy"
+   ],
+   "members": [
+    "류진"
+   ],
+   "category": "behind",
+   "official_category": "EVENT",
+   "title": "<고딩형사> 무대인사",
    "location": null,
    "url": null,
    "videos": [],
@@ -90237,6 +90801,25 @@
    "category": "concert",
    "official_category": "EVENT",
    "title": "NEXZ 1ST ASIA TOUR <SAUCIN' THE WORLD> IN JAPAN - AICHI",
+   "location": null,
+   "url": null,
+   "videos": [],
+   "status": "scheduled"
+  },
+  {
+   "id": "sch_9984",
+   "source": "official_schedule",
+   "date": "2027-01-24",
+   "time": null,
+   "groups": [
+    "itzy"
+   ],
+   "members": [
+    "예지"
+   ],
+   "category": "concert",
+   "official_category": "EVENT",
+   "title": "STILL & LOUD X APDO <AFTERIMAGE>",
    "location": null,
    "url": null,
    "videos": [],

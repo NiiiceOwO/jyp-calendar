@@ -2784,6 +2784,21 @@
   "url": null
  },
  {
+  "id": "sch_9980",
+  "source": "official_schedule",
+  "date": "2026-12-25",
+  "time": null,
+  "groups": [
+   "straykids"
+  ],
+  "members": [],
+  "category": "variety",
+  "official_category": "SHOW",
+  "title": "KBS2 더 시즌즈-성시경의 고막남친-크리스마스 기획",
+  "location": null,
+  "url": null
+ },
+ {
   "id": "sch_9876",
   "source": "official_schedule",
   "date": "2026-12-26",
@@ -2908,6 +2923,23 @@
   "category": "music_show",
   "official_category": "SHOW",
   "title": "KBS2 2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN",
+  "location": null,
+  "url": null
+ },
+ {
+  "id": "sch_9981",
+  "source": "official_schedule",
+  "date": "2026-12-30",
+  "time": "23:00",
+  "groups": [
+   "day6"
+  ],
+  "members": [
+   "Young K"
+  ],
+  "category": "variety",
+  "official_category": "SHOW",
+  "title": "SBS 2026 연기대상 (Young K)",
   "location": null,
   "url": null
  },
@@ -3219,6 +3251,40 @@
   "url": null
  },
  {
+  "id": "sch_9983",
+  "source": "official_schedule",
+  "date": "2027-01-16",
+  "time": null,
+  "groups": [
+   "itzy"
+  ],
+  "members": [
+   "채령"
+  ],
+  "category": "fansign",
+  "official_category": "EVENT",
+  "title": "CHAERYEONG <Lovesick> FANSIGN & PHOTO & SPECIAL OFFLINE & VIDEO CALL EVENT in HONG KONG",
+  "location": null,
+  "url": null
+ },
+ {
+  "id": "sch_9978",
+  "source": "official_schedule",
+  "date": "2027-01-16",
+  "time": null,
+  "groups": [
+   "itzy"
+  ],
+  "members": [
+   "류진"
+  ],
+  "category": "behind",
+  "official_category": "EVENT",
+  "title": "<고딩형사> 무대인사",
+  "location": null,
+  "url": null
+ },
+ {
   "id": "sch_9264",
   "source": "official_schedule",
   "date": "2027-01-17",
@@ -3245,6 +3311,23 @@
   "category": "concert",
   "official_category": "EVENT",
   "title": "NEXZ 1ST ASIA TOUR <SAUCIN' THE WORLD> IN JAPAN - HYOGO",
+  "location": null,
+  "url": null
+ },
+ {
+  "id": "sch_9979",
+  "source": "official_schedule",
+  "date": "2027-01-17",
+  "time": null,
+  "groups": [
+   "itzy"
+  ],
+  "members": [
+   "류진"
+  ],
+  "category": "behind",
+  "official_category": "EVENT",
+  "title": "<고딩형사> 무대인사",
   "location": null,
   "url": null
  },
@@ -3309,6 +3392,23 @@
   "category": "concert",
   "official_category": "EVENT",
   "title": "NEXZ 1ST ASIA TOUR <SAUCIN' THE WORLD> IN JAPAN - AICHI",
+  "location": null,
+  "url": null
+ },
+ {
+  "id": "sch_9984",
+  "source": "official_schedule",
+  "date": "2027-01-24",
+  "time": null,
+  "groups": [
+   "itzy"
+  ],
+  "members": [
+   "예지"
+  ],
+  "category": "concert",
+  "official_category": "EVENT",
+  "title": "STILL & LOUD X APDO <AFTERIMAGE>",
   "location": null,
   "url": null
  },
