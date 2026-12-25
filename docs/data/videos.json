@@ -1,5 +1,20 @@
 [
  {
+  "id": "yt_X9UTf3cqToY",
+  "source": "youtube",
+  "date": "2026-12-26",
+  "time": "04:02",
+  "groups": [
+   "straykids"
+  ],
+  "category": "other",
+  "title": "Stray Kids(스트레이 키즈) - This & That + Double Knot + RUN IT @2026 SBS GayoDaejeon 30TH",
+  "url": "https://www.youtube.com/watch?v=X9UTf3cqToY",
+  "thumbnail": "https://i.ytimg.com/vi/X9UTf3cqToY/mqdefault.jpg",
+  "channel": "SBSKPOP X INKIGAYO",
+  "upload_date": "2026-12-26"
+ },
+ {
   "id": "yt_MZTIeA_vzNA",
   "source": "youtube",
   "date": "2026-12-26",
@@ -26,7 +41,8 @@
   "title": "Stray Kids 스트레이키즈 2026 SBS 가요대전 Full Ver.(This & That + Double Knot + RUN IT)",
   "url": "https://www.youtube.com/watch?v=8lI_Emlpo2g",
   "thumbnail": "https://i.ytimg.com/vi/8lI_Emlpo2g/mqdefault.jpg",
-  "channel": "Rock Music"
+  "channel": "Rock Music",
+  "upload_date": "2026-12-26"
  },
  {
   "id": "yt_xC18LySlZvk",
@@ -756,11 +772,12 @@
   "groups": [
    "itzy"
   ],
-  "category": "award",
+  "category": "other",
   "title": "ITZY - Supernatural + Motto #2026SBS가요대전",
   "url": "https://www.youtube.com/watch?v=WCK65IMunpM",
   "thumbnail": "https://i.ytimg.com/vi/WCK65IMunpM/mqdefault.jpg",
-  "channel": "SBS Entertainment"
+  "channel": "SBS Entertainment",
+  "upload_date": "2026-12-25"
  },
  {
   "id": "yt_8L6dS-kEdNM",

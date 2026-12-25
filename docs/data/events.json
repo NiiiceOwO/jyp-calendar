@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T03:50+08:00",
+ "updated_at": "2026-12-26T07:59+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -90116,16 +90116,8 @@
    "title": "2026 SBS 가요대전",
    "location": null,
    "url": null,
-   "videos": [
-    {
-     "title": "ITZY - Supernatural + Motto #2026SBS가요대전",
-     "url": "https://www.youtube.com/watch?v=WCK65IMunpM",
-     "thumbnail": "https://i.ytimg.com/vi/WCK65IMunpM/mqdefault.jpg",
-     "channel": "SBS Entertainment",
-     "time": "20:11"
-    }
-   ],
-   "status": "available"
+   "videos": [],
+   "status": "scheduled"
   },
   {
    "id": "sch_9980",
@@ -90509,6 +90501,22 @@
    "url": "https://www.youtube.com/watch?v=8L6dS-kEdNM",
    "thumbnail": "https://i.ytimg.com/vi/8L6dS-kEdNM/mqdefault.jpg",
    "channel": "DAY6",
+   "upload_date": "2026-12-25",
+   "status": "available"
+  },
+  {
+   "id": "yt_WCK65IMunpM",
+   "source": "youtube_search",
+   "date": "2026-12-25",
+   "time": "20:11",
+   "groups": [
+    "itzy"
+   ],
+   "category": "other",
+   "title": "ITZY - Supernatural + Motto #2026SBS가요대전",
+   "url": "https://www.youtube.com/watch?v=WCK65IMunpM",
+   "thumbnail": "https://i.ytimg.com/vi/WCK65IMunpM/mqdefault.jpg",
+   "channel": "SBS Entertainment",
    "upload_date": "2026-12-25",
    "status": "available"
   },
@@ -91330,6 +91338,22 @@
    "title": "ITZY(있지) - Supernatural + Motto @2026 SBS GayoDaejeon 30TH",
    "url": "https://www.youtube.com/watch?v=MZTIeA_vzNA",
    "thumbnail": "https://i.ytimg.com/vi/MZTIeA_vzNA/mqdefault.jpg",
+   "channel": "SBSKPOP X INKIGAYO",
+   "upload_date": "2026-12-26",
+   "status": "available"
+  },
+  {
+   "id": "yt_X9UTf3cqToY",
+   "source": "youtube",
+   "date": "2026-12-26",
+   "time": "04:02",
+   "groups": [
+    "straykids"
+   ],
+   "category": "other",
+   "title": "Stray Kids(스트레이 키즈) - This & That + Double Knot + RUN IT @2026 SBS GayoDaejeon 30TH",
+   "url": "https://www.youtube.com/watch?v=X9UTf3cqToY",
+   "thumbnail": "https://i.ytimg.com/vi/X9UTf3cqToY/mqdefault.jpg",
    "channel": "SBSKPOP X INKIGAYO",
    "upload_date": "2026-12-26",
    "status": "available"
