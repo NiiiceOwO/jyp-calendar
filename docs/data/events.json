@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T13:52+08:00",
+ "updated_at": "2026-12-26T21:02+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -91387,6 +91387,374 @@
    "url": "https://www.youtube.com/watch?v=FQN5TUg7eZk",
    "thumbnail": "https://i.ytimg.com/vi/FQN5TUg7eZk/mqdefault.jpg",
    "channel": "ITZY",
+   "upload_date": "2026-12-26",
+   "status": "available"
+  },
+  {
+   "id": "yt_6YeHPHzlE-0",
+   "source": "youtube",
+   "date": "2026-12-26",
+   "time": "16:59",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "[하이라이트] 성시경 - 사랑에 빠지고 싶다 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=6YeHPHzlE-0",
+   "thumbnail": "https://i.ytimg.com/vi/6YeHPHzlE-0/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-26",
+   "status": "available"
+  },
+  {
+   "id": "yt_dUuYX-HfusQ",
+   "source": "youtube",
+   "date": "2026-12-26",
+   "time": "16:59",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "[하이라이트] 성시경 - 사랑이 눈에 보이는 것보다 가까이 있음 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=dUuYX-HfusQ",
+   "thumbnail": "https://i.ytimg.com/vi/dUuYX-HfusQ/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-26",
+   "status": "available"
+  },
+  {
+   "id": "yt_zHhfTKvdiu8",
+   "source": "youtube",
+   "date": "2026-12-26",
+   "time": "16:59",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "[하이라이트] 지창욱 - 혼자 남은 밤 (김광석 VER.) [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=zHhfTKvdiu8",
+   "thumbnail": "https://i.ytimg.com/vi/zHhfTKvdiu8/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-26",
+   "status": "available"
+  },
+  {
+   "id": "yt_5-kM2mnW9Os",
+   "source": "youtube",
+   "date": "2026-12-26",
+   "time": "16:59",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "[하이라이트] 스트레이 키즈 (Stray Kids) - RUN IT [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=5-kM2mnW9Os",
+   "thumbnail": "https://i.ytimg.com/vi/5-kM2mnW9Os/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-26",
+   "status": "available"
+  },
+  {
+   "id": "yt_2yxr7w6wP5s",
+   "source": "youtube",
+   "date": "2026-12-26",
+   "time": "17:00",
+   "groups": [
+    "itzy"
+   ],
+   "category": "shorts",
+   "title": "#함은정 선배님 때문에 미쳐🖤🤍 #ITZY #MIDZY #YEJI #예지 #TARA #티아라 #너때문에미쳐 #shorts",
+   "url": "https://www.youtube.com/watch?v=2yxr7w6wP5s",
+   "thumbnail": "https://i.ytimg.com/vi/2yxr7w6wP5s/mqdefault.jpg",
+   "channel": "ITZY",
+   "upload_date": "2026-12-26",
+   "status": "available"
+  },
+  {
+   "id": "yt_F1sNOYXCu68",
+   "source": "youtube",
+   "date": "2026-12-26",
+   "time": "17:00",
+   "groups": [
+    "nexz"
+   ],
+   "category": "shorts",
+   "title": "@LESSERAFIM_official #LE_SSERAFIM #HUHYUNJIN #KAZUHA 님과 쏘씬 쏘씬 🥫 | #TOMOYA #HARU",
+   "url": "https://www.youtube.com/watch?v=F1sNOYXCu68",
+   "thumbnail": "https://i.ytimg.com/vi/F1sNOYXCu68/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-26",
+   "status": "available"
+  },
+  {
+   "id": "yt_WAlNuoIy9uw",
+   "source": "youtube",
+   "date": "2026-12-26",
+   "time": "17:00",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "[하이라이트] 신승훈X성시경 - Silver Bells (성시경 CAM) [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=WAlNuoIy9uw",
+   "thumbnail": "https://i.ytimg.com/vi/WAlNuoIy9uw/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-26",
+   "status": "available"
+  },
+  {
+   "id": "yt_RxSUV00LgoM",
+   "source": "youtube",
+   "date": "2026-12-26",
+   "time": "17:00",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "[하이라이트] 신승훈X성시경 - Silver Bells (신승훈 CAM) [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=RxSUV00LgoM",
+   "thumbnail": "https://i.ytimg.com/vi/RxSUV00LgoM/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-26",
+   "status": "available"
+  },
+  {
+   "id": "yt_Yq4I3W1IPc0",
+   "source": "youtube",
+   "date": "2026-12-26",
+   "time": "17:01",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "[하이라이트] 로이킴 - 청혼 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=Yq4I3W1IPc0",
+   "thumbnail": "https://i.ytimg.com/vi/Yq4I3W1IPc0/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-26",
+   "status": "available"
+  },
+  {
+   "id": "yt_58wri7tlkx0",
+   "source": "youtube",
+   "date": "2026-12-26",
+   "time": "17:01",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "[하이라이트] 승민 - 차마... [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=58wri7tlkx0",
+   "thumbnail": "https://i.ytimg.com/vi/58wri7tlkx0/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-26",
+   "status": "available"
+  },
+  {
+   "id": "yt_EBXHW-5beJE",
+   "source": "youtube",
+   "date": "2026-12-26",
+   "time": "17:01",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "[하이라이트] 이영지 - HUG (Prod. by Slom) [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=EBXHW-5beJE",
+   "thumbnail": "https://i.ytimg.com/vi/EBXHW-5beJE/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-26",
+   "status": "available"
+  },
+  {
+   "id": "yt_1C2iQJ6rH3o",
+   "source": "youtube",
+   "date": "2026-12-26",
+   "time": "17:02",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "[하이라이트] 신승훈 - 처음 그 느낌처럼 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=1C2iQJ6rH3o",
+   "thumbnail": "https://i.ytimg.com/vi/1C2iQJ6rH3o/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-26",
+   "status": "available"
+  },
+  {
+   "id": "yt_72xAENf-6IQ",
+   "source": "youtube",
+   "date": "2026-12-26",
+   "time": "17:02",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "[하이라이트] 지창욱 - 숫자 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=72xAENf-6IQ",
+   "thumbnail": "https://i.ytimg.com/vi/72xAENf-6IQ/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-26",
+   "status": "available"
+  },
+  {
+   "id": "yt_JKwqbLLe4UQ",
+   "source": "youtube",
+   "date": "2026-12-26",
+   "time": "17:02",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "[하이라이트] 신승훈 - 엄마야 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=JKwqbLLe4UQ",
+   "thumbnail": "https://i.ytimg.com/vi/JKwqbLLe4UQ/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-26",
+   "status": "available"
+  },
+  {
+   "id": "yt_stt1ASQZ2Xs",
+   "source": "youtube",
+   "date": "2026-12-26",
+   "time": "17:02",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "[하이라이트] 신승훈 - Endless Love [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=stt1ASQZ2Xs",
+   "thumbnail": "https://i.ytimg.com/vi/stt1ASQZ2Xs/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-26",
+   "status": "available"
+  },
+  {
+   "id": "yt_8uvEBYLb3BE",
+   "source": "youtube",
+   "date": "2026-12-26",
+   "time": "17:02",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "[하이라이트] 스트레이 키즈 (Stray Kids) - Winter Falls [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=8uvEBYLb3BE",
+   "thumbnail": "https://i.ytimg.com/vi/8uvEBYLb3BE/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-26",
+   "status": "available"
+  },
+  {
+   "id": "yt_FcJNAg0cb2s",
+   "source": "youtube",
+   "date": "2026-12-26",
+   "time": "17:03",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "[하이라이트] 규현X로이킴 - 눈의 꽃 (규현 CAM) [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=FcJNAg0cb2s",
+   "thumbnail": "https://i.ytimg.com/vi/FcJNAg0cb2s/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-26",
+   "status": "available"
+  },
+  {
+   "id": "yt_ZmjKi22M2x8",
+   "source": "youtube",
+   "date": "2026-12-26",
+   "time": "17:03",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "[하이라이트] 신승훈 - I Believe [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=ZmjKi22M2x8",
+   "thumbnail": "https://i.ytimg.com/vi/ZmjKi22M2x8/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-26",
+   "status": "available"
+  },
+  {
+   "id": "yt_S28r6OkUyX4",
+   "source": "youtube",
+   "date": "2026-12-26",
+   "time": "18:00",
+   "groups": [
+    "nexz"
+   ],
+   "category": "shorts",
+   "title": "「雪の星 (Yuki no Hoshi)」 Short Film HYUI Ver. | #HYUI",
+   "url": "https://www.youtube.com/watch?v=S28r6OkUyX4",
+   "thumbnail": "https://i.ytimg.com/vi/S28r6OkUyX4/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-26",
+   "status": "available"
+  },
+  {
+   "id": "yt_3pacgbHPLuI",
+   "source": "youtube",
+   "date": "2026-12-26",
+   "time": "18:59",
+   "groups": [
+    "straykids"
+   ],
+   "category": "other",
+   "title": "Seungmin SONG by 2 S#3 - 일종의 고백",
+   "url": "https://www.youtube.com/watch?v=3pacgbHPLuI",
+   "thumbnail": "https://i.ytimg.com/vi/3pacgbHPLuI/mqdefault.jpg",
+   "channel": "Stray Kids",
+   "upload_date": "2026-12-26",
+   "status": "available"
+  },
+  {
+   "id": "yt_eDHDJ3RWEww",
+   "source": "youtube",
+   "date": "2026-12-26",
+   "time": "19:00",
+   "groups": [
+    "nexz"
+   ],
+   "category": "other",
+   "title": "NEXZ 年末のタコパ🐙(연말 타코야키 파티) #1",
+   "url": "https://www.youtube.com/watch?v=eDHDJ3RWEww",
+   "thumbnail": "https://i.ytimg.com/vi/eDHDJ3RWEww/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-26",
+   "status": "available"
+  },
+  {
+   "id": "yt_Ve3s84e3YwM",
+   "source": "youtube",
+   "date": "2026-12-26",
+   "time": "20:09",
+   "groups": [
+    "itzy"
+   ],
+   "category": "shorts",
+   "title": "ᗷO ᑭᗴᗴᑭ ᗷO ᑭᗴᗴᑭ ‎٩₍ᐢ. ◞ . ᐢ₎۶ #ITZY #CHAERYEONG #TARA #JIYEON",
+   "url": "https://www.youtube.com/watch?v=Ve3s84e3YwM",
+   "thumbnail": "https://i.ytimg.com/vi/Ve3s84e3YwM/mqdefault.jpg",
+   "channel": "ITZY",
+   "upload_date": "2026-12-26",
+   "status": "available"
+  },
+  {
+   "id": "yt_5wVmqpbU_44",
+   "source": "youtube",
+   "date": "2026-12-26",
+   "time": "21:00",
+   "groups": [
+    "nexz"
+   ],
+   "category": "shorts",
+   "title": "Oooh | #TOMOYA",
+   "url": "https://www.youtube.com/watch?v=5wVmqpbU_44",
+   "thumbnail": "https://i.ytimg.com/vi/5wVmqpbU_44/mqdefault.jpg",
+   "channel": "NEXZ",
    "upload_date": "2026-12-26",
    "status": "available"
   },
