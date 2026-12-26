@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T07:59+08:00",
+ "updated_at": "2026-12-26T13:52+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -91355,6 +91355,38 @@
    "url": "https://www.youtube.com/watch?v=X9UTf3cqToY",
    "thumbnail": "https://i.ytimg.com/vi/X9UTf3cqToY/mqdefault.jpg",
    "channel": "SBSKPOP X INKIGAYO",
+   "upload_date": "2026-12-26",
+   "status": "available"
+  },
+  {
+   "id": "yt_94s08nZu_VM",
+   "source": "youtube",
+   "date": "2026-12-26",
+   "time": "11:00",
+   "groups": [
+    "day6"
+   ],
+   "category": "award",
+   "title": "[데식이들] 원필 x AAA 2026 비하인드",
+   "url": "https://www.youtube.com/watch?v=94s08nZu_VM",
+   "thumbnail": "https://i.ytimg.com/vi/94s08nZu_VM/mqdefault.jpg",
+   "channel": "DAY6",
+   "upload_date": "2026-12-26",
+   "status": "available"
+  },
+  {
+   "id": "yt_FQN5TUg7eZk",
+   "source": "youtube",
+   "date": "2026-12-26",
+   "time": "12:29",
+   "groups": [
+    "itzy"
+   ],
+   "category": "shorts",
+   "title": "Dancing ☃️⛄️ #ITZY #RYUJIN #YUNA #류진 #유나",
+   "url": "https://www.youtube.com/watch?v=FQN5TUg7eZk",
+   "thumbnail": "https://i.ytimg.com/vi/FQN5TUg7eZk/mqdefault.jpg",
+   "channel": "ITZY",
    "upload_date": "2026-12-26",
    "status": "available"
   },
