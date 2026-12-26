@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T21:02+08:00",
+ "updated_at": "2026-12-27T02:52+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -90116,8 +90116,16 @@
    "title": "2026 SBS 가요대전",
    "location": null,
    "url": null,
-   "videos": [],
-   "status": "scheduled"
+   "videos": [
+    {
+     "title": "있지 (ITZY) 2026 SBS 가요대전 (Supernatural + Motto)",
+     "url": "https://www.youtube.com/watch?v=_C7MXEOPrSA",
+     "thumbnail": "https://i.ytimg.com/vi/_C7MXEOPrSA/mqdefault.jpg",
+     "channel": "Rock Music",
+     "time": "10:08"
+    }
+   ],
+   "status": "available"
   },
   {
    "id": "sch_9980",
@@ -91359,6 +91367,21 @@
    "status": "available"
   },
   {
+   "id": "yt_1nI6Repa1Xo",
+   "source": "youtube_search",
+   "date": "2026-12-26",
+   "time": "09:52",
+   "groups": [
+    "twice"
+   ],
+   "category": "other",
+   "title": "트와이스 노래모음 BEST 46곡 💗 듣는 순간 기분 좋아지는 명곡 모음 | TWICE Best Songs Collection",
+   "url": "https://www.youtube.com/watch?v=1nI6Repa1Xo",
+   "thumbnail": "https://i.ytimg.com/vi/1nI6Repa1Xo/mqdefault.jpg",
+   "channel": "소울뮤직TV",
+   "status": "available"
+  },
+  {
    "id": "yt_94s08nZu_VM",
    "source": "youtube",
    "date": "2026-12-26",
@@ -91724,6 +91747,21 @@
    "thumbnail": "https://i.ytimg.com/vi/eDHDJ3RWEww/mqdefault.jpg",
    "channel": "NEXZ",
    "upload_date": "2026-12-26",
+   "status": "available"
+  },
+  {
+   "id": "yt_-XU5wQY0d14",
+   "source": "youtube_search",
+   "date": "2026-12-26",
+   "time": "19:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "variety",
+   "title": "[K-POP IN PUBLIC] [ONE TAKE] TWICE (트와이스) – Feel Special dance cover by LUMINANCE",
+   "url": "https://www.youtube.com/watch?v=-XU5wQY0d14",
+   "thumbnail": "https://i.ytimg.com/vi/-XU5wQY0d14/mqdefault.jpg",
+   "channel": "LUMINANCE",
    "status": "available"
   },
   {
