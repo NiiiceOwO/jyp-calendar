@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T07:40+08:00",
+ "updated_at": "2026-12-27T13:45+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -91850,6 +91850,38 @@
    "url": null,
    "videos": [],
    "status": "scheduled"
+  },
+  {
+   "id": "yt_PyFrht8bFJE",
+   "source": "youtube",
+   "date": "2026-12-27",
+   "time": "11:00",
+   "groups": [
+    "straykids"
+   ],
+   "category": "variety",
+   "title": "또 어떤 날에는 나를 좀 안아줬으면  | 일종의 이별 Cover by #승민  #StrayKids #SONGby #송바이",
+   "url": "https://www.youtube.com/watch?v=PyFrht8bFJE",
+   "thumbnail": "https://i.ytimg.com/vi/PyFrht8bFJE/mqdefault.jpg",
+   "channel": "Stray Kids",
+   "upload_date": "2026-12-27",
+   "status": "available"
+  },
+  {
+   "id": "yt_jhX2YJIkYnU",
+   "source": "youtube",
+   "date": "2026-12-27",
+   "time": "11:58",
+   "groups": [
+    "straykids"
+   ],
+   "category": "dance",
+   "title": "#아이엔 의 #FOR_EVER Challenge #승민 #SKZ_PLAYER",
+   "url": "https://www.youtube.com/watch?v=jhX2YJIkYnU",
+   "thumbnail": "https://i.ytimg.com/vi/jhX2YJIkYnU/mqdefault.jpg",
+   "channel": "Stray Kids",
+   "upload_date": "2026-12-27",
+   "status": "available"
   },
   {
    "id": "sch_8861",
