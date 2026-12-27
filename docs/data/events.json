@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T02:53+08:00",
+ "updated_at": "2026-12-28T07:54+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -91896,6 +91896,7 @@
    "url": "https://www.youtube.com/watch?v=fCkdNVcAPvo",
    "thumbnail": "https://i.ytimg.com/vi/fCkdNVcAPvo/mqdefault.jpg",
    "channel": "스타뉴스 STARNEWS",
+   "upload_date": "2026-12-27",
    "status": "available"
   },
   {
@@ -91911,6 +91912,7 @@
    "url": "https://www.youtube.com/watch?v=TeSd_3OIXS8",
    "thumbnail": "https://i.ytimg.com/vi/TeSd_3OIXS8/mqdefault.jpg",
    "channel": "サバンナ森本チャンネル",
+   "upload_date": "2026-12-27",
    "status": "available"
   },
   {
