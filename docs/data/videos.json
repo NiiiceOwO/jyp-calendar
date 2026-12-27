@@ -1,5 +1,20 @@
 [
  {
+  "id": "yt_YL5A5aVhqpc",
+  "source": "youtube",
+  "date": "2026-12-28",
+  "time": "00:23",
+  "groups": [
+   "nmixx"
+  ],
+  "category": "variety",
+  "title": "수배라 #17 엔써가 함께해 줘야만 보낼 수 있는 해피배이데이",
+  "url": "https://www.youtube.com/watch?v=YL5A5aVhqpc",
+  "thumbnail": "https://i.ytimg.com/vi/YL5A5aVhqpc/mqdefault.jpg",
+  "channel": "NMIXX",
+  "upload_date": "2026-12-28"
+ },
+ {
   "id": "yt_ToDtSuYZQzo",
   "source": "youtube",
   "date": "2026-12-27",
@@ -60,6 +75,34 @@
   "upload_date": "2026-12-27"
  },
  {
+  "id": "yt_TeSd_3OIXS8",
+  "source": "youtube_search",
+  "date": "2026-12-27",
+  "time": "16:00",
+  "groups": [
+   "day6"
+  ],
+  "category": "other",
+  "title": "アフリカ・ケニア旅【DAY6】",
+  "url": "https://www.youtube.com/watch?v=TeSd_3OIXS8",
+  "thumbnail": "https://i.ytimg.com/vi/TeSd_3OIXS8/mqdefault.jpg",
+  "channel": "サバンナ森本チャンネル"
+ },
+ {
+  "id": "yt_fCkdNVcAPvo",
+  "source": "youtube_search",
+  "date": "2026-12-27",
+  "time": "13:20",
+  "groups": [
+   "nexz"
+  ],
+  "category": "variety",
+  "title": "[#AAA2026] NEXZ(넥스지)| Backstage Interview",
+  "url": "https://www.youtube.com/watch?v=fCkdNVcAPvo",
+  "thumbnail": "https://i.ytimg.com/vi/fCkdNVcAPvo/mqdefault.jpg",
+  "channel": "스타뉴스 STARNEWS"
+ },
+ {
   "id": "yt_jhX2YJIkYnU",
   "source": "youtube",
   "date": "2026-12-27",
@@ -83,7 +126,7 @@
    "straykids"
   ],
   "category": "variety",
-  "title": "또 어떤 날에는 나를 좀 안아줬으면  | 일종의 이별 Cover by #승민  #StrayKids #SONGby #송바이",
+  "title": "또 어떤 날에는 나를 좀 안아줬으면  | 일종의 고백 Cover by #승민  #StrayKids #SONGby #송바이",
   "url": "https://www.youtube.com/watch?v=PyFrht8bFJE",
   "thumbnail": "https://i.ytimg.com/vi/PyFrht8bFJE/mqdefault.jpg",
   "channel": "Stray Kids",

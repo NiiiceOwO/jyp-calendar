@@ -1,15 +1,15 @@
 {
+ "UCtmqiS_54E4CgpEt9pNX9Rw": {
+  "title": "스타뉴스 STARNEWS",
+  "subs": 358000,
+  "count": 11,
+  "last_seen": "2026-12-27"
+ },
  "UCkPp7PMd1sOcsJCq8_3-1fw": {
   "title": "뉴스엔·Newsen",
   "subs": 1170000,
   "count": 10,
   "last_seen": "2026-12-16"
- },
- "UCtmqiS_54E4CgpEt9pNX9Rw": {
-  "title": "스타뉴스 STARNEWS",
-  "subs": 356000,
-  "count": 10,
-  "last_seen": "2026-12-21"
  },
  "UC1reoal0esOCQkomB97e9wQ": {
   "title": "디스패치 / Dispatch",
@@ -322,5 +322,11 @@
   "subs": 641000,
   "count": 1,
   "last_seen": "2026-12-26"
+ },
+ "UCl_2lY1kI-6p9DO5-94RJ5A": {
+  "title": "サバンナ森本チャンネル",
+  "subs": 280000,
+  "count": 1,
+  "last_seen": "2026-12-27"
  }
 }
