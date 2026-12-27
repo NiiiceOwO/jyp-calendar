@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T13:45+08:00",
+ "updated_at": "2026-12-27T21:16+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -91880,6 +91880,70 @@
    "url": "https://www.youtube.com/watch?v=jhX2YJIkYnU",
    "thumbnail": "https://i.ytimg.com/vi/jhX2YJIkYnU/mqdefault.jpg",
    "channel": "Stray Kids",
+   "upload_date": "2026-12-27",
+   "status": "available"
+  },
+  {
+   "id": "yt_MGAXRrCBgh4",
+   "source": "youtube",
+   "date": "2026-12-27",
+   "time": "18:00",
+   "groups": [
+    "xdh"
+   ],
+   "category": "concert",
+   "title": "Slashhh! + Spoiler!!! | Xdinary Heroes Concert 〈IMPULSE〉",
+   "url": "https://www.youtube.com/watch?v=MGAXRrCBgh4",
+   "thumbnail": "https://i.ytimg.com/vi/MGAXRrCBgh4/mqdefault.jpg",
+   "channel": "Xdinary Heroes",
+   "upload_date": "2026-12-27",
+   "status": "available"
+  },
+  {
+   "id": "yt_sqsid2ObSws",
+   "source": "youtube",
+   "date": "2026-12-27",
+   "time": "18:00",
+   "groups": [
+    "nexz"
+   ],
+   "category": "shorts",
+   "title": "「雪の星 (Yuki no Hoshi)」  Short Film SEITA Ver. | #SEITA",
+   "url": "https://www.youtube.com/watch?v=sqsid2ObSws",
+   "thumbnail": "https://i.ytimg.com/vi/sqsid2ObSws/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-27",
+   "status": "available"
+  },
+  {
+   "id": "yt_d7Vzwril9fQ",
+   "source": "youtube",
+   "date": "2026-12-27",
+   "time": "19:00",
+   "groups": [
+    "straykids"
+   ],
+   "category": "other",
+   "title": "[PLAYLIST] 너 새해 첫곡 뭐 들을 거야? 난 스키즈의 행운 플레이리스트🍀 | Stray Kids",
+   "url": "https://www.youtube.com/watch?v=d7Vzwril9fQ",
+   "thumbnail": "https://i.ytimg.com/vi/d7Vzwril9fQ/mqdefault.jpg",
+   "channel": "Stray Kids",
+   "upload_date": "2026-12-27",
+   "status": "available"
+  },
+  {
+   "id": "yt_ToDtSuYZQzo",
+   "source": "youtube",
+   "date": "2026-12-27",
+   "time": "19:49",
+   "groups": [
+    "itzy"
+   ],
+   "category": "shorts",
+   "title": "Be my baby🦊💗 #ITZY #CHAERYEONG #채령 #Bemybaby",
+   "url": "https://www.youtube.com/watch?v=ToDtSuYZQzo",
+   "thumbnail": "https://i.ytimg.com/vi/ToDtSuYZQzo/mqdefault.jpg",
+   "channel": "ITZY",
    "upload_date": "2026-12-27",
    "status": "available"
   },
