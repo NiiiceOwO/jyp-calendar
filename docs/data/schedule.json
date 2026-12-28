@@ -3068,6 +3068,23 @@
   "url": null
  },
  {
+  "id": "sch_9986",
+  "source": "official_schedule",
+  "date": "2027-01-02",
+  "time": null,
+  "groups": [
+   "day6"
+  ],
+  "members": [
+   "Young K"
+  ],
+  "category": "variety",
+  "official_category": "SHOW",
+  "title": "tvN 놀라운 토요일 (Young K)",
+  "location": null,
+  "url": null
+ },
+ {
   "id": "sch_9906",
   "source": "official_schedule",
   "date": "2027-01-03",

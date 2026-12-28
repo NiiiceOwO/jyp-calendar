@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T07:54+08:00",
+ "updated_at": "2026-12-28T14:31+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -91831,8 +91831,16 @@
    "title": "CHAERYEONG <Lovesick> MEET & CALL EVENT",
    "location": null,
    "url": null,
-   "videos": [],
-   "status": "scheduled"
+   "videos": [
+    {
+     "title": "ITZY 3RD WORLD TOUR 'TUNNEL VISION' in SEOUL DVD & BLU-RAY PREVIEW",
+     "url": "https://www.youtube.com/watch?v=c4fkX-laAZU",
+     "thumbnail": "https://i.ytimg.com/vi/c4fkX-laAZU/mqdefault.jpg",
+     "channel": "ITZY",
+     "time": "12:29"
+    }
+   ],
+   "status": "available"
   },
   {
    "id": "sch_9780",
@@ -92011,6 +92019,22 @@
    "url": "https://www.youtube.com/watch?v=YL5A5aVhqpc",
    "thumbnail": "https://i.ytimg.com/vi/YL5A5aVhqpc/mqdefault.jpg",
    "channel": "NMIXX",
+   "upload_date": "2026-12-28",
+   "status": "available"
+  },
+  {
+   "id": "yt_B2FT0ZBzvPk",
+   "source": "youtube",
+   "date": "2026-12-28",
+   "time": "11:00",
+   "groups": [
+    "xdh"
+   ],
+   "category": "variety",
+   "title": "[XH’s Rock The World 4] Ep. 2 HIGHLIGHT 막둥즈표 인간 탈수기",
+   "url": "https://www.youtube.com/watch?v=B2FT0ZBzvPk",
+   "thumbnail": "https://i.ytimg.com/vi/B2FT0ZBzvPk/mqdefault.jpg",
+   "channel": "Xdinary Heroes",
    "upload_date": "2026-12-28",
    "status": "available"
   },
@@ -92202,6 +92226,25 @@
    "category": "fansign",
    "official_category": "EVENT",
    "title": "CHAERYEONG <Lovesick> FANSIGN & SPECIAL & VIDEO CALL EVENT in BEIJING",
+   "location": null,
+   "url": null,
+   "videos": [],
+   "status": "scheduled"
+  },
+  {
+   "id": "sch_9986",
+   "source": "official_schedule",
+   "date": "2027-01-02",
+   "time": null,
+   "groups": [
+    "day6"
+   ],
+   "members": [
+    "Young K"
+   ],
+   "category": "variety",
+   "official_category": "SHOW",
+   "title": "tvN 놀라운 토요일 (Young K)",
    "location": null,
    "url": null,
    "videos": [],
