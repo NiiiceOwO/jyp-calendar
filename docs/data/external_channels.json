@@ -14,8 +14,8 @@
  "UC1reoal0esOCQkomB97e9wQ": {
   "title": "디스패치 / Dispatch",
   "subs": 2160000,
-  "count": 9,
-  "last_seen": "2026-12-21"
+  "count": 10,
+  "last_seen": "2026-12-28"
  },
  "UC8yPhlmo-4MY5ZfF-cw3JRg": {
   "title": "Rock Music",
@@ -47,17 +47,17 @@
   "count": 5,
   "last_seen": "2026-12-25"
  },
+ "UCNqYjnMpobXQLva3Wk_Qx6w": {
+  "title": "onemidenvy",
+  "subs": 118000,
+  "count": 5,
+  "last_seen": "2026-12-28"
+ },
  "UCS7W22-coWXOmlyN97S2pvg": {
   "title": "Spinel CAM",
   "subs": 902000,
   "count": 4,
   "last_seen": "2026-12-18"
- },
- "UCNqYjnMpobXQLva3Wk_Qx6w": {
-  "title": "onemidenvy",
-  "subs": 117000,
-  "count": 4,
-  "last_seen": "2026-12-24"
  },
  "UCO3vxRqjGpz4KE-elUBhdhQ": {
   "title": "예목(짱목)",
@@ -328,5 +328,11 @@
   "subs": 280000,
   "count": 1,
   "last_seen": "2026-12-27"
+ },
+ "UCqKNMJ5s_vsf7WkesdBrvQA": {
+  "title": "IS:SUE",
+  "subs": 252000,
+  "count": 1,
+  "last_seen": "2026-12-28"
  }
 }

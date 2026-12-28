@@ -1229,6 +1229,19 @@
   "__typename": "Schedule"
  },
  {
+  "id": "9964",
+  "slug": "2nliy67pdd",
+  "title": "ITZY?ITZY! EP 282 (Youtube)",
+  "body": "ITZY?ITZY! EP 282 (Youtube)",
+  "category": "SHOW",
+  "isAllDay": true,
+  "scheduledAt": "2026-12-29T00:00:00+09:00",
+  "scheduledDate": "2026-12-29",
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
   "id": "9925",
   "slug": "exnztei3e2",
   "title": "2026 MBC 가요대제전",
