@@ -2912,6 +2912,23 @@
   "url": null
  },
  {
+  "id": "sch_9988",
+  "source": "official_schedule",
+  "date": "2026-12-29",
+  "time": "19:50",
+  "groups": [
+   "nmixx"
+  ],
+  "members": [
+   "해원"
+  ],
+  "category": "music_show",
+  "official_category": "SHOW",
+  "title": "2026 MBC 방송연예대상",
+  "location": null,
+  "url": null
+ },
+ {
   "id": "sch_9933",
   "source": "official_schedule",
   "date": "2026-12-30",

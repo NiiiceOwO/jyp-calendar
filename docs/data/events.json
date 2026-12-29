@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T10:57+08:00",
+ "updated_at": "2026-12-29T20:33+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -92273,6 +92273,193 @@
    "category": "variety",
    "official_category": "SHOW",
    "title": "ITZY?ITZY! EP 282 (Youtube)",
+   "location": null,
+   "url": null,
+   "videos": [
+    {
+     "title": "[ITZY? ITZY!] EP 282 | 2027 Season’s Greetings",
+     "url": "https://www.youtube.com/watch?v=rtYj6cZE6ww",
+     "thumbnail": "https://i.ytimg.com/vi/rtYj6cZE6ww/mqdefault.jpg",
+     "channel": "ITZY",
+     "time": "16:59"
+    }
+   ],
+   "status": "available"
+  },
+  {
+   "id": "yt_aSYoEuWTqqc",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "12:00",
+   "groups": [
+    "straykids"
+   ],
+   "category": "dance",
+   "title": "#한로로 님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @hanroro6055",
+   "url": "https://www.youtube.com/watch?v=aSYoEuWTqqc",
+   "thumbnail": "https://i.ytimg.com/vi/aSYoEuWTqqc/mqdefault.jpg",
+   "channel": "Stray Kids",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_5MigXpFAEyU",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "14:00",
+   "groups": [
+    "straykids"
+   ],
+   "category": "shorts",
+   "title": "거북이 왈 토끼 왈 #StrayKids #스트레이키즈 #리노 #LeeKnow #아이엔 #I_N #YouMakeStrayKidsStay",
+   "url": "https://www.youtube.com/watch?v=5MigXpFAEyU",
+   "thumbnail": "https://i.ytimg.com/vi/5MigXpFAEyU/mqdefault.jpg",
+   "channel": "Stray Kids",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_97-HCjt9e2I",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "17:00",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "shorts",
+   "title": "𝐖𝐚𝐬𝐭𝐞 𝐌𝐲 𝐓𝐢𝐦𝐞 𝐛𝐲 𝐋𝐈𝐋𝐘 #NMIXX #엔믹스 #릴리 #LILY",
+   "url": "https://www.youtube.com/watch?v=97-HCjt9e2I",
+   "thumbnail": "https://i.ytimg.com/vi/97-HCjt9e2I/mqdefault.jpg",
+   "channel": "NMIXX",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_yB9sQZpsq0w",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "17:00",
+   "groups": [
+    "day6"
+   ],
+   "category": "concert",
+   "title": "Young K Solo Tour ＜YOUNGEST＞ in TAIPEI Behind",
+   "url": "https://www.youtube.com/watch?v=yB9sQZpsq0w",
+   "thumbnail": "https://i.ytimg.com/vi/yB9sQZpsq0w/mqdefault.jpg",
+   "channel": "DAY6",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_72cWfQ3aJLs",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "18:00",
+   "groups": [
+    "xdh"
+   ],
+   "category": "concert",
+   "title": "Money On My Mind + Rise High Rise | Xdinary Heroes Concert 〈IMPULSE〉",
+   "url": "https://www.youtube.com/watch?v=72cWfQ3aJLs",
+   "thumbnail": "https://i.ytimg.com/vi/72cWfQ3aJLs/mqdefault.jpg",
+   "channel": "Xdinary Heroes",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_GQM5BlTPjU0",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "18:00",
+   "groups": [
+    "nexz"
+   ],
+   "category": "shorts",
+   "title": "「雪の星 (Yuki no Hoshi)」 Short Film TOMOYA Ver. | #TOMOYA",
+   "url": "https://www.youtube.com/watch?v=GQM5BlTPjU0",
+   "thumbnail": "https://i.ytimg.com/vi/GQM5BlTPjU0/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_tZcwR1jzPSw",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "18:30",
+   "groups": [
+    "itzy"
+   ],
+   "category": "shorts",
+   "title": "아무튼 환장의 호흡 “옞트와 랴트” #ITZY #YEJI #예지 #LIA #리아 #MIDZY #shorts",
+   "url": "https://www.youtube.com/watch?v=tZcwR1jzPSw",
+   "thumbnail": "https://i.ytimg.com/vi/tZcwR1jzPSw/mqdefault.jpg",
+   "channel": "ITZY",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_s3pQZ-eElkM",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "18:45",
+   "groups": [
+    "itzy"
+   ],
+   "category": "shorts",
+   "title": "본편보다 더 환장하는 있지네 NG컷 모음.zip #ITZY #MIDZY #shorts",
+   "url": "https://www.youtube.com/watch?v=s3pQZ-eElkM",
+   "thumbnail": "https://i.ytimg.com/vi/s3pQZ-eElkM/mqdefault.jpg",
+   "channel": "ITZY",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_2c8Go8-xHM0",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "18:48",
+   "groups": [
+    "twice"
+   ],
+   "category": "anniversary",
+   "title": "💜 HAPPY SANA DAY 💜",
+   "url": "https://www.youtube.com/watch?v=2c8Go8-xHM0",
+   "thumbnail": "https://i.ytimg.com/vi/2c8Go8-xHM0/mqdefault.jpg",
+   "channel": "TWICE",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_7r32vOE-c9A",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "19:00",
+   "groups": [
+    "straykids"
+   ],
+   "category": "behind",
+   "title": "[SKZ VLOG] Seungmin : Mini's minilog 10",
+   "url": "https://www.youtube.com/watch?v=7r32vOE-c9A",
+   "thumbnail": "https://i.ytimg.com/vi/7r32vOE-c9A/mqdefault.jpg",
+   "channel": "Stray Kids",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "sch_9988",
+   "source": "official_schedule",
+   "date": "2026-12-29",
+   "time": "19:50",
+   "groups": [
+    "nmixx"
+   ],
+   "members": [
+    "해원"
+   ],
+   "category": "music_show",
+   "official_category": "SHOW",
+   "title": "2026 MBC 방송연예대상",
    "location": null,
    "url": null,
    "videos": [],

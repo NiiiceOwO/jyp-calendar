@@ -450,6 +450,24 @@
   "__typename": "Schedule"
  },
  {
+  "id": "9988",
+  "slug": "yw75okp4fs",
+  "title": "2026 MBC 방송연예대상",
+  "body": "2026 MBC 방송연예대상",
+  "category": "SHOW",
+  "isAllDay": false,
+  "scheduledAt": "2026-12-29T20:50:00+09:00",
+  "scheduledDate": null,
+  "location": null,
+  "artists": [
+   {
+    "name": "해원",
+    "__typename": "Artist"
+   }
+  ],
+  "__typename": "Schedule"
+ },
+ {
   "id": "9974",
   "slug": "x3w366nmpg",
   "title": "MBC 2026 가요대제전",
