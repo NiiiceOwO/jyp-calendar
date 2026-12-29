@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T20:33+08:00",
+ "updated_at": "2026-12-30T05:13+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -92383,6 +92383,51 @@
    "status": "available"
   },
   {
+   "id": "yt_o3NNFR-BgF0",
+   "source": "youtube_search",
+   "date": "2026-12-29",
+   "time": "18:00",
+   "groups": [
+    "itzy"
+   ],
+   "category": "award",
+   "title": "[2026 가요대전 30th 4K] 있지 채령 'Supernatural + Motto' (ITZY CHAERYEONG FanCam) @SBS GayoDaejeon 261225",
+   "url": "https://www.youtube.com/watch?v=o3NNFR-BgF0",
+   "thumbnail": "https://i.ytimg.com/vi/o3NNFR-BgF0/mqdefault.jpg",
+   "channel": "SBSKPOP ZOOM",
+   "status": "available"
+  },
+  {
+   "id": "yt_23bsih-TlaE",
+   "source": "youtube_search",
+   "date": "2026-12-29",
+   "time": "18:00",
+   "groups": [
+    "itzy"
+   ],
+   "category": "award",
+   "title": "[2026 가요대전 30th 4K] 있지 리아 'Supernatural + Motto' (ITZY LIA FanCam) @SBS GayoDaejeon 261225",
+   "url": "https://www.youtube.com/watch?v=23bsih-TlaE",
+   "thumbnail": "https://i.ytimg.com/vi/23bsih-TlaE/mqdefault.jpg",
+   "channel": "SBSKPOP ZOOM",
+   "status": "available"
+  },
+  {
+   "id": "yt_Hjc9oDhfD6w",
+   "source": "youtube_search",
+   "date": "2026-12-29",
+   "time": "18:00",
+   "groups": [
+    "itzy"
+   ],
+   "category": "award",
+   "title": "[2026 가요대전 30th 4K] 있지 류진 'Supernatural + Motto' (ITZY RYUJIN FanCam) @SBS GayoDaejeon 261225",
+   "url": "https://www.youtube.com/watch?v=Hjc9oDhfD6w",
+   "thumbnail": "https://i.ytimg.com/vi/Hjc9oDhfD6w/mqdefault.jpg",
+   "channel": "SBSKPOP ZOOM",
+   "status": "available"
+  },
+  {
    "id": "yt_tZcwR1jzPSw",
    "source": "youtube",
    "date": "2026-12-29",
@@ -92466,6 +92511,613 @@
    "status": "scheduled"
   },
   {
+   "id": "yt_KZk-f1441jw",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "20:45",
+   "groups": [
+    "twice"
+   ],
+   "category": "music_show",
+   "title": "나연 (TWICE) - POP! + BABY ANGEL [2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN DAY1] | KBS 261229 방송",
+   "url": "https://www.youtube.com/watch?v=KZk-f1441jw",
+   "thumbnail": "https://i.ytimg.com/vi/KZk-f1441jw/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_Po_BRA4pJFY",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "20:58",
+   "groups": [
+    "straykids"
+   ],
+   "category": "shorts",
+   "title": "𝗱𝗼𝗶𝗻' 𝘁𝗵𝗶𝘀 𝗳𝗼𝗿 𝘆𝗼𝘂 #StrayKids #스트레이키즈 #리노 #LeeKnow #YouMakeStrayKidsStay",
+   "url": "https://www.youtube.com/watch?v=Po_BRA4pJFY",
+   "thumbnail": "https://i.ytimg.com/vi/Po_BRA4pJFY/mqdefault.jpg",
+   "channel": "Stray Kids",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_swCmJHXvLio",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "21:30",
+   "groups": [
+    "twice"
+   ],
+   "category": "anniversary",
+   "title": "HAPPY BIRTHDAY TO ME💜 #TWICE #트와이스 #SANA #사나",
+   "url": "https://www.youtube.com/watch?v=swCmJHXvLio",
+   "thumbnail": "https://i.ytimg.com/vi/swCmJHXvLio/mqdefault.jpg",
+   "channel": "TWICE",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_ZXbVabE0MmA",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "21:38",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "성시경 신곡 나왔다 연말엔 이 노래 듣자...💖 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=ZXbVabE0MmA",
+   "thumbnail": "https://i.ytimg.com/vi/ZXbVabE0MmA/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_dg915CYmNv0",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "21:38",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "올해 나이 271세 모차르트 더 시즌즈 출연 ㄷㄷ [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=dg915CYmNv0",
+   "thumbnail": "https://i.ytimg.com/vi/dg915CYmNv0/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt__46jdZczp44",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "21:38",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "아 외로워~ 고막남친 역대급 오프닝 ㅋㅋ [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=_46jdZczp44",
+   "thumbnail": "https://i.ytimg.com/vi/_46jdZczp44/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_HvWXq96TUiU",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "21:38",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "로이킴 시스루 의상에 눈 둘 곳 잃은 성시경ㅋㅋㅋ [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=HvWXq96TUiU",
+   "thumbnail": "https://i.ytimg.com/vi/HvWXq96TUiU/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_JjkX02iOkJ4",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "21:38",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "로이킴이 무릎 꿇으면서 결혼해달라는데 어떡하지🌹 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=JjkX02iOkJ4",
+   "thumbnail": "https://i.ytimg.com/vi/JjkX02iOkJ4/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_hcVLy-vaUi0",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "21:47",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "뮤지컬 모차르트 당장 예매 각 왜 나를 사랑하지 않나요 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=hcVLy-vaUi0",
+   "thumbnail": "https://i.ytimg.com/vi/hcVLy-vaUi0/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_mJczwIFIzIs",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "21:47",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "발라드 왕자 로이킴 ㅎㄷㄷ한 춤 실력 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=mJczwIFIzIs",
+   "thumbnail": "https://i.ytimg.com/vi/mJczwIFIzIs/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_iU-TGbr7-OE",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "21:48",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "규현 vs 성시경 눈물나는 외로움 배틀 ㅠㅋㅋㅋ [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=iU-TGbr7-OE",
+   "thumbnail": "https://i.ytimg.com/vi/iU-TGbr7-OE/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_-Eoe5uV1LWE",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "21:50",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "썰매 타고 등장하는 영지 소녀 라이브 미쳤다 ㄷㄷ [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=-Eoe5uV1LWE",
+   "thumbnail": "https://i.ytimg.com/vi/-Eoe5uV1LWE/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_TCMT8ZajoSY",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "21:53",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "운전면허 딴 영지 소녀 시험 10수 비하인드ㅠㅋㅋ [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=TCMT8ZajoSY",
+   "thumbnail": "https://i.ytimg.com/vi/TCMT8ZajoSY/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_2OijqO48OB4",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "22:08",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "02년생 이영지가 본 동결건조 79년생 성시경 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=2OijqO48OB4",
+   "thumbnail": "https://i.ytimg.com/vi/2OijqO48OB4/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_Ci2wNziFG3M",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "22:08",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "이영지가 본 성시경 = 가요계 대마왕ㅋㅋㅋ [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=Ci2wNziFG3M",
+   "thumbnail": "https://i.ytimg.com/vi/Ci2wNziFG3M/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_nnouPBT3kvQ",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "22:08",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "이영지가 외로운 순간은? [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=nnouPBT3kvQ",
+   "thumbnail": "https://i.ytimg.com/vi/nnouPBT3kvQ/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_eSI7jQd2StQ",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "22:09",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "외로우면 춤춘다는 이영지 즉흥 댄스 👮🏻‍♂️ [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=eSI7jQd2StQ",
+   "thumbnail": "https://i.ytimg.com/vi/eSI7jQd2StQ/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_WTUnyVfU2-c",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "22:11",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "대낮 MC 이영지 vs 심야 MC 성시경ㅋㅋㅋ [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=WTUnyVfU2-c",
+   "thumbnail": "https://i.ytimg.com/vi/WTUnyVfU2-c/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_RVS80rSiv1o",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "22:14",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "월드클래스 고막남친 스트레이 키즈 - RUN IT [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=RVS80rSiv1o",
+   "thumbnail": "https://i.ytimg.com/vi/RVS80rSiv1o/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_3M6B_-7KRHE",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "22:14",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "성시경 x 이영지 White Christmas 이거지🎄 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=3M6B_-7KRHE",
+   "thumbnail": "https://i.ytimg.com/vi/3M6B_-7KRHE/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_6okNpvb19EA",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "22:14",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "스키즈 승민 쓸데없는 소리 레전드 ㅠㅋㅋ [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=6okNpvb19EA",
+   "thumbnail": "https://i.ytimg.com/vi/6okNpvb19EA/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_yCeMPHWm9kE",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "22:17",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "스키즈 창빈이 제일 외로울 때 = 롤 솔랭 돌릴 때ㅠㅋㅋㅋ [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=yCeMPHWm9kE",
+   "thumbnail": "https://i.ytimg.com/vi/yCeMPHWm9kE/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_vFblWt1cZfM",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "22:18",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "선배님 앞에서 부르는 스키즈 승민 - 차마 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=vFblWt1cZfM",
+   "thumbnail": "https://i.ytimg.com/vi/vFblWt1cZfM/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_3hRbQ_oDuOM",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "22:23",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "지창욱 - 혼자 남은 밤 배우가 이렇게 잘 불러도 됨? [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=3hRbQ_oDuOM",
+   "thumbnail": "https://i.ytimg.com/vi/3hRbQ_oDuOM/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_y6md7AO-c-w",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "22:23",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "지창욱 씨는 언제 외로움을 느끼시나요? [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=y6md7AO-c-w",
+   "thumbnail": "https://i.ytimg.com/vi/y6md7AO-c-w/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_3BaXN0gVHi4",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "22:23",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "노래도 잘 부르는 지창욱 미남의 축복이 끝이 없네💕 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=3BaXN0gVHi4",
+   "thumbnail": "https://i.ytimg.com/vi/3BaXN0gVHi4/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_xZz5wubCXAE",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "22:23",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "스키즈 - Winter Falls 올겨울은 이거다 ❄ [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=xZz5wubCXAE",
+   "thumbnail": "https://i.ytimg.com/vi/xZz5wubCXAE/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_j4jh8hMuOjs",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "22:23",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "배우 지창욱 등장 관객 반응 = 내 반응 ㅋㅋㅋ [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=j4jh8hMuOjs",
+   "thumbnail": "https://i.ytimg.com/vi/j4jh8hMuOjs/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_OCsP7WYZKqg",
+   "source": "youtube_search",
+   "date": "2026-12-29",
+   "time": "22:25",
+   "groups": [
+    "day6"
+   ],
+   "category": "variety",
+   "title": "DAY6(데이식스) - 한 페이지가 될 수 있게(Time of Our Life) [PIANO COVER]",
+   "url": "https://www.youtube.com/watch?v=OCsP7WYZKqg",
+   "thumbnail": "https://i.ytimg.com/vi/OCsP7WYZKqg/mqdefault.jpg",
+   "channel": "HANPPYEOM한뼘피아노",
+   "status": "available"
+  },
+  {
+   "id": "yt_VlXNBXY4W8U",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "22:26",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "소지섭이 왜 두 명이 나와? 규현x로이킴 - 눈의 꽃❄ [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=VlXNBXY4W8U",
+   "thumbnail": "https://i.ytimg.com/vi/VlXNBXY4W8U/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_HEoV_1HXKOU",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "22:26",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "더 시즌즈 크리스마스 특집 배우 소지섭 등장?!?! [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=HEoV_1HXKOU",
+   "thumbnail": "https://i.ytimg.com/vi/HEoV_1HXKOU/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_daxYWaAG2jk",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "22:26",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "동결건조 된 목소리 신승훈 - I Believe [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=daxYWaAG2jk",
+   "thumbnail": "https://i.ytimg.com/vi/daxYWaAG2jk/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_9VdmuPZvcNc",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "22:26",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "규현 로이킴 소지섭 분장 성시경 반응 ㅠㅋㅋㅋ [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=9VdmuPZvcNc",
+   "thumbnail": "https://i.ytimg.com/vi/9VdmuPZvcNc/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_mI6hK16fDiI",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "22:29",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "24년 전 크리스마스 특집 신승훈x성시경x이문세 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=mI6hK16fDiI",
+   "thumbnail": "https://i.ytimg.com/vi/mI6hK16fDiI/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_yjVrfKzaU_g",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "22:29",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "솔로 특집에 딱 맞는(?) DKNY 성시경 신승훈 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=yjVrfKzaU_g",
+   "thumbnail": "https://i.ytimg.com/vi/yjVrfKzaU_g/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_Q-rc7YBmoT4",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "22:29",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "신승훈 선배님... 진짜 지금 솔로세요? [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=Q-rc7YBmoT4",
+   "thumbnail": "https://i.ytimg.com/vi/Q-rc7YBmoT4/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_rVqRkIAPKn0",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "22:29",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "연애 세포 깨우는 신승훈x성시경 - Reality🎧 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=rVqRkIAPKn0",
+   "thumbnail": "https://i.ytimg.com/vi/rVqRkIAPKn0/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
+   "id": "yt_ME38sN6d3Sc",
+   "source": "youtube",
+   "date": "2026-12-29",
+   "time": "22:32",
+   "groups": [
+    "straykids"
+   ],
+   "category": "music_show",
+   "title": "역시 발라드 황제는 다르다 관객 들었다 놨다 함 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "url": "https://www.youtube.com/watch?v=ME38sN6d3Sc",
+   "thumbnail": "https://i.ytimg.com/vi/ME38sN6d3Sc/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-29",
+   "status": "available"
+  },
+  {
    "id": "sch_9933",
    "source": "official_schedule",
    "date": "2026-12-30",
@@ -92481,6 +93133,36 @@
    "url": null,
    "videos": [],
    "status": "scheduled"
+  },
+  {
+   "id": "yt_f_ZPUfk89Qs",
+   "source": "youtube_search",
+   "date": "2026-12-30",
+   "time": "00:00",
+   "groups": [
+    "itzy"
+   ],
+   "category": "shorts",
+   "title": "숨 참고 봐야 했던 인트로 10초 #유나 #있지 @261225 SBS #YUNA #ITZY #Motto",
+   "url": "https://www.youtube.com/watch?v=f_ZPUfk89Qs",
+   "thumbnail": "https://i.ytimg.com/vi/f_ZPUfk89Qs/mqdefault.jpg",
+   "channel": "K-POP 날것이 좋아",
+   "status": "available"
+  },
+  {
+   "id": "yt_2usVdAtj1jw",
+   "source": "youtube_search",
+   "date": "2026-12-30",
+   "time": "00:13",
+   "groups": [
+    "itzy"
+   ],
+   "category": "shorts",
+   "title": "뭐! 내 춤선이 어때서? #유나 #있지 ♬ Motto #YUNA #ITZY #SBS #가요대전",
+   "url": "https://www.youtube.com/watch?v=2usVdAtj1jw",
+   "thumbnail": "https://i.ytimg.com/vi/2usVdAtj1jw/mqdefault.jpg",
+   "channel": "K-POP 날것이 좋아",
+   "status": "available"
   },
   {
    "id": "sch_9934",
