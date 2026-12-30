@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T05:13+08:00",
+ "updated_at": "2026-12-30T10:42+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -90123,6 +90123,27 @@
      "thumbnail": "https://i.ytimg.com/vi/_C7MXEOPrSA/mqdefault.jpg",
      "channel": "Rock Music",
      "time": "10:08"
+    },
+    {
+     "title": "[2026 가요대전 30th 4K] 있지 채령 'Supernatural + Motto' (ITZY CHAERYEONG FanCam) @SBS GayoDaejeon 261225",
+     "url": "https://www.youtube.com/watch?v=o3NNFR-BgF0",
+     "thumbnail": "https://i.ytimg.com/vi/o3NNFR-BgF0/mqdefault.jpg",
+     "channel": "SBSKPOP ZOOM",
+     "time": "18:00"
+    },
+    {
+     "title": "[2026 가요대전 30th 4K] 있지 리아 'Supernatural + Motto' (ITZY LIA FanCam) @SBS GayoDaejeon 261225",
+     "url": "https://www.youtube.com/watch?v=23bsih-TlaE",
+     "thumbnail": "https://i.ytimg.com/vi/23bsih-TlaE/mqdefault.jpg",
+     "channel": "SBSKPOP ZOOM",
+     "time": "18:00"
+    },
+    {
+     "title": "[2026 가요대전 30th 4K] 있지 류진 'Supernatural + Motto' (ITZY RYUJIN FanCam) @SBS GayoDaejeon 261225",
+     "url": "https://www.youtube.com/watch?v=Hjc9oDhfD6w",
+     "thumbnail": "https://i.ytimg.com/vi/Hjc9oDhfD6w/mqdefault.jpg",
+     "channel": "SBSKPOP ZOOM",
+     "time": "18:00"
     }
    ],
    "status": "available"
@@ -90143,6 +90164,22 @@
    "url": null,
    "videos": [],
    "status": "scheduled"
+  },
+  {
+   "id": "yt_f_ZPUfk89Qs",
+   "source": "youtube_search",
+   "date": "2026-12-25",
+   "time": "00:00",
+   "groups": [
+    "itzy"
+   ],
+   "category": "shorts",
+   "title": "숨 참고 봐야 했던 인트로 10초 #유나 #있지 @261225 SBS #YUNA #ITZY #Motto",
+   "url": "https://www.youtube.com/watch?v=f_ZPUfk89Qs",
+   "thumbnail": "https://i.ytimg.com/vi/f_ZPUfk89Qs/mqdefault.jpg",
+   "channel": "K-POP 날것이 좋아",
+   "upload_date": "2026-12-30",
+   "status": "available"
   },
   {
    "id": "yt_6JKKErbCTbA",
@@ -92383,51 +92420,6 @@
    "status": "available"
   },
   {
-   "id": "yt_o3NNFR-BgF0",
-   "source": "youtube_search",
-   "date": "2026-12-29",
-   "time": "18:00",
-   "groups": [
-    "itzy"
-   ],
-   "category": "award",
-   "title": "[2026 가요대전 30th 4K] 있지 채령 'Supernatural + Motto' (ITZY CHAERYEONG FanCam) @SBS GayoDaejeon 261225",
-   "url": "https://www.youtube.com/watch?v=o3NNFR-BgF0",
-   "thumbnail": "https://i.ytimg.com/vi/o3NNFR-BgF0/mqdefault.jpg",
-   "channel": "SBSKPOP ZOOM",
-   "status": "available"
-  },
-  {
-   "id": "yt_23bsih-TlaE",
-   "source": "youtube_search",
-   "date": "2026-12-29",
-   "time": "18:00",
-   "groups": [
-    "itzy"
-   ],
-   "category": "award",
-   "title": "[2026 가요대전 30th 4K] 있지 리아 'Supernatural + Motto' (ITZY LIA FanCam) @SBS GayoDaejeon 261225",
-   "url": "https://www.youtube.com/watch?v=23bsih-TlaE",
-   "thumbnail": "https://i.ytimg.com/vi/23bsih-TlaE/mqdefault.jpg",
-   "channel": "SBSKPOP ZOOM",
-   "status": "available"
-  },
-  {
-   "id": "yt_Hjc9oDhfD6w",
-   "source": "youtube_search",
-   "date": "2026-12-29",
-   "time": "18:00",
-   "groups": [
-    "itzy"
-   ],
-   "category": "award",
-   "title": "[2026 가요대전 30th 4K] 있지 류진 'Supernatural + Motto' (ITZY RYUJIN FanCam) @SBS GayoDaejeon 261225",
-   "url": "https://www.youtube.com/watch?v=Hjc9oDhfD6w",
-   "thumbnail": "https://i.ytimg.com/vi/Hjc9oDhfD6w/mqdefault.jpg",
-   "channel": "SBSKPOP ZOOM",
-   "status": "available"
-  },
-  {
    "id": "yt_tZcwR1jzPSw",
    "source": "youtube",
    "date": "2026-12-29",
@@ -92971,6 +92963,7 @@
    "url": "https://www.youtube.com/watch?v=OCsP7WYZKqg",
    "thumbnail": "https://i.ytimg.com/vi/OCsP7WYZKqg/mqdefault.jpg",
    "channel": "HANPPYEOM한뼘피아노",
+   "upload_date": "2026-12-29",
    "status": "available"
   },
   {
@@ -93135,21 +93128,6 @@
    "status": "scheduled"
   },
   {
-   "id": "yt_f_ZPUfk89Qs",
-   "source": "youtube_search",
-   "date": "2026-12-30",
-   "time": "00:00",
-   "groups": [
-    "itzy"
-   ],
-   "category": "shorts",
-   "title": "숨 참고 봐야 했던 인트로 10초 #유나 #있지 @261225 SBS #YUNA #ITZY #Motto",
-   "url": "https://www.youtube.com/watch?v=f_ZPUfk89Qs",
-   "thumbnail": "https://i.ytimg.com/vi/f_ZPUfk89Qs/mqdefault.jpg",
-   "channel": "K-POP 날것이 좋아",
-   "status": "available"
-  },
-  {
    "id": "yt_2usVdAtj1jw",
    "source": "youtube_search",
    "date": "2026-12-30",
@@ -93162,6 +93140,7 @@
    "url": "https://www.youtube.com/watch?v=2usVdAtj1jw",
    "thumbnail": "https://i.ytimg.com/vi/2usVdAtj1jw/mqdefault.jpg",
    "channel": "K-POP 날것이 좋아",
+   "upload_date": "2026-12-30",
    "status": "available"
   },
   {
