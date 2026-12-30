@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T19:53+08:00",
+ "updated_at": "2026-12-31T07:29+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -92499,8 +92499,16 @@
    "title": "2026 MBC 방송연예대상",
    "location": null,
    "url": null,
-   "videos": [],
-   "status": "scheduled"
+   "videos": [
+    {
+     "title": "#엔믹스 의 다채로운 색깔로 물드는 순간 🌈 다섯 가지 매력의 향연 ✨ / KBS 방송",
+     "url": "https://www.youtube.com/watch?v=65yccqS-W-A",
+     "thumbnail": "https://i.ytimg.com/vi/65yccqS-W-A/mqdefault.jpg",
+     "channel": "ㅊㅊ Studio - 츠츠 스튜디오",
+     "time": "21:00"
+    }
+   ],
+   "status": "available"
   },
   {
    "id": "yt_KZk-f1441jw",
@@ -93111,6 +93119,21 @@
    "status": "available"
   },
   {
+   "id": "yt_U5TxtPwnLPA",
+   "source": "youtube_search",
+   "date": "2026-12-29",
+   "time": "22:55",
+   "groups": [
+    "itzy"
+   ],
+   "category": "award",
+   "title": "있지 @261225 SBS 가요대전 ♬ Supernatural ♬ Motto #ITZY",
+   "url": "https://www.youtube.com/watch?v=U5TxtPwnLPA",
+   "thumbnail": "https://i.ytimg.com/vi/U5TxtPwnLPA/mqdefault.jpg",
+   "channel": "K-POP 날것이 좋아",
+   "status": "available"
+  },
+  {
    "id": "sch_9933",
    "source": "official_schedule",
    "date": "2026-12-30",
@@ -93122,6 +93145,45 @@
    "category": "music_show",
    "official_category": "SHOW",
    "title": "KBS2 2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN",
+   "location": null,
+   "url": null,
+   "videos": [
+    {
+     "title": "Stray Kids(스트레이 키즈) - RUN IT [2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN DAY2] | KBS 261230 방송",
+     "url": "https://www.youtube.com/watch?v=6hRVaLexe8M",
+     "thumbnail": "https://i.ytimg.com/vi/6hRVaLexe8M/mqdefault.jpg",
+     "channel": "KBS Kpop",
+     "time": "21:17"
+    },
+    {
+     "title": "Stray Kids(스트레이 키즈) - 위인전 [2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN DAY2] | KBS 261230 방송",
+     "url": "https://www.youtube.com/watch?v=37DzsSmtaGk",
+     "thumbnail": "https://i.ytimg.com/vi/37DzsSmtaGk/mqdefault.jpg",
+     "channel": "KBS Kpop",
+     "time": "21:13"
+    },
+    {
+     "title": "Stray Kids(스트레이 키즈) - This & That [2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN DAY2] | KBS 261230 방송",
+     "url": "https://www.youtube.com/watch?v=UIS08gdrs_4",
+     "thumbnail": "https://i.ytimg.com/vi/UIS08gdrs_4/mqdefault.jpg",
+     "channel": "KBS Kpop",
+     "time": "21:10"
+    }
+   ],
+   "status": "available"
+  },
+  {
+   "id": "sch_9999",
+   "source": "official_schedule",
+   "date": "2026-12-30",
+   "time": null,
+   "groups": [
+    "itzy"
+   ],
+   "members": [],
+   "category": "festival",
+   "official_category": "SHOW",
+   "title": "2026 MUSICBANK GLOBAL FESTIVAL IN JAPAN",
    "location": null,
    "url": null,
    "videos": [],
@@ -93141,6 +93203,21 @@
    "thumbnail": "https://i.ytimg.com/vi/2usVdAtj1jw/mqdefault.jpg",
    "channel": "K-POP 날것이 좋아",
    "upload_date": "2026-12-30",
+   "status": "available"
+  },
+  {
+   "id": "yt_3NhqyyoQ-dE",
+   "source": "youtube_search",
+   "date": "2026-12-30",
+   "time": "10:00",
+   "groups": [
+    "xdh"
+   ],
+   "category": "other",
+   "title": "Xdinary Heroes 정수가 읽어주는 「타클라마칸 배달 사고」",
+   "url": "https://www.youtube.com/watch?v=3NhqyyoQ-dE",
+   "thumbnail": "https://i.ytimg.com/vi/3NhqyyoQ-dE/mqdefault.jpg",
+   "channel": "EBSi ",
    "status": "available"
   },
   {
@@ -93394,6 +93471,38 @@
    "status": "available"
   },
   {
+   "id": "yt_CrAgw6oL0Ds",
+   "source": "youtube",
+   "date": "2026-12-30",
+   "time": "20:45",
+   "groups": [
+    "itzy"
+   ],
+   "category": "music_show",
+   "title": "ITZY(있지) - Motto [2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN DAY2] | KBS 261230 방송",
+   "url": "https://www.youtube.com/watch?v=CrAgw6oL0Ds",
+   "thumbnail": "https://i.ytimg.com/vi/CrAgw6oL0Ds/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-30",
+   "status": "available"
+  },
+  {
+   "id": "yt_rv90y3ZSt5M",
+   "source": "youtube",
+   "date": "2026-12-30",
+   "time": "20:47",
+   "groups": [
+    "itzy"
+   ],
+   "category": "music_show",
+   "title": "ITZY(있지) - THAT'S A NONO [2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN DAY2] | KBS 261230 방송",
+   "url": "https://www.youtube.com/watch?v=rv90y3ZSt5M",
+   "thumbnail": "https://i.ytimg.com/vi/rv90y3ZSt5M/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-30",
+   "status": "available"
+  },
+  {
    "id": "sch_9981",
    "source": "official_schedule",
    "date": "2026-12-30",
@@ -93411,6 +93520,22 @@
    "url": null,
    "videos": [],
    "status": "scheduled"
+  },
+  {
+   "id": "yt_kRwtDTvn2YI",
+   "source": "youtube",
+   "date": "2026-12-30",
+   "time": "23:00",
+   "groups": [
+    "nexz"
+   ],
+   "category": "shorts",
+   "title": "이 순간을 꽉 잡아 | #NEXZ",
+   "url": "https://www.youtube.com/watch?v=kRwtDTvn2YI",
+   "thumbnail": "https://i.ytimg.com/vi/kRwtDTvn2YI/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-30",
+   "status": "available"
   },
   {
    "id": "sch_9935",

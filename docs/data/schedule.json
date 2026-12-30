@@ -2944,6 +2944,21 @@
   "url": null
  },
  {
+  "id": "sch_9999",
+  "source": "official_schedule",
+  "date": "2026-12-30",
+  "time": null,
+  "groups": [
+   "itzy"
+  ],
+  "members": [],
+  "category": "festival",
+  "official_category": "SHOW",
+  "title": "2026 MUSICBANK GLOBAL FESTIVAL IN JAPAN",
+  "location": null,
+  "url": null
+ },
+ {
   "id": "sch_9934",
   "source": "official_schedule",
   "date": "2026-12-30",
