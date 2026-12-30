@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T10:42+08:00",
+ "updated_at": "2026-12-30T19:53+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -93144,6 +93144,231 @@
    "status": "available"
   },
   {
+   "id": "yt_D34yBtm7Uo0",
+   "source": "youtube",
+   "date": "2026-12-30",
+   "time": "12:00",
+   "groups": [
+    "nexz"
+   ],
+   "category": "shorts",
+   "title": "Merry you?😆 Marry you?💍 | #SOGEON #SEITA #YUKI",
+   "url": "https://www.youtube.com/watch?v=D34yBtm7Uo0",
+   "thumbnail": "https://i.ytimg.com/vi/D34yBtm7Uo0/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-30",
+   "status": "available"
+  },
+  {
+   "id": "yt_GxcoqPWn2Gs",
+   "source": "youtube",
+   "date": "2026-12-30",
+   "time": "14:00",
+   "groups": [
+    "nexz"
+   ],
+   "category": "shorts",
+   "title": "저기... | #SEITA #HYUI",
+   "url": "https://www.youtube.com/watch?v=GxcoqPWn2Gs",
+   "thumbnail": "https://i.ytimg.com/vi/GxcoqPWn2Gs/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-30",
+   "status": "available"
+  },
+  {
+   "id": "yt_451w0tJM6Lo",
+   "source": "youtube",
+   "date": "2026-12-30",
+   "time": "16:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "music_show",
+   "title": "NAYEON \"2026 KBS MUSIC BANK GLOBAL FESTIVAL IN JAPAN\" Final Rehearsal(POP! + BABY ANGEL) | IM NAYEON",
+   "url": "https://www.youtube.com/watch?v=451w0tJM6Lo",
+   "thumbnail": "https://i.ytimg.com/vi/451w0tJM6Lo/mqdefault.jpg",
+   "channel": "IM NAYEON",
+   "upload_date": "2026-12-30",
+   "status": "available"
+  },
+  {
+   "id": "yt_rlIx0giytQM",
+   "source": "youtube",
+   "date": "2026-12-30",
+   "time": "16:00",
+   "groups": [
+    "itzy"
+   ],
+   "category": "shorts",
+   "title": "𝓉𝒾𝓉𝓁ℯෆ 𝒯ℐ𝒯ℒℰ ❥･• #ITZY #MIDZY #YUNA #유나 #shorts",
+   "url": "https://www.youtube.com/watch?v=rlIx0giytQM",
+   "thumbnail": "https://i.ytimg.com/vi/rlIx0giytQM/mqdefault.jpg",
+   "channel": "ITZY",
+   "upload_date": "2026-12-30",
+   "status": "available"
+  },
+  {
+   "id": "yt_ZTFgKNEu8aI",
+   "source": "youtube",
+   "date": "2026-12-30",
+   "time": "17:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "music_show",
+   "title": "MISAMO \"2026 KBS MUSIC BANK GLOBAL FESTIVAL IN JAPAN\" Final Rehearsal (Identity + Confetti)",
+   "url": "https://www.youtube.com/watch?v=ZTFgKNEu8aI",
+   "thumbnail": "https://i.ytimg.com/vi/ZTFgKNEu8aI/mqdefault.jpg",
+   "channel": "TWICE",
+   "upload_date": "2026-12-30",
+   "status": "available"
+  },
+  {
+   "id": "yt_B7oO5S0fiCg",
+   "source": "youtube",
+   "date": "2026-12-30",
+   "time": "17:00",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "behind",
+   "title": "NMIXX 2026 하드털이 비하인드 #2 | 도씨 광고 촬영&닥터마틴 광고 촬영 | Day MIXX",
+   "url": "https://www.youtube.com/watch?v=B7oO5S0fiCg",
+   "thumbnail": "https://i.ytimg.com/vi/B7oO5S0fiCg/mqdefault.jpg",
+   "channel": "NMIXX",
+   "upload_date": "2026-12-30",
+   "status": "available"
+  },
+  {
+   "id": "yt_dXkX_HCgtE0",
+   "source": "youtube",
+   "date": "2026-12-30",
+   "time": "17:00",
+   "groups": [
+    "xdh"
+   ],
+   "category": "award",
+   "title": "[Xdinary Heroes : Xtra Files] Ep.105 〈AAA 2026〉Behind",
+   "url": "https://www.youtube.com/watch?v=dXkX_HCgtE0",
+   "thumbnail": "https://i.ytimg.com/vi/dXkX_HCgtE0/mqdefault.jpg",
+   "channel": "Xdinary Heroes",
+   "upload_date": "2026-12-30",
+   "status": "available"
+  },
+  {
+   "id": "yt_NA7hjFoeRhc",
+   "source": "youtube",
+   "date": "2026-12-30",
+   "time": "17:00",
+   "groups": [
+    "nexz"
+   ],
+   "category": "shorts",
+   "title": "@IDID_starship #IDID #박성현 #백준혁 님과 쏘씬 쏘씬 🥫 | #TOMOYA #HYUI",
+   "url": "https://www.youtube.com/watch?v=NA7hjFoeRhc",
+   "thumbnail": "https://i.ytimg.com/vi/NA7hjFoeRhc/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-30",
+   "status": "available"
+  },
+  {
+   "id": "yt_aWOuOKtAIvk",
+   "source": "youtube",
+   "date": "2026-12-30",
+   "time": "17:29",
+   "groups": [
+    "straykids"
+   ],
+   "category": "dance",
+   "title": "#LE_SSERAFIM #KIMCHAEWON 님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @LESSERAFIM_official",
+   "url": "https://www.youtube.com/watch?v=aWOuOKtAIvk",
+   "thumbnail": "https://i.ytimg.com/vi/aWOuOKtAIvk/mqdefault.jpg",
+   "channel": "Stray Kids",
+   "upload_date": "2026-12-30",
+   "status": "available"
+  },
+  {
+   "id": "yt_erpim_xd78w",
+   "source": "youtube",
+   "date": "2026-12-30",
+   "time": "18:00",
+   "groups": [
+    "itzy"
+   ],
+   "category": "shorts",
+   "title": "✩｡・ WHO'S THE BEST ITZY-SANTA 🤶🎄 #ITZY #MIDZY #YEJI #LIA #RYUJIN #CHAERYEONG #YUNA #shorts",
+   "url": "https://www.youtube.com/watch?v=erpim_xd78w",
+   "thumbnail": "https://i.ytimg.com/vi/erpim_xd78w/mqdefault.jpg",
+   "channel": "ITZY",
+   "upload_date": "2026-12-30",
+   "status": "available"
+  },
+  {
+   "id": "yt_8E8kwUiIOyM",
+   "source": "youtube",
+   "date": "2026-12-30",
+   "time": "18:00",
+   "groups": [
+    "nexz"
+   ],
+   "category": "shorts",
+   "title": "「雪の星 (Yuki no Hoshi)」 Short Film YU Ver. | #YU",
+   "url": "https://www.youtube.com/watch?v=8E8kwUiIOyM",
+   "thumbnail": "https://i.ytimg.com/vi/8E8kwUiIOyM/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-30",
+   "status": "available"
+  },
+  {
+   "id": "yt_CIaPDnvqao0",
+   "source": "youtube",
+   "date": "2026-12-30",
+   "time": "18:02",
+   "groups": [
+    "itzy",
+    "nmixx"
+   ],
+   "category": "other",
+   "title": "붉은 양의 해🐑 2027년을 함께할 양띠 아티스트 무대 모음 | New Year 2027 | Stage Compilation",
+   "url": "https://www.youtube.com/watch?v=CIaPDnvqao0",
+   "thumbnail": "https://i.ytimg.com/vi/CIaPDnvqao0/mqdefault.jpg",
+   "channel": "KBS Kpop",
+   "upload_date": "2026-12-30",
+   "status": "available"
+  },
+  {
+   "id": "yt_IEUv2SriFCE",
+   "source": "youtube",
+   "date": "2026-12-30",
+   "time": "19:00",
+   "groups": [
+    "itzy"
+   ],
+   "category": "shorts",
+   "title": "𝐅𝐢𝐧𝐞 𝐂𝐨𝐧𝐭𝐫𝐨𝐥 #LovesickChallenge with #SEOKMATTHEW ( ´•.•́ )✧ #ITZY #ZEROBASEONE #shorts",
+   "url": "https://www.youtube.com/watch?v=IEUv2SriFCE",
+   "thumbnail": "https://i.ytimg.com/vi/IEUv2SriFCE/mqdefault.jpg",
+   "channel": "ITZY",
+   "upload_date": "2026-12-30",
+   "status": "available"
+  },
+  {
+   "id": "yt_lhAWtRig59M",
+   "source": "youtube",
+   "date": "2026-12-30",
+   "time": "19:00",
+   "groups": [
+    "nexz"
+   ],
+   "category": "award",
+   "title": "[NEX.Zip] #65 AAA 2026 비하인드",
+   "url": "https://www.youtube.com/watch?v=lhAWtRig59M",
+   "thumbnail": "https://i.ytimg.com/vi/lhAWtRig59M/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-30",
+   "status": "available"
+  },
+  {
    "id": "sch_9934",
    "source": "official_schedule",
    "date": "2026-12-30",
@@ -93157,8 +93382,16 @@
    "title": "KBS2 2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN",
    "location": null,
    "url": null,
-   "videos": [],
-   "status": "scheduled"
+   "videos": [
+    {
+     "title": "NEXZ - Mmchk (EDM Ver.) [2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN DAY2] | KBS 261230 방송",
+     "url": "https://www.youtube.com/watch?v=ruALeooUPbY",
+     "thumbnail": "https://i.ytimg.com/vi/ruALeooUPbY/mqdefault.jpg",
+     "channel": "KBS Kpop",
+     "time": "19:52"
+    }
+   ],
+   "status": "available"
   },
   {
    "id": "sch_9981",
