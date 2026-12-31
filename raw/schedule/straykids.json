@@ -1,54 +1,5 @@
 [
  {
-  "id": "8665",
-  "slug": "flxyjs0oho",
-  "title": "❤︎HAPPY BANG CHAN DAY❤︎",
-  "body": "❤︎HAPPY BANG CHAN DAY❤︎",
-  "category": "ANNIVERSARY",
-  "isAllDay": true,
-  "scheduledAt": "2026-10-03T00:00:00+09:00",
-  "scheduledDate": "2026-10-03",
-  "location": null,
-  "artists": [
-   {
-    "name": "BANG CHAN",
-    "__typename": "Artist"
-   }
-  ],
-  "__typename": "Schedule"
- },
- {
-  "id": "9260",
-  "slug": "ixlm49tj43",
-  "title": "Stray Kids World Tour <RUN IT> FUKUOKA",
-  "body": "Stray Kids World Tour <RUN IT> FUKUOKA",
-  "category": "EVENT",
-  "isAllDay": true,
-  "scheduledAt": "2026-10-24T00:00:00+09:00",
-  "scheduledDate": "2026-10-24",
-  "location": null,
-  "artists": [],
-  "__typename": "Schedule"
- },
- {
-  "id": "8666",
-  "slug": "k8s05w147a",
-  "title": "❤︎HAPPY LEE KNOW DAY❤︎",
-  "body": "❤︎HAPPY LEE KNOW DAY❤︎",
-  "category": "ANNIVERSARY",
-  "isAllDay": true,
-  "scheduledAt": "2026-10-25T00:00:00+09:00",
-  "scheduledDate": "2026-10-25",
-  "location": null,
-  "artists": [
-   {
-    "name": "LEE KNOW",
-    "__typename": "Artist"
-   }
-  ],
-  "__typename": "Schedule"
- },
- {
   "id": "9495",
   "slug": "199hu0oxia",
   "title": "Stray Kids World Tour <RUN IT> TOKYO",
@@ -473,6 +424,149 @@
   "isAllDay": true,
   "scheduledAt": "2027-06-29T00:00:00+09:00",
   "scheduledDate": "2027-06-29",
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9858",
+  "slug": "1cnlwmnnq9",
+  "title": "Stray Kids World Tour <RUN IT> PARIS",
+  "body": "Stray Kids World Tour <RUN IT> PARIS",
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2027-07-09T00:00:00+09:00",
+  "scheduledDate": "2027-07-09",
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9859",
+  "slug": "tiqw0zmks8",
+  "title": "Stray Kids World Tour <RUN IT> PARIS",
+  "body": "Stray Kids World Tour <RUN IT> PARIS",
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2027-07-10T00:00:00+09:00",
+  "scheduledDate": "2027-07-10",
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9860",
+  "slug": "d1mwko8aqx",
+  "title": "Stray Kids World Tour <RUN IT> LONDON",
+  "body": "Stray Kids World Tour <RUN IT> LONDON",
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2027-07-13T00:00:00+09:00",
+  "scheduledDate": "2027-07-13",
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9861",
+  "slug": "k4x9azd20g",
+  "title": "Stray Kids World Tour <RUN IT> LONDON",
+  "body": "Stray Kids World Tour <RUN IT> LONDON",
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2027-07-14T00:00:00+09:00",
+  "scheduledDate": "2027-07-14",
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9862",
+  "slug": "9y2lh5zxzl",
+  "title": "Stray Kids World Tour <RUN IT> MUNICH",
+  "body": "Stray Kids World Tour <RUN IT> MUNICH",
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2027-07-17T00:00:00+09:00",
+  "scheduledDate": "2027-07-17",
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9863",
+  "slug": "s62xg3uj48",
+  "title": "Stray Kids World Tour <RUN IT> MUNICH",
+  "body": "Stray Kids World Tour <RUN IT> MUNICH",
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2027-07-18T00:00:00+09:00",
+  "scheduledDate": "2027-07-18",
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9864",
+  "slug": "sqsk1v2hmd",
+  "title": "Stray Kids World Tour <RUN IT> VIENNA",
+  "body": "Stray Kids World Tour <RUN IT> VIENNA",
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2027-07-21T00:00:00+09:00",
+  "scheduledDate": "2027-07-21",
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9865",
+  "slug": "fere8m2cqd",
+  "title": "Stray Kids World Tour <RUN IT> BARCELONA",
+  "body": "Stray Kids World Tour <RUN IT> BARCELONA",
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2027-07-24T00:00:00+09:00",
+  "scheduledDate": "2027-07-24",
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9866",
+  "slug": "xebck2ewx2",
+  "title": "Stray Kids World Tour <RUN IT> ARNHEM",
+  "body": "Stray Kids World Tour <RUN IT> ARNHEM",
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2027-07-27T00:00:00+09:00",
+  "scheduledDate": "2027-07-27",
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9867",
+  "slug": "u196euzioc",
+  "title": "Stray Kids World Tour <RUN IT> ARNHEM",
+  "body": "Stray Kids World Tour <RUN IT> ARNHEM",
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2027-07-28T00:00:00+09:00",
+  "scheduledDate": "2027-07-28",
+  "location": null,
+  "artists": [],
+  "__typename": "Schedule"
+ },
+ {
+  "id": "9868",
+  "slug": "mm562x58ft",
+  "title": "Stray Kids World Tour <RUN IT> MILAN",
+  "body": "Stray Kids World Tour <RUN IT> MILAN",
+  "category": "EVENT",
+  "isAllDay": true,
+  "scheduledAt": "2027-07-31T00:00:00+09:00",
+  "scheduledDate": "2027-07-31",
   "location": null,
   "artists": [],
   "__typename": "Schedule"

@@ -1,57 +1,5 @@
 [
  {
-  "id": "9526",
-  "slug": "hie27f4iy1",
-  "title": "NEXZ 1ST ASIA TOUR <SAUCIN' THE WORLD> IN SEOUL",
-  "body": "",
-  "category": "EVENT",
-  "isAllDay": true,
-  "scheduledAt": "2026-10-17T00:00:00+09:00",
-  "scheduledDate": "2026-10-17",
-  "location": "올림픽공원 올림픽홀",
-  "artists": [],
-  "__typename": "Schedule"
- },
- {
-  "id": "9527",
-  "slug": "7mbxcc042v",
-  "title": "NEXZ 1ST ASIA TOUR <SAUCIN' THE WORLD> IN SEOUL",
-  "body": "",
-  "category": "EVENT",
-  "isAllDay": true,
-  "scheduledAt": "2026-10-18T00:00:00+09:00",
-  "scheduledDate": "2026-10-18",
-  "location": "올림픽공원 올림픽홀",
-  "artists": [],
-  "__typename": "Schedule"
- },
- {
-  "id": "9602",
-  "slug": "uf6pcd4bjz",
-  "title": "Mnet 연지곤지 : YZKZ(15회)",
-  "body": "Mnet 연지곤지 : YZKZ(15회)",
-  "category": "SHOW",
-  "isAllDay": false,
-  "scheduledAt": "2026-10-15T19:50:00+09:00",
-  "scheduledDate": null,
-  "location": null,
-  "artists": [],
-  "__typename": "Schedule"
- },
- {
-  "id": "9736",
-  "slug": "7xbd43grir",
-  "title": "Mnet IDOL'S TABLE",
-  "body": "Mnet IDOL'S TABLE",
-  "category": "SHOW",
-  "isAllDay": false,
-  "scheduledAt": "2026-10-28T20:00:00+09:00",
-  "scheduledDate": null,
-  "location": null,
-  "artists": [],
-  "__typename": "Schedule"
- },
- {
   "id": "9603",
   "slug": "masjufaynq",
   "title": "2026 KGMA",

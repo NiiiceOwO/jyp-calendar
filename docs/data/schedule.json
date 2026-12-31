@@ -3969,5 +3969,170 @@
   "title": "Stray Kids World Tour <RUN IT> EAST RUTHERFORD",
   "location": null,
   "url": null
+ },
+ {
+  "id": "sch_9858",
+  "source": "official_schedule",
+  "date": "2027-07-09",
+  "time": null,
+  "groups": [
+   "straykids"
+  ],
+  "members": [],
+  "category": "concert",
+  "official_category": "EVENT",
+  "title": "Stray Kids World Tour <RUN IT> PARIS",
+  "location": null,
+  "url": null
+ },
+ {
+  "id": "sch_9859",
+  "source": "official_schedule",
+  "date": "2027-07-10",
+  "time": null,
+  "groups": [
+   "straykids"
+  ],
+  "members": [],
+  "category": "concert",
+  "official_category": "EVENT",
+  "title": "Stray Kids World Tour <RUN IT> PARIS",
+  "location": null,
+  "url": null
+ },
+ {
+  "id": "sch_9860",
+  "source": "official_schedule",
+  "date": "2027-07-13",
+  "time": null,
+  "groups": [
+   "straykids"
+  ],
+  "members": [],
+  "category": "concert",
+  "official_category": "EVENT",
+  "title": "Stray Kids World Tour <RUN IT> LONDON",
+  "location": null,
+  "url": null
+ },
+ {
+  "id": "sch_9861",
+  "source": "official_schedule",
+  "date": "2027-07-14",
+  "time": null,
+  "groups": [
+   "straykids"
+  ],
+  "members": [],
+  "category": "concert",
+  "official_category": "EVENT",
+  "title": "Stray Kids World Tour <RUN IT> LONDON",
+  "location": null,
+  "url": null
+ },
+ {
+  "id": "sch_9862",
+  "source": "official_schedule",
+  "date": "2027-07-17",
+  "time": null,
+  "groups": [
+   "straykids"
+  ],
+  "members": [],
+  "category": "concert",
+  "official_category": "EVENT",
+  "title": "Stray Kids World Tour <RUN IT> MUNICH",
+  "location": null,
+  "url": null
+ },
+ {
+  "id": "sch_9863",
+  "source": "official_schedule",
+  "date": "2027-07-18",
+  "time": null,
+  "groups": [
+   "straykids"
+  ],
+  "members": [],
+  "category": "concert",
+  "official_category": "EVENT",
+  "title": "Stray Kids World Tour <RUN IT> MUNICH",
+  "location": null,
+  "url": null
+ },
+ {
+  "id": "sch_9864",
+  "source": "official_schedule",
+  "date": "2027-07-21",
+  "time": null,
+  "groups": [
+   "straykids"
+  ],
+  "members": [],
+  "category": "concert",
+  "official_category": "EVENT",
+  "title": "Stray Kids World Tour <RUN IT> VIENNA",
+  "location": null,
+  "url": null
+ },
+ {
+  "id": "sch_9865",
+  "source": "official_schedule",
+  "date": "2027-07-24",
+  "time": null,
+  "groups": [
+   "straykids"
+  ],
+  "members": [],
+  "category": "concert",
+  "official_category": "EVENT",
+  "title": "Stray Kids World Tour <RUN IT> BARCELONA",
+  "location": null,
+  "url": null
+ },
+ {
+  "id": "sch_9866",
+  "source": "official_schedule",
+  "date": "2027-07-27",
+  "time": null,
+  "groups": [
+   "straykids"
+  ],
+  "members": [],
+  "category": "concert",
+  "official_category": "EVENT",
+  "title": "Stray Kids World Tour <RUN IT> ARNHEM",
+  "location": null,
+  "url": null
+ },
+ {
+  "id": "sch_9867",
+  "source": "official_schedule",
+  "date": "2027-07-28",
+  "time": null,
+  "groups": [
+   "straykids"
+  ],
+  "members": [],
+  "category": "concert",
+  "official_category": "EVENT",
+  "title": "Stray Kids World Tour <RUN IT> ARNHEM",
+  "location": null,
+  "url": null
+ },
+ {
+  "id": "sch_9868",
+  "source": "official_schedule",
+  "date": "2027-07-31",
+  "time": null,
+  "groups": [
+   "straykids"
+  ],
+  "members": [],
+  "category": "concert",
+  "official_category": "EVENT",
+  "title": "Stray Kids World Tour <RUN IT> MILAN",
+  "location": null,
+  "url": null
  }
 ]

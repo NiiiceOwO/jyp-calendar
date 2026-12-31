@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T17:26+08:00",
+ "updated_at": "2027-01-01T01:54+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -93544,8 +93544,16 @@
    "title": "MBC 2026 가요대제전",
    "location": null,
    "url": null,
-   "videos": [],
-   "status": "scheduled"
+   "videos": [
+    {
+     "title": "[2026 MBC 가요대제전] Stray Kids (스트레이 키즈) - SLASH + RUN IT, MBC 261231 방송",
+     "url": "https://www.youtube.com/watch?v=DaQBpq1c7rk",
+     "thumbnail": "https://i.ytimg.com/vi/DaQBpq1c7rk/mqdefault.jpg",
+     "channel": "MBCkpop",
+     "time": "00:03"
+    }
+   ],
+   "status": "available"
   },
   {
    "id": "sch_9925",
@@ -93561,8 +93569,46 @@
    "title": "2026 MBC 가요대제전",
    "location": null,
    "url": null,
-   "videos": [],
-   "status": "scheduled"
+   "videos": [
+    {
+     "title": "[2026 MBC 가요대제전] ITZY (있지) - 샤라웃 메들리 + Motto, MBC 261231 방송",
+     "url": "https://www.youtube.com/watch?v=kOyrAyfAbww",
+     "thumbnail": "https://i.ytimg.com/vi/kOyrAyfAbww/mqdefault.jpg",
+     "channel": "MBCkpop",
+     "time": "23:37"
+    }
+   ],
+   "status": "available"
+  },
+  {
+   "id": "yt_MTSZUrcyw_k",
+   "source": "youtube_search",
+   "date": "2026-12-31",
+   "time": "08:15",
+   "groups": [
+    "xdh"
+   ],
+   "category": "other",
+   "title": "[TJ노래방 / MR Live] Voyager - Xdinary Heroes / TJ Karaoke",
+   "url": "https://www.youtube.com/watch?v=MTSZUrcyw_k",
+   "thumbnail": "https://i.ytimg.com/vi/MTSZUrcyw_k/mqdefault.jpg",
+   "channel": "TJ노래방 공식 유튜브채널",
+   "status": "available"
+  },
+  {
+   "id": "yt_yoyLK_BIC40",
+   "source": "youtube_search",
+   "date": "2026-12-31",
+   "time": "08:16",
+   "groups": [
+    "xdh"
+   ],
+   "category": "other",
+   "title": "[TJ노래방] Voyager - Xdinary Heroes / TJ Karaoke",
+   "url": "https://www.youtube.com/watch?v=yoyLK_BIC40",
+   "thumbnail": "https://i.ytimg.com/vi/yoyLK_BIC40/mqdefault.jpg",
+   "channel": "TJ노래방 공식 유튜브채널",
+   "status": "available"
   },
   {
    "id": "yt_G_ywbkH2NUY",
@@ -93933,6 +93979,85 @@
    "status": "available"
   },
   {
+   "id": "yt_lRBcTTV4kQ0",
+   "source": "youtube",
+   "date": "2026-12-31",
+   "time": "17:30",
+   "groups": [
+    "itzy"
+   ],
+   "category": "shorts",
+   "title": "✮——— 이심전심  ———✮ iŧZy으l 텔레ㅍrんı 챌린ズl⚡ #ITZY #ITZZZ #ITㅋㅋㅋ",
+   "url": "https://www.youtube.com/watch?v=lRBcTTV4kQ0",
+   "thumbnail": "https://i.ytimg.com/vi/lRBcTTV4kQ0/mqdefault.jpg",
+   "channel": "ITZY",
+   "upload_date": "2026-12-31",
+   "status": "available"
+  },
+  {
+   "id": "yt_UKsu2WoLLv8",
+   "source": "youtube",
+   "date": "2026-12-31",
+   "time": "18:00",
+   "groups": [
+    "nexz"
+   ],
+   "category": "shorts",
+   "title": "「雪の星 (Yuki no Hoshi)」  Short Film HARU Ver. | #HARU",
+   "url": "https://www.youtube.com/watch?v=UKsu2WoLLv8",
+   "thumbnail": "https://i.ytimg.com/vi/UKsu2WoLLv8/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-31",
+   "status": "available"
+  },
+  {
+   "id": "yt_QSNdnVm1oUg",
+   "source": "youtube",
+   "date": "2026-12-31",
+   "time": "18:15",
+   "groups": [
+    "itzy"
+   ],
+   "category": "shorts",
+   "title": "사랑이 내려 ⋆꙳꒰ঌ( ՞ ᴗ ̫ ᴗ՞)໒꒱·̩͙⋆☃️🤍 #ITZY #YEJI #예지 #RYUJIN #류진 #CHAERYEONG #채령 #White #shorts",
+   "url": "https://www.youtube.com/watch?v=QSNdnVm1oUg",
+   "thumbnail": "https://i.ytimg.com/vi/QSNdnVm1oUg/mqdefault.jpg",
+   "channel": "ITZY",
+   "upload_date": "2026-12-31",
+   "status": "available"
+  },
+  {
+   "id": "yt_nwZd8MGEhEY",
+   "source": "youtube_search",
+   "date": "2026-12-31",
+   "time": "18:58",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "concert",
+   "title": "엔믹스 설윤 'Know about me' #NMIXX #sullyoon",
+   "url": "https://www.youtube.com/watch?v=nwZd8MGEhEY",
+   "thumbnail": "https://i.ytimg.com/vi/nwZd8MGEhEY/mqdefault.jpg",
+   "channel": "ZCAM",
+   "status": "available"
+  },
+  {
+   "id": "yt_SHnlxxgdQZY",
+   "source": "youtube",
+   "date": "2026-12-31",
+   "time": "19:00",
+   "groups": [
+    "nexz"
+   ],
+   "category": "other",
+   "title": "NEXZ 年末のタコパ🐙(연말 타코야키 파티) #2",
+   "url": "https://www.youtube.com/watch?v=SHnlxxgdQZY",
+   "thumbnail": "https://i.ytimg.com/vi/SHnlxxgdQZY/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-31",
+   "status": "available"
+  },
+  {
    "id": "sch_9936",
    "source": "official_schedule",
    "date": "2026-12-31",
@@ -93946,8 +94071,23 @@
    "title": "MBC 2026 가요대제전",
    "location": null,
    "url": null,
-   "videos": [],
-   "status": "scheduled"
+   "videos": [
+    {
+     "title": "[2026 MBC 가요대제전] NEXZ (넥스지) - Walkin On Water (HIP Ver.) + UPGRADE, MBC 261231 방송",
+     "url": "https://www.youtube.com/watch?v=g2BF5WI8Xl0",
+     "thumbnail": "https://i.ytimg.com/vi/g2BF5WI8Xl0/mqdefault.jpg",
+     "channel": "MBCkpop",
+     "time": "21:57"
+    },
+    {
+     "title": "[2026 MBC 가요대제전] NEXZ X KickFlip (넥스지 X 킥플립) - 날 떠나지마, MBC 261231 방송",
+     "url": "https://www.youtube.com/watch?v=sa6kWH4sRHQ",
+     "thumbnail": "https://i.ytimg.com/vi/sa6kWH4sRHQ/mqdefault.jpg",
+     "channel": "MBCkpop",
+     "time": "21:56"
+    }
+   ],
+   "status": "available"
   },
   {
    "id": "sch_9974",
@@ -93963,8 +94103,180 @@
    "title": "MBC 2026 가요대제전",
    "location": null,
    "url": null,
-   "videos": [],
-   "status": "scheduled"
+   "videos": [
+    {
+     "title": "[2026 MBC 가요대제전] 햇살즈 (송하영 X 릴리 X 유하&스텔라) - HAPPY, MBC 261231 방송",
+     "url": "https://www.youtube.com/watch?v=mSBF6cdwVDs",
+     "thumbnail": "https://i.ytimg.com/vi/mSBF6cdwVDs/mqdefault.jpg",
+     "channel": "MBCkpop",
+     "time": "23:37"
+    },
+    {
+     "title": "[2026 MBC 가요대제전] NMIXX (엔믹스) - Birthday Wish (긴 소원) (Remixx Ver.), MBC 261231 방송",
+     "url": "https://www.youtube.com/watch?v=Li1MW44YxfQ",
+     "thumbnail": "https://i.ytimg.com/vi/Li1MW44YxfQ/mqdefault.jpg",
+     "channel": "MBCkpop",
+     "time": "23:03"
+    }
+   ],
+   "status": "available"
+  },
+  {
+   "id": "yt_lKqO3bonAgY",
+   "source": "youtube",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "groups": [
+    "nexz"
+   ],
+   "category": "shorts",
+   "title": "NEXZ 2026 recap 📝 | #NEXZ",
+   "url": "https://www.youtube.com/watch?v=lKqO3bonAgY",
+   "thumbnail": "https://i.ytimg.com/vi/lKqO3bonAgY/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2026-12-31",
+   "status": "available"
+  },
+  {
+   "id": "yt_5uDNRF8PL_U",
+   "source": "youtube_search",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "other",
+   "title": "[4k 60fps] TWICE (트와이스 ) [ FIREWORK ] SEOUL - INCHEON",
+   "url": "https://www.youtube.com/watch?v=5uDNRF8PL_U",
+   "thumbnail": "https://i.ytimg.com/vi/5uDNRF8PL_U/mqdefault.jpg",
+   "channel": "Twice x Once",
+   "status": "available"
+  },
+  {
+   "id": "yt_grYpwb9CiJE",
+   "source": "youtube_search",
+   "date": "2026-12-31",
+   "time": "21:07",
+   "groups": [
+    "day6"
+   ],
+   "category": "other",
+   "title": "DAY6 - 한 페이지가 될 수 있게 | 피아노 연주 #shorts | 2026년의 마지막 한 페이지",
+   "url": "https://www.youtube.com/watch?v=grYpwb9CiJE",
+   "thumbnail": "https://i.ytimg.com/vi/grYpwb9CiJE/mqdefault.jpg",
+   "channel": "Pianoheart",
+   "status": "available"
+  },
+  {
+   "id": "yt_NqBs8w0TuOY",
+   "source": "youtube",
+   "date": "2026-12-31",
+   "time": "22:00",
+   "groups": [
+    "straykids"
+   ],
+   "category": "other",
+   "title": "Special Present 2026 For STAY",
+   "url": "https://www.youtube.com/watch?v=NqBs8w0TuOY",
+   "thumbnail": "https://i.ytimg.com/vi/NqBs8w0TuOY/mqdefault.jpg",
+   "channel": "Stray Kids Japan Official YouTube",
+   "upload_date": "2026-12-31",
+   "status": "available"
+  },
+  {
+   "id": "yt_y1CNs3M9ySE",
+   "source": "youtube_search",
+   "date": "2026-12-31",
+   "time": "22:05",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "concert",
+   "title": "엔믹스 지우 'Dice' #NMIXX #jiwoo",
+   "url": "https://www.youtube.com/watch?v=y1CNs3M9ySE",
+   "thumbnail": "https://i.ytimg.com/vi/y1CNs3M9ySE/mqdefault.jpg",
+   "channel": "ZCAM",
+   "status": "available"
+  },
+  {
+   "id": "yt_I7eZp4MDXXM",
+   "source": "youtube",
+   "date": "2026-12-31",
+   "time": "22:57",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "shorts",
+   "title": "12월 31일 23시 57분 11초 #NMIXX #엔믹스 #Strange_Muse #긴소원_BirthdayWish",
+   "url": "https://www.youtube.com/watch?v=I7eZp4MDXXM",
+   "thumbnail": "https://i.ytimg.com/vi/I7eZp4MDXXM/mqdefault.jpg",
+   "channel": "NMIXX",
+   "upload_date": "2026-12-31",
+   "status": "available"
+  },
+  {
+   "id": "yt_pRkhZiQ93KI",
+   "source": "youtube",
+   "date": "2026-12-31",
+   "time": "23:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "anniversary",
+   "title": "Happy 2027, ONCE!",
+   "url": "https://www.youtube.com/watch?v=pRkhZiQ93KI",
+   "thumbnail": "https://i.ytimg.com/vi/pRkhZiQ93KI/mqdefault.jpg",
+   "channel": "TWICE",
+   "upload_date": "2026-12-31",
+   "status": "available"
+  },
+  {
+   "id": "yt_At47fE_R3jY",
+   "source": "youtube",
+   "date": "2026-12-31",
+   "time": "23:00",
+   "groups": [
+    "straykids"
+   ],
+   "category": "other",
+   "title": "Stray Kids \"STEP OUT 2027\"",
+   "url": "https://www.youtube.com/watch?v=At47fE_R3jY",
+   "thumbnail": "https://i.ytimg.com/vi/At47fE_R3jY/mqdefault.jpg",
+   "channel": "Stray Kids",
+   "upload_date": "2026-12-31",
+   "status": "available"
+  },
+  {
+   "id": "yt_fa-rGDrpm7g",
+   "source": "youtube",
+   "date": "2026-12-31",
+   "time": "23:00",
+   "groups": [
+    "itzy"
+   ],
+   "category": "other",
+   "title": "붉은 양의 해, 올해도 행복할 거양 🐑 | 2027 Greetings from ITZY",
+   "url": "https://www.youtube.com/watch?v=fa-rGDrpm7g",
+   "thumbnail": "https://i.ytimg.com/vi/fa-rGDrpm7g/mqdefault.jpg",
+   "channel": "ITZY",
+   "upload_date": "2026-12-31",
+   "status": "available"
+  },
+  {
+   "id": "yt_7xCuA3b8-p0",
+   "source": "youtube",
+   "date": "2026-12-31",
+   "time": "23:00",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "shorts",
+   "title": "𝟮𝟬𝟮𝟲, 𝟳? #NMIXX #엔믹스",
+   "url": "https://www.youtube.com/watch?v=7xCuA3b8-p0",
+   "thumbnail": "https://i.ytimg.com/vi/7xCuA3b8-p0/mqdefault.jpg",
+   "channel": "NMIXX",
+   "upload_date": "2026-12-31",
+   "status": "available"
   },
   {
    "id": "sch_9893",
@@ -94001,6 +94313,38 @@
    "url": null,
    "videos": [],
    "status": "scheduled"
+  },
+  {
+   "id": "yt_GolFHl9jiP8",
+   "source": "youtube",
+   "date": "2027-01-01",
+   "time": "00:02",
+   "groups": [
+    "nexz"
+   ],
+   "category": "shorts",
+   "title": "Walkin On Water (2026 ver.) | #NEXZ",
+   "url": "https://www.youtube.com/watch?v=GolFHl9jiP8",
+   "thumbnail": "https://i.ytimg.com/vi/GolFHl9jiP8/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2027-01-01",
+   "status": "available"
+  },
+  {
+   "id": "yt_YWtH0wzhuqU",
+   "source": "youtube",
+   "date": "2027-01-01",
+   "time": "00:38",
+   "groups": [
+    "itzy"
+   ],
+   "category": "shorts",
+   "title": "2027 모든 소원 이루리 이루리라🍀💗 #ITZY #YEJI #CHAERYEONG #2027 #이루리",
+   "url": "https://www.youtube.com/watch?v=YWtH0wzhuqU",
+   "thumbnail": "https://i.ytimg.com/vi/YWtH0wzhuqU/mqdefault.jpg",
+   "channel": "ITZY",
+   "upload_date": "2027-01-01",
+   "status": "available"
   },
   {
    "id": "sch_9892",
@@ -94997,6 +95341,193 @@
    "category": "concert",
    "official_category": "EVENT",
    "title": "Stray Kids World Tour <RUN IT> EAST RUTHERFORD",
+   "location": null,
+   "url": null,
+   "videos": [],
+   "status": "scheduled"
+  },
+  {
+   "id": "sch_9858",
+   "source": "official_schedule",
+   "date": "2027-07-09",
+   "time": null,
+   "groups": [
+    "straykids"
+   ],
+   "members": [],
+   "category": "concert",
+   "official_category": "EVENT",
+   "title": "Stray Kids World Tour <RUN IT> PARIS",
+   "location": null,
+   "url": null,
+   "videos": [],
+   "status": "scheduled"
+  },
+  {
+   "id": "sch_9859",
+   "source": "official_schedule",
+   "date": "2027-07-10",
+   "time": null,
+   "groups": [
+    "straykids"
+   ],
+   "members": [],
+   "category": "concert",
+   "official_category": "EVENT",
+   "title": "Stray Kids World Tour <RUN IT> PARIS",
+   "location": null,
+   "url": null,
+   "videos": [],
+   "status": "scheduled"
+  },
+  {
+   "id": "sch_9860",
+   "source": "official_schedule",
+   "date": "2027-07-13",
+   "time": null,
+   "groups": [
+    "straykids"
+   ],
+   "members": [],
+   "category": "concert",
+   "official_category": "EVENT",
+   "title": "Stray Kids World Tour <RUN IT> LONDON",
+   "location": null,
+   "url": null,
+   "videos": [],
+   "status": "scheduled"
+  },
+  {
+   "id": "sch_9861",
+   "source": "official_schedule",
+   "date": "2027-07-14",
+   "time": null,
+   "groups": [
+    "straykids"
+   ],
+   "members": [],
+   "category": "concert",
+   "official_category": "EVENT",
+   "title": "Stray Kids World Tour <RUN IT> LONDON",
+   "location": null,
+   "url": null,
+   "videos": [],
+   "status": "scheduled"
+  },
+  {
+   "id": "sch_9862",
+   "source": "official_schedule",
+   "date": "2027-07-17",
+   "time": null,
+   "groups": [
+    "straykids"
+   ],
+   "members": [],
+   "category": "concert",
+   "official_category": "EVENT",
+   "title": "Stray Kids World Tour <RUN IT> MUNICH",
+   "location": null,
+   "url": null,
+   "videos": [],
+   "status": "scheduled"
+  },
+  {
+   "id": "sch_9863",
+   "source": "official_schedule",
+   "date": "2027-07-18",
+   "time": null,
+   "groups": [
+    "straykids"
+   ],
+   "members": [],
+   "category": "concert",
+   "official_category": "EVENT",
+   "title": "Stray Kids World Tour <RUN IT> MUNICH",
+   "location": null,
+   "url": null,
+   "videos": [],
+   "status": "scheduled"
+  },
+  {
+   "id": "sch_9864",
+   "source": "official_schedule",
+   "date": "2027-07-21",
+   "time": null,
+   "groups": [
+    "straykids"
+   ],
+   "members": [],
+   "category": "concert",
+   "official_category": "EVENT",
+   "title": "Stray Kids World Tour <RUN IT> VIENNA",
+   "location": null,
+   "url": null,
+   "videos": [],
+   "status": "scheduled"
+  },
+  {
+   "id": "sch_9865",
+   "source": "official_schedule",
+   "date": "2027-07-24",
+   "time": null,
+   "groups": [
+    "straykids"
+   ],
+   "members": [],
+   "category": "concert",
+   "official_category": "EVENT",
+   "title": "Stray Kids World Tour <RUN IT> BARCELONA",
+   "location": null,
+   "url": null,
+   "videos": [],
+   "status": "scheduled"
+  },
+  {
+   "id": "sch_9866",
+   "source": "official_schedule",
+   "date": "2027-07-27",
+   "time": null,
+   "groups": [
+    "straykids"
+   ],
+   "members": [],
+   "category": "concert",
+   "official_category": "EVENT",
+   "title": "Stray Kids World Tour <RUN IT> ARNHEM",
+   "location": null,
+   "url": null,
+   "videos": [],
+   "status": "scheduled"
+  },
+  {
+   "id": "sch_9867",
+   "source": "official_schedule",
+   "date": "2027-07-28",
+   "time": null,
+   "groups": [
+    "straykids"
+   ],
+   "members": [],
+   "category": "concert",
+   "official_category": "EVENT",
+   "title": "Stray Kids World Tour <RUN IT> ARNHEM",
+   "location": null,
+   "url": null,
+   "videos": [],
+   "status": "scheduled"
+  },
+  {
+   "id": "sch_9868",
+   "source": "official_schedule",
+   "date": "2027-07-31",
+   "time": null,
+   "groups": [
+    "straykids"
+   ],
+   "members": [],
+   "category": "concert",
+   "official_category": "EVENT",
+   "title": "Stray Kids World Tour <RUN IT> MILAN",
    "location": null,
    "url": null,
    "videos": [],
