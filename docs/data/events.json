@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T01:54+08:00",
+ "updated_at": "2027-01-01T07:37+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -93593,6 +93593,7 @@
    "url": "https://www.youtube.com/watch?v=MTSZUrcyw_k",
    "thumbnail": "https://i.ytimg.com/vi/MTSZUrcyw_k/mqdefault.jpg",
    "channel": "TJ노래방 공식 유튜브채널",
+   "upload_date": "2026-12-31",
    "status": "available"
   },
   {
@@ -93608,6 +93609,7 @@
    "url": "https://www.youtube.com/watch?v=yoyLK_BIC40",
    "thumbnail": "https://i.ytimg.com/vi/yoyLK_BIC40/mqdefault.jpg",
    "channel": "TJ노래방 공식 유튜브채널",
+   "upload_date": "2026-12-31",
    "status": "available"
   },
   {
@@ -94034,11 +94036,12 @@
    "groups": [
     "nmixx"
    ],
-   "category": "concert",
+   "category": "shorts",
    "title": "엔믹스 설윤 'Know about me' #NMIXX #sullyoon",
    "url": "https://www.youtube.com/watch?v=nwZd8MGEhEY",
    "thumbnail": "https://i.ytimg.com/vi/nwZd8MGEhEY/mqdefault.jpg",
    "channel": "ZCAM",
+   "upload_date": "2026-12-31",
    "status": "available"
   },
   {
@@ -94150,6 +94153,7 @@
    "url": "https://www.youtube.com/watch?v=5uDNRF8PL_U",
    "thumbnail": "https://i.ytimg.com/vi/5uDNRF8PL_U/mqdefault.jpg",
    "channel": "Twice x Once",
+   "upload_date": "2026-12-31",
    "status": "available"
   },
   {
@@ -94165,6 +94169,7 @@
    "url": "https://www.youtube.com/watch?v=grYpwb9CiJE",
    "thumbnail": "https://i.ytimg.com/vi/grYpwb9CiJE/mqdefault.jpg",
    "channel": "Pianoheart",
+   "upload_date": "2026-12-31",
    "status": "available"
   },
   {
@@ -94191,11 +94196,12 @@
    "groups": [
     "nmixx"
    ],
-   "category": "concert",
+   "category": "shorts",
    "title": "엔믹스 지우 'Dice' #NMIXX #jiwoo",
    "url": "https://www.youtube.com/watch?v=y1CNs3M9ySE",
    "thumbnail": "https://i.ytimg.com/vi/y1CNs3M9ySE/mqdefault.jpg",
    "channel": "ZCAM",
+   "upload_date": "2026-12-31",
    "status": "available"
   },
   {
