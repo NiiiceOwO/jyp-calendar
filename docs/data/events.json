@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T07:29+08:00",
+ "updated_at": "2026-12-31T09:03+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -90125,6 +90125,13 @@
      "time": "10:08"
     },
     {
+     "title": "있지 @261225 SBS 가요대전 ♬ Supernatural ♬ Motto #ITZY",
+     "url": "https://www.youtube.com/watch?v=U5TxtPwnLPA",
+     "thumbnail": "https://i.ytimg.com/vi/U5TxtPwnLPA/mqdefault.jpg",
+     "channel": "K-POP 날것이 좋아",
+     "time": "22:55"
+    },
+    {
      "title": "[2026 가요대전 30th 4K] 있지 채령 'Supernatural + Motto' (ITZY CHAERYEONG FanCam) @SBS GayoDaejeon 261225",
      "url": "https://www.youtube.com/watch?v=o3NNFR-BgF0",
      "thumbnail": "https://i.ytimg.com/vi/o3NNFR-BgF0/mqdefault.jpg",
@@ -93119,21 +93126,6 @@
    "status": "available"
   },
   {
-   "id": "yt_U5TxtPwnLPA",
-   "source": "youtube_search",
-   "date": "2026-12-29",
-   "time": "22:55",
-   "groups": [
-    "itzy"
-   ],
-   "category": "award",
-   "title": "있지 @261225 SBS 가요대전 ♬ Supernatural ♬ Motto #ITZY",
-   "url": "https://www.youtube.com/watch?v=U5TxtPwnLPA",
-   "thumbnail": "https://i.ytimg.com/vi/U5TxtPwnLPA/mqdefault.jpg",
-   "channel": "K-POP 날것이 좋아",
-   "status": "available"
-  },
-  {
    "id": "sch_9933",
    "source": "official_schedule",
    "date": "2026-12-30",
@@ -93218,6 +93210,7 @@
    "url": "https://www.youtube.com/watch?v=3NhqyyoQ-dE",
    "thumbnail": "https://i.ytimg.com/vi/3NhqyyoQ-dE/mqdefault.jpg",
    "channel": "EBSi ",
+   "upload_date": "2026-12-30",
    "status": "available"
   },
   {
@@ -93570,6 +93563,22 @@
    "url": null,
    "videos": [],
    "status": "scheduled"
+  },
+  {
+   "id": "yt_G_ywbkH2NUY",
+   "source": "youtube",
+   "date": "2026-12-31",
+   "time": "08:58",
+   "groups": [
+    "straykids"
+   ],
+   "category": "shorts",
+   "title": "RUN IT SEOUL SPECIAL D-1 #StrayKids #스트레이키즈 #RUN_IT #RUN_IT_SEOUL_SPECIAL #YouMakeStrayKidsStay",
+   "url": "https://www.youtube.com/watch?v=G_ywbkH2NUY",
+   "thumbnail": "https://i.ytimg.com/vi/G_ywbkH2NUY/mqdefault.jpg",
+   "channel": "Stray Kids",
+   "upload_date": "2026-12-31",
+   "status": "available"
   },
   {
    "id": "sch_9936",

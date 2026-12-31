@@ -1,5 +1,20 @@
 [
  {
+  "id": "yt_G_ywbkH2NUY",
+  "source": "youtube",
+  "date": "2026-12-31",
+  "time": "08:58",
+  "groups": [
+   "straykids"
+  ],
+  "category": "shorts",
+  "title": "RUN IT SEOUL SPECIAL D-1 #StrayKids #스트레이키즈 #RUN_IT #RUN_IT_SEOUL_SPECIAL #YouMakeStrayKidsStay",
+  "url": "https://www.youtube.com/watch?v=G_ywbkH2NUY",
+  "thumbnail": "https://i.ytimg.com/vi/G_ywbkH2NUY/mqdefault.jpg",
+  "channel": "Stray Kids",
+  "upload_date": "2026-12-31"
+ },
+ {
   "id": "yt_kRwtDTvn2YI",
   "source": "youtube",
   "date": "2026-12-30",
@@ -71,7 +86,8 @@
   "title": "#엔믹스 의 다채로운 색깔로 물드는 순간 🌈 다섯 가지 매력의 향연 ✨ / KBS 방송",
   "url": "https://www.youtube.com/watch?v=65yccqS-W-A",
   "thumbnail": "https://i.ytimg.com/vi/65yccqS-W-A/mqdefault.jpg",
-  "channel": "ㅊㅊ Studio - 츠츠 스튜디오"
+  "channel": "ㅊㅊ Studio - 츠츠 스튜디오",
+  "upload_date": "2026-12-30"
  },
  {
   "id": "yt_rv90y3ZSt5M",
@@ -341,7 +357,8 @@
   "title": "Xdinary Heroes 정수가 읽어주는 「타클라마칸 배달 사고」",
   "url": "https://www.youtube.com/watch?v=3NhqyyoQ-dE",
   "thumbnail": "https://i.ytimg.com/vi/3NhqyyoQ-dE/mqdefault.jpg",
-  "channel": "EBSi "
+  "channel": "EBSi ",
+  "upload_date": "2026-12-30"
  },
  {
   "id": "yt_2usVdAtj1jw",
@@ -357,20 +374,6 @@
   "thumbnail": "https://i.ytimg.com/vi/2usVdAtj1jw/mqdefault.jpg",
   "channel": "K-POP 날것이 좋아",
   "upload_date": "2026-12-30"
- },
- {
-  "id": "yt_U5TxtPwnLPA",
-  "source": "youtube_search",
-  "date": "2026-12-29",
-  "time": "22:55",
-  "groups": [
-   "itzy"
-  ],
-  "category": "award",
-  "title": "있지 @261225 SBS 가요대전 ♬ Supernatural ♬ Motto #ITZY",
-  "url": "https://www.youtube.com/watch?v=U5TxtPwnLPA",
-  "thumbnail": "https://i.ytimg.com/vi/U5TxtPwnLPA/mqdefault.jpg",
-  "channel": "K-POP 날것이 좋아"
  },
  {
   "id": "yt_ME38sN6d3Sc",
@@ -2036,6 +2039,21 @@
   "thumbnail": "https://i.ytimg.com/vi/rajDDJ3AtWI/mqdefault.jpg",
   "channel": "KBS Kpop",
   "upload_date": "2026-12-25"
+ },
+ {
+  "id": "yt_U5TxtPwnLPA",
+  "source": "youtube_search",
+  "date": "2026-12-25",
+  "time": "22:55",
+  "groups": [
+   "itzy"
+  ],
+  "category": "award",
+  "title": "있지 @261225 SBS 가요대전 ♬ Supernatural ♬ Motto #ITZY",
+  "url": "https://www.youtube.com/watch?v=U5TxtPwnLPA",
+  "thumbnail": "https://i.ytimg.com/vi/U5TxtPwnLPA/mqdefault.jpg",
+  "channel": "K-POP 날것이 좋아",
+  "upload_date": "2026-12-29"
  },
  {
   "id": "yt_mE_6i_OUisc",
