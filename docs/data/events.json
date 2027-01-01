@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T00:42+08:00",
+ "updated_at": "2027-01-02T07:37+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -94164,13 +94164,6 @@
    "url": null,
    "videos": [
     {
-     "title": "촛불 끄는 해원 #HAEWON #해원 #NMIXX #엔믹스",
-     "url": "https://www.youtube.com/watch?v=chpZ9i8Dn7M",
-     "thumbnail": "https://i.ytimg.com/vi/chpZ9i8Dn7M/mqdefault.jpg",
-     "channel": "Spinel CAM",
-     "time": "20:30"
-    },
-    {
      "title": "[2026 MBC 가요대제전] 햇살즈 (송하영 X 릴리 X 유하&스텔라) - HAPPY, MBC 261231 방송",
      "url": "https://www.youtube.com/watch?v=mSBF6cdwVDs",
      "thumbnail": "https://i.ytimg.com/vi/mSBF6cdwVDs/mqdefault.jpg",
@@ -94608,6 +94601,7 @@
    "url": "https://www.youtube.com/watch?v=GFvuX1EJomE",
    "thumbnail": "https://i.ytimg.com/vi/GFvuX1EJomE/mqdefault.jpg",
    "channel": "hoyasama",
+   "upload_date": "2027-01-01",
    "status": "available"
   },
   {
@@ -94739,6 +94733,22 @@
    "status": "available"
   },
   {
+   "id": "yt_chpZ9i8Dn7M",
+   "source": "youtube_search",
+   "date": "2027-01-01",
+   "time": "20:30",
+   "groups": [
+    "nmixx"
+   ],
+   "category": "shorts",
+   "title": "촛불 끄는 해원 #HAEWON #해원 #NMIXX #엔믹스",
+   "url": "https://www.youtube.com/watch?v=chpZ9i8Dn7M",
+   "thumbnail": "https://i.ytimg.com/vi/chpZ9i8Dn7M/mqdefault.jpg",
+   "channel": "Spinel CAM",
+   "upload_date": "2027-01-01",
+   "status": "available"
+  },
+  {
    "id": "yt_m8WO8iH8AvM",
    "source": "youtube_search",
    "date": "2027-01-01",
@@ -94751,6 +94761,7 @@
    "url": "https://www.youtube.com/watch?v=m8WO8iH8AvM",
    "thumbnail": "https://i.ytimg.com/vi/m8WO8iH8AvM/mqdefault.jpg",
    "channel": "onemidenvy",
+   "upload_date": "2027-01-01",
    "status": "available"
   },
   {
