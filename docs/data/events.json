@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T14:54+08:00",
+ "updated_at": "2027-01-02T00:42+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -93546,6 +93546,13 @@
    "url": null,
    "videos": [
     {
+     "title": "[2026 MBC 가요대제전] Stray Kids 현진 X RIIZE 쇼타로 - SMACK TALK, MBC 261231 방송",
+     "url": "https://www.youtube.com/watch?v=hLPsesOjMGQ",
+     "thumbnail": "https://i.ytimg.com/vi/hLPsesOjMGQ/mqdefault.jpg",
+     "channel": "MBCkpop",
+     "time": "18:52"
+    },
+    {
      "title": "[2026 MBC 가요대제전] Stray Kids (스트레이 키즈) - SLASH + RUN IT, MBC 261231 방송",
      "url": "https://www.youtube.com/watch?v=DaQBpq1c7rk",
      "thumbnail": "https://i.ytimg.com/vi/DaQBpq1c7rk/mqdefault.jpg",
@@ -94076,6 +94083,55 @@
    "url": null,
    "videos": [
     {
+     "title": "[2026 가요대전 30th 4K] 넥스지 유우 'INTRO + SAUCIN' (Christmas Ver.)' (NEXZ YU FanCam) @SBS GayoDaejeon",
+     "url": "https://www.youtube.com/watch?v=rFn4_XG-8fM",
+     "thumbnail": "https://i.ytimg.com/vi/rFn4_XG-8fM/mqdefault.jpg",
+     "channel": "SBSKPOP ZOOM",
+     "time": "16:00"
+    },
+    {
+     "title": "[2026 가요대전 30th 4K] 넥스지 세이타 'INTRO + SAUCIN' (Christmas Ver.)' (NEXZ SEITA FanCam) @SBS GayoDaejeon",
+     "url": "https://www.youtube.com/watch?v=BoM4DX_ixOo",
+     "thumbnail": "https://i.ytimg.com/vi/BoM4DX_ixOo/mqdefault.jpg",
+     "channel": "SBSKPOP ZOOM",
+     "time": "16:00"
+    },
+    {
+     "title": "[2026 가요대전 30th 4K] 넥스지 휴이 'INTRO + SAUCIN' (Christmas Ver.)' (NEXZ HYUI FanCam) @SBS GayoDaejeon",
+     "url": "https://www.youtube.com/watch?v=56OPP_qdUKo",
+     "thumbnail": "https://i.ytimg.com/vi/56OPP_qdUKo/mqdefault.jpg",
+     "channel": "SBSKPOP ZOOM",
+     "time": "16:00"
+    },
+    {
+     "title": "[2026 가요대전 30th 4K] 넥스지 유키 'INTRO + SAUCIN' (Christmas Ver.)' (NEXZ YUKI FanCam) @SBS GayoDaejeon",
+     "url": "https://www.youtube.com/watch?v=u6PILXux8a0",
+     "thumbnail": "https://i.ytimg.com/vi/u6PILXux8a0/mqdefault.jpg",
+     "channel": "SBSKPOP ZOOM",
+     "time": "16:00"
+    },
+    {
+     "title": "[2026 가요대전 30th 4K] 넥스지 토모야 'INTRO + SAUCIN' (Christmas Ver.)' (NEXZ TOMOYA FanCam) @SBS GayoDaejeon",
+     "url": "https://www.youtube.com/watch?v=ins9b2AgqyY",
+     "thumbnail": "https://i.ytimg.com/vi/ins9b2AgqyY/mqdefault.jpg",
+     "channel": "SBSKPOP ZOOM",
+     "time": "16:00"
+    },
+    {
+     "title": "[2026 가요대전 30th 4K] 넥스지 하루 'INTRO + SAUCIN' (Christmas Ver.)' (NEXZ HARU FanCam) @SBS GayoDaejeon",
+     "url": "https://www.youtube.com/watch?v=6QjssLaAWYY",
+     "thumbnail": "https://i.ytimg.com/vi/6QjssLaAWYY/mqdefault.jpg",
+     "channel": "SBSKPOP ZOOM",
+     "time": "16:00"
+    },
+    {
+     "title": "[2026 가요대전 30th 4K] 넥스지 소 건 'INTRO + SAUCIN' (Christmas Ver.)' (NEXZ SO GEON FanCam)@SBS GayoDaejeon",
+     "url": "https://www.youtube.com/watch?v=CI0RT4qyKHU",
+     "thumbnail": "https://i.ytimg.com/vi/CI0RT4qyKHU/mqdefault.jpg",
+     "channel": "SBSKPOP ZOOM",
+     "time": "16:00"
+    },
+    {
      "title": "[2026 MBC 가요대제전] NEXZ (넥스지) - Walkin On Water (HIP Ver.) + UPGRADE, MBC 261231 방송",
      "url": "https://www.youtube.com/watch?v=g2BF5WI8Xl0",
      "thumbnail": "https://i.ytimg.com/vi/g2BF5WI8Xl0/mqdefault.jpg",
@@ -94107,6 +94163,13 @@
    "location": null,
    "url": null,
    "videos": [
+    {
+     "title": "촛불 끄는 해원 #HAEWON #해원 #NMIXX #엔믹스",
+     "url": "https://www.youtube.com/watch?v=chpZ9i8Dn7M",
+     "thumbnail": "https://i.ytimg.com/vi/chpZ9i8Dn7M/mqdefault.jpg",
+     "channel": "Spinel CAM",
+     "time": "20:30"
+    },
     {
      "title": "[2026 MBC 가요대제전] 햇살즈 (송하영 X 릴리 X 유하&스텔라) - HAPPY, MBC 261231 방송",
      "url": "https://www.youtube.com/watch?v=mSBF6cdwVDs",
@@ -94298,8 +94361,44 @@
    "title": "Stray Kids World Tour <RUN IT SEOUL SPECIAL>",
    "location": null,
    "url": null,
-   "videos": [],
-   "status": "scheduled"
+   "videos": [
+    {
+     "title": "JYP엔터, JYP엔터 주가전망｜스트레이키즈·트와이스·글로벌 월드투어! 2027년 엔터주 성장에 주목",
+     "url": "https://www.youtube.com/watch?v=LuArtMjJCO0",
+     "thumbnail": "https://i.ytimg.com/vi/LuArtMjJCO0/mqdefault.jpg",
+     "channel": "주가의 비밀",
+     "time": "23:30"
+    },
+    {
+     "title": "Stray Kids World Tour ＜RUN IT SEOUL SPECIAL＞",
+     "url": "https://www.youtube.com/watch?v=VqoJa-fLlyw",
+     "thumbnail": "https://i.ytimg.com/vi/VqoJa-fLlyw/mqdefault.jpg",
+     "channel": "Stray Kids",
+     "time": "23:16"
+    },
+    {
+     "title": "Stray Kids World Tour ＜RUN IT SEOUL SPECIAL＞",
+     "url": "https://www.youtube.com/watch?v=B09eOmdBs0Q",
+     "thumbnail": "https://i.ytimg.com/vi/B09eOmdBs0Q/mqdefault.jpg",
+     "channel": "Stray Kids",
+     "time": "23:16"
+    },
+    {
+     "title": "Stray Kids World Tour ＜RUN IT SEOUL SPECIAL＞",
+     "url": "https://www.youtube.com/watch?v=W_DLr6rO8WI",
+     "thumbnail": "https://i.ytimg.com/vi/W_DLr6rO8WI/mqdefault.jpg",
+     "channel": "Stray Kids",
+     "time": "23:14"
+    },
+    {
+     "title": "Stray Kids World Tour ＜RUN IT SEOUL SPECIAL＞",
+     "url": "https://www.youtube.com/watch?v=RriYb0RAhfU",
+     "thumbnail": "https://i.ytimg.com/vi/RriYb0RAhfU/mqdefault.jpg",
+     "channel": "Stray Kids",
+     "time": "23:13"
+    }
+   ],
+   "status": "available"
   },
   {
    "id": "sch_9970",
@@ -94433,6 +94532,244 @@
    "status": "available"
   },
   {
+   "id": "yt_IATrXE1r0hk",
+   "source": "youtube",
+   "date": "2027-01-01",
+   "time": "15:00",
+   "groups": [
+    "itzy"
+   ],
+   "category": "shorts",
+   "title": "𝙂𝙤𝙤𝙙 𝙗𝙮𝙚, 𝟮𝟬𝟮𝟲 𝙜𝙤𝙤𝙙 𝙗𝙮𝙚 🐈‍⬛🖤 #ITZY #YEJI #예지 #missA #GoodbyeBaby #shorts",
+   "url": "https://www.youtube.com/watch?v=IATrXE1r0hk",
+   "thumbnail": "https://i.ytimg.com/vi/IATrXE1r0hk/mqdefault.jpg",
+   "channel": "ITZY",
+   "upload_date": "2027-01-01",
+   "status": "available"
+  },
+  {
+   "id": "yt_8bQ0fLKYfqc",
+   "source": "youtube",
+   "date": "2027-01-01",
+   "time": "16:00",
+   "groups": [
+    "itzy"
+   ],
+   "category": "shorts",
+   "title": "나를 사랑한다고 𝒯ℯ𝓁𝓁 ℳℯ 💘 #ITZY #MIDZY #LIA #리아 #WonderGirls #TellMe #shorts",
+   "url": "https://www.youtube.com/watch?v=8bQ0fLKYfqc",
+   "thumbnail": "https://i.ytimg.com/vi/8bQ0fLKYfqc/mqdefault.jpg",
+   "channel": "ITZY",
+   "upload_date": "2027-01-01",
+   "status": "available"
+  },
+  {
+   "id": "yt_4QH0lOBj8nY",
+   "source": "youtube",
+   "date": "2027-01-01",
+   "time": "17:00",
+   "groups": [
+    "itzy"
+   ],
+   "category": "shorts",
+   "title": "하지하지마✋ #ITZY #MIDZY #RYUJIN #류진 #GOT7 #하지하지마 #shorts",
+   "url": "https://www.youtube.com/watch?v=4QH0lOBj8nY",
+   "thumbnail": "https://i.ytimg.com/vi/4QH0lOBj8nY/mqdefault.jpg",
+   "channel": "ITZY",
+   "upload_date": "2027-01-01",
+   "status": "available"
+  },
+  {
+   "id": "yt_pQi49r50VKQ",
+   "source": "youtube",
+   "date": "2027-01-01",
+   "time": "17:00",
+   "groups": [
+    "day6"
+   ],
+   "category": "behind",
+   "title": "DAY6(데이식스) 2027 Season’s Greetings [DAYS LIKE THIS] 🩵 Shooting Sketch",
+   "url": "https://www.youtube.com/watch?v=pQi49r50VKQ",
+   "thumbnail": "https://i.ytimg.com/vi/pQi49r50VKQ/mqdefault.jpg",
+   "channel": "DAY6",
+   "upload_date": "2027-01-01",
+   "status": "available"
+  },
+  {
+   "id": "yt_GFvuX1EJomE",
+   "source": "youtube_search",
+   "date": "2027-01-01",
+   "time": "17:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "fancam",
+   "title": "261008 에스투잇(S2iT) What is Love? (트와이스/TWICE) 직캠/fancam @사기충전가을콘서트 by hoyasama",
+   "url": "https://www.youtube.com/watch?v=GFvuX1EJomE",
+   "thumbnail": "https://i.ytimg.com/vi/GFvuX1EJomE/mqdefault.jpg",
+   "channel": "hoyasama",
+   "status": "available"
+  },
+  {
+   "id": "yt_4lcZDVsIi8A",
+   "source": "youtube",
+   "date": "2027-01-01",
+   "time": "18:00",
+   "groups": [
+    "itzy"
+   ],
+   "category": "shorts",
+   "title": "𝓐𝓵𝓬𝓸𝓱𝓸𝓵 𝓯𝓻𝓮𝓮 🥂𓂃 ⋆˚ #ITZY #CHAERYEONG #채령 #TWICE #AlcoholFree #shorts",
+   "url": "https://www.youtube.com/watch?v=4lcZDVsIi8A",
+   "thumbnail": "https://i.ytimg.com/vi/4lcZDVsIi8A/mqdefault.jpg",
+   "channel": "ITZY",
+   "upload_date": "2027-01-01",
+   "status": "available"
+  },
+  {
+   "id": "yt_X3UWc7AxONk",
+   "source": "youtube",
+   "date": "2027-01-01",
+   "time": "18:00",
+   "groups": [
+    "xdh"
+   ],
+   "category": "variety",
+   "title": "[XH’s Rock The World 4] Ep. 3 내 X-LIFE를 소개합니다 ⏳ 눈 깜박하면 전생 체험 속 코끼리가 될 거예요",
+   "url": "https://www.youtube.com/watch?v=X3UWc7AxONk",
+   "thumbnail": "https://i.ytimg.com/vi/X3UWc7AxONk/mqdefault.jpg",
+   "channel": "Xdinary Heroes",
+   "upload_date": "2027-01-01",
+   "status": "available"
+  },
+  {
+   "id": "yt_1OEe2eh67YA",
+   "source": "youtube",
+   "date": "2027-01-01",
+   "time": "18:00",
+   "groups": [
+    "day6"
+   ],
+   "category": "shorts",
+   "title": "2027년에 보여줄게 완전히 달라진 나 #MBCRADIO #Mhz #므흐즈 #완벽한하루이상순입니다 #완하루 #이상순 #에일리 #Ailee #보여줄게",
+   "url": "https://www.youtube.com/watch?v=1OEe2eh67YA",
+   "thumbnail": "https://i.ytimg.com/vi/1OEe2eh67YA/mqdefault.jpg",
+   "channel": "Mhz 므흐즈: MBC RADIO",
+   "upload_date": "2027-01-01",
+   "status": "available"
+  },
+  {
+   "id": "yt_OyLJZMK_uWI",
+   "source": "youtube",
+   "date": "2027-01-01",
+   "time": "18:00",
+   "groups": [
+    "day6"
+   ],
+   "category": "music_show",
+   "title": "[ALLIVE] 2027년 새해 첫 곡은 이 노래야✨ | #MBCRADIO #소녀시대#FIFTYFIFTY #DAY6 #가호 #에일리 #최유리 |  MBC 090701 방송 외",
+   "url": "https://www.youtube.com/watch?v=OyLJZMK_uWI",
+   "thumbnail": "https://i.ytimg.com/vi/OyLJZMK_uWI/mqdefault.jpg",
+   "channel": "Mhz 므흐즈: MBC RADIO",
+   "upload_date": "2027-01-01",
+   "status": "available"
+  },
+  {
+   "id": "yt_sw8rSo2Kt-Q",
+   "source": "youtube",
+   "date": "2027-01-01",
+   "time": "18:00",
+   "groups": [
+    "day6"
+   ],
+   "category": "shorts",
+   "title": "지니님 2027년 제 소원은요 #MBCRADIO #Mhz #므흐즈 #굿모닝FM테이입니다 #굿FM #테이 #피프티피프티 #fiftyfifty #geniemagic",
+   "url": "https://www.youtube.com/watch?v=sw8rSo2Kt-Q",
+   "thumbnail": "https://i.ytimg.com/vi/sw8rSo2Kt-Q/mqdefault.jpg",
+   "channel": "Mhz 므흐즈: MBC RADIO",
+   "upload_date": "2027-01-01",
+   "status": "available"
+  },
+  {
+   "id": "yt_d130z-a_B7U",
+   "source": "youtube",
+   "date": "2027-01-01",
+   "time": "18:00",
+   "groups": [
+    "day6"
+   ],
+   "category": "shorts",
+   "title": "2027년 한 해도 내꺼 우리꺼!!!!! #MBCRADIO #Mhz #므흐즈 #got7영재의친한친구 #친친 #영재 #가호 #gaho #시작 #이태원클라쓰",
+   "url": "https://www.youtube.com/watch?v=d130z-a_B7U",
+   "thumbnail": "https://i.ytimg.com/vi/d130z-a_B7U/mqdefault.jpg",
+   "channel": "Mhz 므흐즈: MBC RADIO",
+   "upload_date": "2027-01-01",
+   "status": "available"
+  },
+  {
+   "id": "yt_KxktE2aAMl8",
+   "source": "youtube",
+   "date": "2027-01-01",
+   "time": "19:00",
+   "groups": [
+    "itzy"
+   ],
+   "category": "shorts",
+   "title": "𝐻𝑢𝑠ℎ 𝐻𝑢𝑠ℎ 𝐻𝑢𝑠ℎ 𝑏𝑎𝑏𝑦 °. ♡ .° #ITZY #MIDZY #YUNA #유나 #missA #Hush #shorts",
+   "url": "https://www.youtube.com/watch?v=KxktE2aAMl8",
+   "thumbnail": "https://i.ytimg.com/vi/KxktE2aAMl8/mqdefault.jpg",
+   "channel": "ITZY",
+   "upload_date": "2027-01-01",
+   "status": "available"
+  },
+  {
+   "id": "yt_ALpRe-p4NDQ",
+   "source": "youtube",
+   "date": "2027-01-01",
+   "time": "19:00",
+   "groups": [
+    "nexz"
+   ],
+   "category": "shorts",
+   "title": "멍멍즈 ♡ 동듀 | #NEXZ #KickFlip",
+   "url": "https://www.youtube.com/watch?v=ALpRe-p4NDQ",
+   "thumbnail": "https://i.ytimg.com/vi/ALpRe-p4NDQ/mqdefault.jpg",
+   "channel": "NEXZ",
+   "upload_date": "2027-01-01",
+   "status": "available"
+  },
+  {
+   "id": "yt_m8WO8iH8AvM",
+   "source": "youtube_search",
+   "date": "2027-01-01",
+   "time": "20:35",
+   "groups": [
+    "itzy"
+   ],
+   "category": "shorts",
+   "title": "Same me, just factory reset #ITZY #있지 #MIDZY",
+   "url": "https://www.youtube.com/watch?v=m8WO8iH8AvM",
+   "thumbnail": "https://i.ytimg.com/vi/m8WO8iH8AvM/mqdefault.jpg",
+   "channel": "onemidenvy",
+   "status": "available"
+  },
+  {
+   "id": "yt_zhd-slRP4PU",
+   "source": "youtube",
+   "date": "2027-01-01",
+   "time": "21:25",
+   "groups": [
+    "straykids"
+   ],
+   "category": "shorts",
+   "title": "새ㅎH부터 스테ㅇl 목소ㄹl 듣고 싶㉢r… #StrayKids #스트레이키즈 #리노 #LeeKnow #KNOW #You_or_Nothing #YouMakeStrayKidsStay",
+   "url": "https://www.youtube.com/watch?v=zhd-slRP4PU",
+   "thumbnail": "https://i.ytimg.com/vi/zhd-slRP4PU/mqdefault.jpg",
+   "channel": "Stray Kids",
+   "upload_date": "2027-01-01",
+   "status": "available"
+  },
+  {
    "id": "sch_9892",
    "source": "official_schedule",
    "date": "2027-01-02",
@@ -94501,6 +94838,25 @@
    "category": "fansign",
    "official_category": "EVENT",
    "title": "CHAERYEONG <Lovesick> FANSIGN & SPECIAL EVENT in BEIJING",
+   "location": null,
+   "url": null,
+   "videos": [],
+   "status": "scheduled"
+  },
+  {
+   "id": "sch_10000",
+   "source": "official_schedule",
+   "date": "2027-01-08",
+   "time": null,
+   "groups": [
+    "itzy"
+   ],
+   "members": [
+    "류진"
+   ],
+   "category": "variety",
+   "official_category": "SHOW",
+   "title": "ENA 카드 한 장에 우정이 흔들리는 줄은 몰랐습니다만? (Disney+) (류진)",
    "location": null,
    "url": null,
    "videos": [],

@@ -3149,6 +3149,23 @@
   "url": null
  },
  {
+  "id": "sch_10000",
+  "source": "official_schedule",
+  "date": "2027-01-08",
+  "time": null,
+  "groups": [
+   "itzy"
+  ],
+  "members": [
+   "류진"
+  ],
+  "category": "variety",
+  "official_category": "SHOW",
+  "title": "ENA 카드 한 장에 우정이 흔들리는 줄은 몰랐습니다만? (Disney+) (류진)",
+  "location": null,
+  "url": null
+ },
+ {
   "id": "sch_9947",
   "source": "official_schedule",
   "date": "2027-01-09",
