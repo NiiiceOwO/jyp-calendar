@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T07:37+08:00",
+ "updated_at": "2027-01-02T14:13+08:00",
  "timezone": "Asia/Taipei",
  "groups": [
   {
@@ -94834,6 +94834,38 @@
    "url": null,
    "videos": [],
    "status": "scheduled"
+  },
+  {
+   "id": "yt_Ruwox9_IZ74",
+   "source": "youtube",
+   "date": "2027-01-02",
+   "time": "11:00",
+   "groups": [
+    "twice"
+   ],
+   "category": "shorts",
+   "title": "💜👑🎂 #TWICE #트와이스 #SANA #사나",
+   "url": "https://www.youtube.com/watch?v=Ruwox9_IZ74",
+   "thumbnail": "https://i.ytimg.com/vi/Ruwox9_IZ74/mqdefault.jpg",
+   "channel": "TWICE",
+   "upload_date": "2027-01-02",
+   "status": "available"
+  },
+  {
+   "id": "yt_OHQ1wzXLzEE",
+   "source": "youtube",
+   "date": "2027-01-02",
+   "time": "11:00",
+   "groups": [
+    "xdh"
+   ],
+   "category": "behind",
+   "title": "Xdinary Heroes 2027 Season's Greetings [SPIKE THE X] Making Film",
+   "url": "https://www.youtube.com/watch?v=OHQ1wzXLzEE",
+   "thumbnail": "https://i.ytimg.com/vi/OHQ1wzXLzEE/mqdefault.jpg",
+   "channel": "Xdinary Heroes",
+   "upload_date": "2027-01-02",
+   "status": "available"
   },
   {
    "id": "sch_9906",
